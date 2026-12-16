@@ -1,0 +1,3 @@
+{"event": "inputs_started", "scenario": "URB-01", "mono_ns": 4751789368773, "signal_group_id": 29952}
+{"event": "ego_stopped_for_red", "scenario": "URB-01", "mono_ns": 4784489935792, "x": 316.34707534416106, "y": -1.9673761836411183, "speed_mps": 0.19046161623667068}
+{"event": "signal_green", "scenario": "URB-01", "mono_ns": 4786490158838}

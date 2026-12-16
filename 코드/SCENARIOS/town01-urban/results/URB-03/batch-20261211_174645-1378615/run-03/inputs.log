@@ -1,0 +1,3 @@
+{"event": "inputs_started", "scenario": "URB-03", "mono_ns": 238830804552861, "signal_group_id": 29952}
+{"event": "object_started", "scenario": "URB-03", "mono_ns": 238847756182477, "object_id": 212, "x": 225.0, "y": -7.0}
+{"event": "object_cleared", "scenario": "URB-03", "mono_ns": 238869805306106, "object_id": 212}

@@ -1,0 +1,164 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-11-06-34-18-567219-ROG-Zephyrus-917493
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [component_container_mt-1]: process started with pid [917575]
+[INFO] [component_container_mt-2]: process started with pid [917577]
+[INFO] [goal_pose_visualizer-3]: process started with pid [917579]
+[INFO] [autoware_scenario_selector_node-4]: process started with pid [917581]
+[INFO] [external_velocity_limit_selector-5]: process started with pid [917583]
+[INFO] [component_container-6]: process started with pid [917585]
+[INFO] [component_container_mt-7]: process started with pid [917587]
+[INFO] [component_container_mt-8]: process started with pid [917589]
+[INFO] [component_container_mt-9]: process started with pid [917591]
+[INFO] [planning_validator_node-10]: process started with pid [917593]
+[INFO] [planning_evaluator-11]: process started with pid [917595]
+[INFO] [autoware_remaining_distance_time_calculator_node-12]: process started with pid [917599]
+[autoware_scenario_selector_node-4] [WARN] [1796970860.326693429] [route_handler]: setMap() for invalid version map: 
+[autoware_remaining_distance_time_calculator_node-12] [WARN] [1796970860.339504112] [route_handler]: setMap() for invalid version map: 
+[component_container_mt-7] [INFO] [1796970860.341966150] [planning.scenario_planning.lane_driving.behavior_planning.behavior_planning_container]: Load Library: /opt/autoware/lib/libautoware_behavior_path_planner_lib.so
+[component_container_mt-7] [INFO] [1796970860.358409647] [planning.scenario_planning.lane_driving.behavior_planning.behavior_planning_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::behavior_path_planner::BehaviorPathPlannerNode>
+[component_container_mt-7] [INFO] [1796970860.358453650] [planning.scenario_planning.lane_driving.behavior_planning.behavior_planning_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::behavior_path_planner::BehaviorPathPlannerNode>
+[component_container_mt-8] [INFO] [1796970860.392535654] [planning.scenario_planning.lane_driving.motion_planning.motion_planning_container]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+[component_container_mt-8] [INFO] [1796970860.393281348] [planning.scenario_planning.lane_driving.motion_planning.motion_planning_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[component_container_mt-8] [INFO] [1796970860.393318018] [planning.scenario_planning.lane_driving.motion_planning.motion_planning_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/scenario_planning/lane_driving/motion_planning/glog_component' in container '/planning/scenario_planning/lane_driving/motion_planning/motion_planning_container'
+[autoware_scenario_selector_node-4] [INFO] [1796970860.399872536] [planning.scenario_planning.scenario_selector]: Waiting for current pose.
+[component_container_mt-8] [INFO] [1796970860.400170792] [planning.scenario_planning.lane_driving.motion_planning.motion_planning_container]: Load Library: /opt/autoware/lib/libautoware_path_smoother.so
+[component_container_mt-8] [INFO] [1796970860.404655732] [planning.scenario_planning.lane_driving.motion_planning.motion_planning_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::path_smoother::ElasticBandSmoother>
+[component_container_mt-8] [INFO] [1796970860.404695461] [planning.scenario_planning.lane_driving.motion_planning.motion_planning_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::path_smoother::ElasticBandSmoother>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/scenario_planning/lane_driving/motion_planning/elastic_band_smoother' in container '/planning/scenario_planning/lane_driving/motion_planning/motion_planning_container'
+[component_container_mt-8] [INFO] [1796970860.418610869] [planning.scenario_planning.lane_driving.motion_planning.motion_planning_container]: Load Library: /opt/autoware/lib/libautoware_path_optimizer.so
+[component_container_mt-8] [INFO] [1796970860.420289006] [planning.scenario_planning.lane_driving.motion_planning.motion_planning_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::path_optimizer::PathOptimizer>
+[component_container_mt-8] [INFO] [1796970860.420316969] [planning.scenario_planning.lane_driving.motion_planning.motion_planning_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::path_optimizer::PathOptimizer>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/scenario_planning/lane_driving/motion_planning/path_optimizer' in container '/planning/scenario_planning/lane_driving/motion_planning/motion_planning_container'
+[component_container_mt-8] [INFO] [1796970860.440904336] [planning.scenario_planning.lane_driving.motion_planning.motion_planning_container]: Load Library: /opt/autoware/lib/libautoware_motion_velocity_planner_node_universe_lib.so
+[component_container_mt-8] [INFO] [1796970860.453471089] [planning.scenario_planning.lane_driving.motion_planning.motion_planning_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::motion_velocity_planner::MotionVelocityPlannerNode>
+[component_container_mt-8] [INFO] [1796970860.453501653] [planning.scenario_planning.lane_driving.motion_planning.motion_planning_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::motion_velocity_planner::MotionVelocityPlannerNode>
+[component_container_mt-7] added a slot with 1 modules
+[component_container_mt-7] external_request_lane_change_left registered in slot_configuration is not registered, skipping
+[component_container_mt-7] external_request_lane_change_right registered in slot_configuration is not registered, skipping
+[component_container_mt-7] added a slot with 5 modules
+[component_container_mt-7] added a slot with 1 modules
+[component_container_mt-7] dynamic_obstacle_avoidance registered in slot_configuration is not registered, skipping
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner' in container '/planning/scenario_planning/lane_driving/behavior_planning/behavior_planning_container'
+[component_container_mt-9] [INFO] [1796970860.468503102] [planning.scenario_planning.parking.parking_container]: Load Library: /opt/autoware/lib/libcostmap_generator_node.so
+[component_container_mt-7] [INFO] [1796970860.475741362] [planning.scenario_planning.lane_driving.behavior_planning.behavior_planning_container]: Load Library: /opt/autoware/lib/libautoware_behavior_velocity_planner_lib.so
+[component_container_mt-7] [INFO] [1796970860.480079353] [planning.scenario_planning.lane_driving.behavior_planning.behavior_planning_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::behavior_velocity_planner::BehaviorVelocityPlannerNode>
+[component_container_mt-7] [INFO] [1796970860.480106593] [planning.scenario_planning.lane_driving.behavior_planning.behavior_planning_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::behavior_velocity_planner::BehaviorVelocityPlannerNode>
+[component_container-6] [INFO] [1796970860.482543400] [planning.scenario_planning.velocity_smoother_container]: Load Library: /opt/autoware/lib/libautoware_velocity_smoother_node.so
+[component_container-6] [INFO] [1796970860.488786166] [planning.scenario_planning.velocity_smoother_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::velocity_smoother::VelocitySmootherNode>
+[component_container-6] [INFO] [1796970860.488819882] [planning.scenario_planning.velocity_smoother_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::velocity_smoother::VelocitySmootherNode>
+[component_container_mt-1] [INFO] [1796970860.499701340] [pointcloud_container_decision]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+[component_container_mt-1] [INFO] [1796970860.500488252] [pointcloud_container_decision]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[component_container_mt-1] [INFO] [1796970860.500522198] [pointcloud_container_decision]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/pointcloud_container/glog_component_decision' in container '/pointcloud_container_decision'
+[component_container_mt-2] [INFO] [1796970860.514583745] [planning.mission_planning.mission_planner_container]: Load Library: /opt/autoware/lib/libautoware_mission_planner_universe_component.so
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/scenario_planning/velocity_smoother' in container '/planning/scenario_planning/velocity_smoother_container'
+[component_container-6] [INFO] [1796970860.516526562] [planning.scenario_planning.velocity_smoother_container]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+[component_container-6] [INFO] [1796970860.516879700] [planning.scenario_planning.velocity_smoother_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[component_container-6] [INFO] [1796970860.516894321] [planning.scenario_planning.velocity_smoother_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/scenario_planning/glog_component' in container '/planning/scenario_planning/velocity_smoother_container'
+[component_container_mt-2] [INFO] [1796970860.528258369] [planning.mission_planning.mission_planner_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::mission_planner_universe::MissionPlanner>
+[component_container_mt-2] [INFO] [1796970860.528298308] [planning.mission_planning.mission_planner_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::mission_planner_universe::MissionPlanner>
+[component_container_mt-9] [INFO] [1796970860.533392455] [planning.scenario_planning.parking.parking_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::costmap_generator::CostmapGenerator>
+[component_container_mt-9] [INFO] [1796970860.533428898] [planning.scenario_planning.parking.parking_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::costmap_generator::CostmapGenerator>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/mission_planning/mission_planner' in container '/planning/mission_planning/mission_planner_container'
+[component_container_mt-2] [INFO] [1796970860.549775350] [planning.mission_planning.mission_planner_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::mission_planner_universe::MissionPlanner>
+[component_container_mt-2] [INFO] [1796970860.549808721] [planning.mission_planning.mission_planner_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::mission_planner_universe::RouteSelector>
+[component_container_mt-2] [INFO] [1796970860.549817196] [planning.mission_planning.mission_planner_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::mission_planner_universe::RouteSelector>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/scenario_planning/parking/costmap_generator' in container '/planning/scenario_planning/parking/parking_container'
+[component_container_mt-9] [INFO] [1796970860.553335644] [planning.scenario_planning.parking.parking_container]: Load Library: /opt/autoware/lib/libfreespace_planner_node.so
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/scenario_planning/lane_driving/motion_planning/motion_velocity_planner' in container '/planning/scenario_planning/lane_driving/motion_planning/motion_planning_container'
+[component_container_mt-8] [INFO] [1796970860.553717403] [planning.scenario_planning.lane_driving.motion_planning.motion_planning_container]: Load Library: /opt/autoware/lib/libautoware_obstacle_cruise_planner_core.so
+[component_container_mt-9] [INFO] [1796970860.557184096] [planning.scenario_planning.parking.parking_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::freespace_planner::FreespacePlannerNode>
+[component_container_mt-9] [INFO] [1796970860.557228777] [planning.scenario_planning.parking.parking_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::freespace_planner::FreespacePlannerNode>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/mission_planning/route_selector' in container '/planning/mission_planning/mission_planner_container'
+[component_container_mt-2] [INFO] [1796970860.565923604] [planning.mission_planning.mission_planner_container]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+[component_container_mt-2] [INFO] [1796970860.566597257] [planning.mission_planning.mission_planner_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[component_container_mt-2] [INFO] [1796970860.566625114] [planning.mission_planning.mission_planner_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/mission_planning/glog_component' in container '/planning/mission_planning/mission_planner_container'
+[component_container_mt-9] [INFO] [1796970860.575064747] [planning.scenario_planning.parking.freespace_planner]: initialize planning algorithm: astar
+[component_container_mt-2] [WARN] [1796970860.579324890] [route_handler]: setMap() for invalid version map: 
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/scenario_planning/parking/freespace_planner' in container '/planning/scenario_planning/parking/parking_container'
+[component_container_mt-9] [INFO] [1796970860.582931790] [planning.scenario_planning.parking.parking_container]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+[component_container_mt-9] [INFO] [1796970860.583458280] [planning.scenario_planning.parking.parking_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[component_container_mt-9] [INFO] [1796970860.583485204] [planning.scenario_planning.parking.parking_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/scenario_planning/parking/glog_component' in container '/planning/scenario_planning/parking/parking_container'
+[component_container_mt-8] [INFO] [1796970860.594165029] [planning.scenario_planning.lane_driving.motion_planning.motion_planning_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::motion_planning::ObstacleCruisePlannerNode>
+[component_container_mt-8] [INFO] [1796970860.594209951] [planning.scenario_planning.lane_driving.motion_planning.motion_planning_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::motion_planning::ObstacleCruisePlannerNode>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/scenario_planning/lane_driving/motion_planning/obstacle_cruise_planner' in container '/planning/scenario_planning/lane_driving/motion_planning/motion_planning_container'
+[component_container_mt-2] [INFO] [1796970860.647169704] [planning.mission_planning.mission_planner]: waiting odometry... Route API is not ready.
+[component_container_mt-9] [ERROR] [1796970860.649833741] [planning.scenario_planning.parking.costmap_generator]: "base_link" passed to lookupTransform argument source_frame does not exist. 
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner' in container '/planning/scenario_planning/lane_driving/behavior_planning/behavior_planning_container'
+[component_container_mt-7] [INFO] [1796970860.657645047] [planning.scenario_planning.lane_driving.behavior_planning.behavior_planning_container]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+[component_container_mt-7] [INFO] [1796970860.658308561] [planning.scenario_planning.lane_driving.behavior_planning.behavior_planning_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[component_container_mt-7] [INFO] [1796970860.658342747] [planning.scenario_planning.lane_driving.behavior_planning.behavior_planning_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planning/scenario_planning/lane_driving/behavior_planning/glog_component' in container '/planning/scenario_planning/lane_driving/behavior_planning/behavior_planning_container'
+[autoware_scenario_selector_node-4] [INFO] [1796970865.400075706] [planning.scenario_planning.scenario_selector]: Waiting for current pose.
+[component_container_mt-2] [INFO] [1796970865.647380197] [planning.mission_planning.mission_planner]: waiting odometry... Route API is not ready.
+[component_container_mt-9] [ERROR] [1796970865.650066079] [planning.scenario_planning.parking.costmap_generator]: "base_link" passed to lookupTransform argument source_frame does not exist. 
+[component_container_mt-7] [INFO] [1796970865.665838221] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner]: waiting for scenario_topic
+[autoware_scenario_selector_node-4] [INFO] [1796970870.499929619] [planning.scenario_planning.scenario_selector]: Waiting for current pose.
+[component_container_mt-2] [INFO] [1796970870.647441002] [planning.mission_planning.mission_planner]: waiting odometry... Route API is not ready.
+[component_container_mt-7] [INFO] [1796970870.666949792] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner]: waiting for scenario_topic
+[component_container_mt-9] [ERROR] [1796970870.751144745] [planning.scenario_planning.parking.costmap_generator]: "base_link" passed to lookupTransform argument source_frame does not exist. 
+[autoware_scenario_selector_node-4] [INFO] [1796970875.499959260] [planning.scenario_planning.scenario_selector]: Waiting for current pose.
+[component_container_mt-2] [INFO] [1796970875.747377175] [planning.mission_planning.mission_planner]: waiting odometry... Route API is not ready.
+[component_container_mt-7] [INFO] [1796970875.765938735] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner]: waiting for scenario_topic
+[component_container_mt-9] [ERROR] [1796970875.849920738] [planning.scenario_planning.parking.costmap_generator]: Could not find a connection between 'map' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+[autoware_scenario_selector_node-4] [INFO] [1796970880.599902249] [planning.scenario_planning.scenario_selector]: Waiting for current pose.
+[component_container_mt-2] [INFO] [1796970880.747398149] [planning.mission_planning.mission_planner]: waiting odometry... Route API is not ready.
+[component_container_mt-7] [INFO] [1796970880.865635319] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner]: waiting for scenario_topic
+[component_container_mt-9] [ERROR] [1796970880.949861920] [planning.scenario_planning.parking.costmap_generator]: Could not find a connection between 'map' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+[autoware_scenario_selector_node-4] [INFO] [1796970882.299911969] [planning.scenario_planning.scenario_selector]: Waiting for route.
+[planning_evaluator-11] [WARN] [1796970882.316192249] [route_handler]: setMap() for invalid version map: 
+[component_container_mt-2] [INFO] [1796970883.260515710] [route_handler]: getMainLanelets: lanelet_sequence = [ids: 6960 ]
+[component_container_mt-2] [INFO] [1796970883.261097160] [planning.mission_planning.mission_planner]: initial pose - x: 100.000000, y: -248.100000, z: 0.000000
+[component_container_mt-2] [INFO] [1796970883.261124893] [planning.mission_planning.mission_planner]: initial orientation - qx: 0.000000, qy: 0.000000, qz: 0.000000, qw: 1.000000
+[component_container_mt-2] [INFO] [1796970883.261133855] [planning.mission_planning.mission_planner]: goal pose - x: 400.000000, y: -244.700000, z: 0.000000
+[component_container_mt-2] [INFO] [1796970883.261142063] [planning.mission_planning.mission_planner]: goal orientation - qx: 0.000000, qy: 0.000000, qz: 0.000000, qw: 1.000000
+[component_container_mt-7] [WARN] [1796970883.382788295] [route_handler]: setMap() for invalid version map: 
+[component_container_mt-7] [INFO] [1796970883.406266500] [planning.scenario_planning.lane_driving.behavior_planning.behavior_velocity_planner]: Waiting for pointcloud data
+[component_container_mt-7] [WARN] [1796970883.427034125] [route_handler]: setMap() for invalid version map: 
+[component_container_mt-8] [WARN] [1796970886.119061522] [route_handler]: setMap() for invalid version map: 
+[component_container_mt-7] [INFO] [1796970893.978432615] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner.goal_planner]: lane parking and freespace parking callbacks finished
+[component_container_mt-7] [WARN] [1796970894.269280253] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.744245, Ta: 5.700293, j: -0.229326, a_max: 1.430886, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970897.269810999] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.744245, Ta: 5.700293, j: -0.229326, a_max: 1.430886, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970900.271691835] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.744245, Ta: 5.700293, j: -0.229326, a_max: 1.430886, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970903.272229382] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.744245, Ta: 5.700293, j: -0.229326, a_max: 1.430886, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970906.369209522] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.744245, Ta: 5.700293, j: -0.229326, a_max: 1.430886, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970909.373777512] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.744245, Ta: 5.700293, j: -0.229326, a_max: 1.430886, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970912.477685127] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.744245, Ta: 5.700293, j: -0.229326, a_max: 1.430886, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970915.578746098] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.760831, Ta: 5.727527, j: -0.227166, a_max: 1.438599, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970918.677695771] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.744245, Ta: 5.700293, j: -0.229326, a_max: 1.430886, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970921.771693042] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.744245, Ta: 5.700293, j: -0.229326, a_max: 1.430886, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970924.773261797] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.744245, Ta: 5.700293, j: -0.229326, a_max: 1.430886, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970927.776566910] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.610601, Ta: 5.481600, j: -0.248354, a_max: 1.370024, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970930.873796493] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.610601, Ta: 5.481600, j: -0.248354, a_max: 1.370024, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970933.875493021] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.610601, Ta: 5.481600, j: -0.248354, a_max: 1.370024, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970936.878030666] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.610601, Ta: 5.481600, j: -0.248354, a_max: 1.370024, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970939.978317925] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.610601, Ta: 5.481600, j: -0.248354, a_max: 1.370024, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970943.076179205] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.610601, Ta: 5.481600, j: -0.248354, a_max: 1.370024, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970946.174408225] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.610601, Ta: 5.481600, j: -0.248354, a_max: 1.370024, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970949.175227640] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.610601, Ta: 5.481600, j: -0.248354, a_max: 1.370024, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970952.274204468] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.610601, Ta: 5.481600, j: -0.248354, a_max: 1.370024, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970955.370663928] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.610601, Ta: 5.481600, j: -0.248354, a_max: 1.370024, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970958.374372281] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.610601, Ta: 5.481600, j: -0.248354, a_max: 1.370024, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970961.471101227] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.610601, Ta: 5.481600, j: -0.248354, a_max: 1.370024, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970964.477819984] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.610601, Ta: 5.481600, j: -0.248354, a_max: 1.370024, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970967.577102369] [behavior_path_planner.path_shifter]: Acc limit is too small to be applied. Tj: -1.610601, Ta: 5.481600, j: -0.248354, a_max: 1.370024, acc_limit: 0.400000
+[component_container_mt-7] [WARN] [1796970970.371243001] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner.RTCInterface[avoidance_by_lane_change_right]]: [updateCooperateStatus] uuid : c821d99f2cb6bfedf116b898b19b5423 cannot transit from WAITING_FOR_EXECUTION to SUCCEEDED
+[component_container_mt-7] 
+[component_container_mt-7] [WARN] [1796970970.371286051] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner.RTCInterface[avoidance_by_lane_change_left]]: [updateCooperateStatus] uuid : dc216f950275f154f9a8d7da410ab40b cannot transit from WAITING_FOR_EXECUTION to SUCCEEDED
+[component_container_mt-7] 
+[component_container_mt-7] [WARN] [1796970970.371329953] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner.RTCInterface[avoidance_by_lane_change_right]]: [updateCooperateStatus] uuid : c821d99f2cb6bfedf116b898b19b5423 cannot transit from WAITING_FOR_EXECUTION to SUCCEEDED
+[component_container_mt-7] 
+[component_container_mt-7] [WARN] [1796970970.371335026] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner.RTCInterface[avoidance_by_lane_change_left]]: [updateCooperateStatus] uuid : dc216f950275f154f9a8d7da410ab40b cannot transit from WAITING_FOR_EXECUTION to SUCCEEDED
+[component_container_mt-7] 
+[component_container_mt-7] [WARN] [1796970981.869897454] [behavior_path_planner.path_shifter]: shift start point and end point can't be adjoining Maybe shift length is too short?
+[component_container_mt-7] [WARN] [1796970984.967075928] [behavior_path_planner.path_shifter]: shift start point and end point can't be adjoining Maybe shift length is too short?
+[component_container_mt-7] [WARN] [1796970987.971385256] [behavior_path_planner.path_shifter]: shift start point and end point can't be adjoining Maybe shift length is too short?
+[component_container_mt-7] [WARN] [1796970990.971582187] [behavior_path_planner.path_shifter]: shift start point and end point can't be adjoining Maybe shift length is too short?
+[component_container_mt-7] [WARN] [1796970994.071301853] [behavior_path_planner.path_shifter]: shift start point and end point can't be adjoining Maybe shift length is too short?
+[component_container_mt-7] [WARN] [1796970997.169420731] [behavior_path_planner.path_shifter]: shift start point and end point can't be adjoining Maybe shift length is too short?
+[component_container_mt-7] [WARN] [1796971000.267758924] [behavior_path_planner.path_shifter]: shift start point and end point can't be adjoining Maybe shift length is too short?
+[component_container_mt-7] [WARN] [1796971003.370056148] [behavior_path_planner.path_shifter]: shift start point and end point can't be adjoining Maybe shift length is too short?

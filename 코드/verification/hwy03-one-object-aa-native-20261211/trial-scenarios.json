@@ -1,0 +1,52 @@
+{
+  "HWY-01": {
+    "name": "합류 후 본선 주행",
+    "map": "carla-town06-highway",
+    "start": [
+      80.0,
+      -237.6
+    ],
+    "goal": [
+      625.0,
+      -152.53
+    ],
+    "objects": []
+  },
+  "HWY-02": {
+    "name": "곡선 램프 진출",
+    "map": "carla-town06-highway",
+    "start": [
+      300.0,
+      -137.2
+    ],
+    "goal": [
+      560.0,
+      24.2
+    ],
+    "goal_yaw_deg": 180.0,
+    "objects": []
+  },
+  "HWY-03": {
+    "name": "본선 차단물 정지",
+    "map": "carla-town06-highway",
+    "start": [
+      100.0,
+      -248.1
+    ],
+    "goal": [
+      400.0,
+      -248.2
+    ],
+    "objects": [
+      {
+        "id": 194,
+        "class": "CAR",
+        "x": 260.0,
+        "y": -248.2,
+        "vx": 0.0,
+        "length": 4.5,
+        "width": 1.9
+      }
+    ]
+  }
+}

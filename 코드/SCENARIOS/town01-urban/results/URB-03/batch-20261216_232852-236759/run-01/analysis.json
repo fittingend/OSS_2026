@@ -1,0 +1,43 @@
+{
+  "scenario": "URB-03",
+  "goal_error_m": 0.048,
+  "intermediate_stops": [
+    {
+      "x": 225.217,
+      "y": -1.946,
+      "time_s": 21.616,
+      "duration_s": 1.4,
+      "resumed": true
+    },
+    {
+      "x": 225.373,
+      "y": -1.946,
+      "time_s": 23.491,
+      "duration_s": 1.1,
+      "resumed": true
+    }
+  ],
+  "stopped_then_restarted": true,
+  "input_events": [
+    {
+      "event": "inputs_started",
+      "scenario": "URB-03",
+      "mono_ns": 5567040568400,
+      "signal_group_id": 29952
+    },
+    {
+      "event": "object_started",
+      "scenario": "URB-03",
+      "mono_ns": 5584241126322,
+      "object_id": 212,
+      "x": 225.0,
+      "y": -7.0
+    },
+    {
+      "event": "object_cleared",
+      "scenario": "URB-03",
+      "mono_ns": 5606241168744,
+      "object_id": 212
+    }
+  ]
+}

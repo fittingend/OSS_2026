@@ -1,0 +1,316 @@
+[ap] SOME/IP 주소 10.89.0.92 — 매니페스트 19개를 고친 사본을 씁니다 (/run/ap-etc)
+[ap] unicast-address 10.89.0.92 — 이미 있습니다
+[ap] MMF_DDS_DOMAIN_ID=42
+[ap] PARA_CONF=/run/ap-etc PARA_LOG_LEVEL=error (EM 직접 기동)
+Log level set to: [0;1;93m[Warning][m
+[0;90m2026-12-16 14:31:58.358 [0;1;93m[Warning][m: RouDi not found - waiting ...
+Log level set to: [0;1;93m[Warning][m
+Reserving 92775704 bytes in the shared memory [iceoryx_mgmt]
+Log level set to: [0;1;93m[Warning][m
+[0;90m2026-12-16 14:31:58.362 [0;1;93m[Warning][m: RouDi not found - waiting ...
+[ Reserving shared memory successful ] 
+Reserving 484809200 bytes in the shared memory [root]
+[ Reserving shared memory successful ] 
+RouDi is ready for clients
+[0;90m2026-12-16 14:31:58.659 [0;1;93m[Warning][m: ... RouDi found.
+[0;90m2026-12-16 14:31:58.663 [0;1;93m[Warning][m: ... RouDi found.
+Log level set to: [0;1;93m[Warning][m
+Log level set to: [0;1;93m[Warning][m
+[INFO] [1797431519.221841056] [servicecreator.config]: 값 추적 켜짐 — 송수신 값을 로그로 남깁니다.
+2026/12/16 14:31:59.225220   57526027 000 ECU1 OTC- OTAC log info V 2 [[OTAClient] DDS service initialized for client= autosar_ota_client]
+[ 5752.602915]~DLT~  198~ERROR    ~dlt_user_log_send_log: File size (0 bytes) reached to defined maximum size (0 bytes)
+[OTAClient] Configuration loaded: path=/opt/ap/opt/OTAClient/etc/ota_client_config.json, client=autosar_ota_client, domain=42
+Log level set to: [0;1;93m[Warning][m
+[INFO] [1797431519.234395118] [servicecreator.config]: 값 추적 켜짐 — 송수신 값을 로그로 남깁니다.
+Log level set to: [0;1;93m[Warning][m
+2026/12/16 14:31:59.225457   57526029 001 ECU1 OTC- OTAC log info V 6 [[OTAClient] Configuration loaded: path= /opt/ap/opt/OTAClient/etc/ota_client_config.json , client= autosar_ota_client , domain= 42]
+[OTAClient] Registration request published: client=autosar_ota_client, retry_ms=2000
+[INFO] [1797431519.246463287] [servicecreator.ap]: EM 에 kRunning 보고
+[INFO] [1797431519.262790578] [servicecreator.ap]: Skeleton offer 1/1
+2026/12/16 14:31:59.263269   57526407 000 ECU1 PLAA PLAA log warn V 1 [Route state Event 10604 has no subscriber yet]
+[ 5752.640791]~DLT~  219~ERROR    ~dlt_user_log_send_log: File size (0 bytes) reached to defined maximum size (0 bytes)
+[INFO] [1797431519.264959168] [servicecreator.ap]: [TRAJECTORY] StartFindService — Service 2317 을 기다린다
+[INFO] [1797431519.264977340] [servicecreator.ap]: [TRAJECTORY] 제공자 없음 — (재)등장을 기다린다
+PLAA_CONFIG simulation=1
+PLAA_DEMO_SPEED accel=1.000 decel=-1.000 m/s^2
+[INFO] [1797431519.266098959] [servicecreator.ap]: [ROUTE_STATE] Service 1814 대기
+[INFO] [1797431519.266333543] [servicecreator.ap]: [METHOD] StartFindService — Service 1817 을 기다린다
+[INFO] [1797431519.266341221] [servicecreator]: Service Creator 기동 — 입력 Events 11 / 입력 Methods 3 / 출력 Events 1, AP 채널: para (ara::com) (연결됨)
+[INFO] [1797431519.266335434] [servicecreator.ap]: [METHOD] 제공자 없음 — (재)등장을 기다린다
+[INFO] [1797431519.267330966] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=391467 name=''
+[WARN] [1797431519.269146593] [servicecreator.ap]: [VECTOR_MAP] 구독자 없음 — 송신 보류 (no clients)
+[WARN] [1797431519.269181140] [servicecreator]: [VECTOR_MAP] 구독자 없음 — 값을 보관하고 재시도한다
+[INFO] [1797431519.331858691] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[WARN] [1797431519.332050544] [servicecreator.ap]: [OBJECTS] 구독자 없음 — 송신 보류 (no clients)
+[INFO] [1797431519.367880396] [servicecreator.ap]: [ROUTE] Event 10602 및 상태 Event 10604 구독
+[INFO] [1797431519.369716600] [servicecreator.ap]: [METHOD] 제공자 발견 — service 1817 instance 1
+[INFO] [1797431519.376295896] [servicecreator.ap]: [TRAJECTORY] 제공자 발견 — service 2317 instance 1
+[INFO] [1797431519.377221968] [servicecreator.ap]: [TRAJECTORY] Subscribe(1) — 수신 대기
+[INFO] [1797431519.442013860] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431519.551918278] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431519.552149793] [servicecreator.ap]: [OBJECTS] 송신 회복 — 보류 중 버린 2 건
+[INFO] [1797431519.656169388] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431519.658132683] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 시작
+[INFO] [1797431519.661903295] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431519.772107328] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431519.881957252] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431519.991947028] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431520.101874566] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431520.170993057] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431520.212587035] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431520.322390381] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431520.431775040] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431520.541836780] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431520.652285431] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431520.671726249] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431520.762029600] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431520.871776711] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431520.981784547] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431521.049169940] [servicecreator.ap]: [OPERATION_MODE] 송신 값 mode=1 in_transition=0
+[INFO] [1797431521.049421590] [servicecreator.ap]: [OPERATION_MODE] 송신 시작
+[INFO] [1797431521.091842718] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431521.159672585] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431521.202695511] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+2026/12/16 14:31:59.236750   57526142 002 ECU1 OTC- OTAC log info V 4 [[OTAClient] Registration request published: client= autosar_ota_client , retry_ms= 2000]
+[OTAClient] Registration request published: client=autosar_ota_client, retry_ms=4000
+[INFO] [1797431521.311783679] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431521.421737592] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431521.531912191] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431521.642396928] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431521.662214760] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431521.752110442] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431521.862272545] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431521.972239037] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431522.082061194] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431522.158912285] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431522.191831158] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431522.302135863] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431522.412062140] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431522.522070141] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431522.632430477] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431522.658035962] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431522.742085940] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431522.852272985] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431522.962706817] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431523.072131693] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431523.161605110] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431523.181833227] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431523.291907332] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431523.402458354] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431523.511937045] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431523.622689494] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431523.664677416] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431523.732416483] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431523.842353289] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431523.952129130] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431524.062181575] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431524.162785366] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431524.171818485] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431524.225471938] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=391467 name=''
+[INFO] [1797431524.235849754] [servicecreator.ap]: [VECTOR_MAP] 송신 회복 — 보류 중 버린 1 건
+[INFO] [1797431524.235986752] [servicecreator]: [VECTOR_MAP] 전송 회복 — 지도 주기 전송 유지
+PLAA_MAP received bytes=391467 duplicate=0 static_duplicate=0
+PLAA_MAP decode_start bytes=391467 generation=1
+[INFO] [1797431524.281895034] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+PLAA_MAP ready generation=1
+[INFO] [1797431524.391917551] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431524.501749082] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431524.612103857] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431524.662728832] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431524.722421557] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431524.832032865] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431524.942149425] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431525.051975833] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431525.162097040] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431525.172848871] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+2026/12/16 14:32:01.238942   57546164 003 ECU1 OTC- OTAC log info V 4 [[OTAClient] Registration request published: client= autosar_ota_client , retry_ms= 4000]
+[OTAClient] Registration request published: client=autosar_ota_client, retry_ms=8000
+[INFO] [1797431525.272054661] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431525.382222873] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431525.491869230] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431525.601773632] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431525.662381918] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431525.711947912] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431525.822161779] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431525.932450807] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431526.042008597] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431526.152256339] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431526.161848504] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431526.262070218] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431526.371911932] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431526.482446224] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431526.592549342] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431526.657661431] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431526.702152277] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431526.812159101] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431526.922312198] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431527.031974754] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431527.142145447] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431527.164394654] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431527.252264920] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431527.362148085] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431527.472118244] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431527.581820924] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431527.661942038] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431527.692079499] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431527.801874925] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431527.911985834] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431528.022061545] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431528.132176265] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431528.172454719] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431528.242232495] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431528.351873655] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431528.462214385] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431528.571951560] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431528.667034326] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431528.682160414] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431528.792155971] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431528.902585815] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431529.012182988] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431529.122725726] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431529.169053811] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431529.225442440] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=391467 name=''
+[INFO] [1797431529.231833662] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+PLAA_MAP received bytes=391467 duplicate=1 static_duplicate=1
+[INFO] [1797431529.342204031] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431529.452344212] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431529.562195119] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431529.663188404] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431529.671828359] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431529.782145080] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431529.892114339] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431530.002895831] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431530.112105835] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431530.162636854] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431530.222130439] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431530.332003251] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431530.442429398] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431530.552201878] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431530.661783871] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431530.661806308] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431530.772071151] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431530.882243889] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431530.992301056] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431531.102200343] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431531.163917354] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431531.212043312] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431531.322132993] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431531.432317062] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431531.541967373] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431531.651965484] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431531.659495244] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431531.762288989] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431531.872109150] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431531.982399002] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431532.092185183] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431532.159747543] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431532.202156655] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431532.312117822] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431532.422024348] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431532.532256429] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431532.642047358] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431532.662487015] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431532.752122413] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431532.862223042] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431532.972439184] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431533.082184127] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431533.161903695] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431533.192160511] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+2026/12/16 14:32:05.243309   57586207 004 ECU1 OTC- OTAC log info V 4 [[OTAClient] Registration request published: client= autosar_ota_client , retry_ms= 8000]
+[OTAClient] Registration request published: client=autosar_ota_client, retry_ms=16000
+[INFO] [1797431533.302346758] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431533.412085696] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431533.522777349] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431533.632419301] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431533.664373210] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431533.742073462] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431533.852292952] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431533.961932735] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431534.072059095] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431534.167701544] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431534.181886867] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431534.225408237] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=391467 name=''
+PLAA_MAP received bytes=391467 duplicate=0 static_duplicate=1
+[INFO] [1797431534.292166976] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431534.402498878] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431534.512126872] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431534.622164065] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431534.659249983] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431534.732331854] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431534.841986703] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431534.952248488] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431535.062141640] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431535.162307337] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431535.171817767] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431535.282306503] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431535.392427885] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431535.502931550] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431535.612237636] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431535.665695423] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431535.722773664] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431535.832159121] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431535.942264590] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431536.052290908] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431536.161765831] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431536.165901598] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431536.272088968] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431536.382171535] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431536.492493515] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431536.601920062] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431536.663226694] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431536.712041094] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431536.822181050] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431536.931771141] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431537.042253537] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431537.152168432] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431537.165021294] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431537.262434340] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431537.372089761] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431537.482130290] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431537.592167559] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431537.662766469] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431537.702791512] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431537.812074923] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431537.921979976] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431538.032503016] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431538.142164543] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431538.166790878] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431538.252264459] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431538.362123479] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431538.472219760] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431538.582012306] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431538.661744325] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431538.691798808] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431538.803325557] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431538.911862034] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431539.022581901] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431539.131945011] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431539.167533536] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797431539.225386671] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=391467 name=''
+PLAA_MAP received bytes=391467 duplicate=1 static_duplicate=1
+[INFO] [1797431539.242009912] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431539.352028655] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431539.462392987] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431539.572073881] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797431539.680898549] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1797431539.681259451] [servicecreator]: [VECTOR_MAP] ROS 수신 1 / AP 전달 5 / 송신비용 avg 8091.7us max 10507.7us
+[INFO] [1797431539.681270898] [servicecreator]: [OBJECTS] ROS 수신 185 / AP 전달 185 / 송신비용 avg 482.1us max 3869.7us
+[INFO] [1797431539.681273313] [servicecreator]: [OCCUPANCY_GRID] ROS 수신 40 / AP 전달 40 / 송신비용 avg 1567.8us max 3137.3us
+[INFO] [1797431539.681275165] [servicecreator]: [OPERATION_MODE] ROS 수신 1 / AP 전달 1 / 송신비용 avg 315.8us max 315.8us
+[INFO] [1797431539.681378562] [servicecreator.ap]: [OBJECTS] 시도 185 / 성공 183 / 구독자없음 2 / 실패 0
+[INFO] [1797431539.681381276] [servicecreator.ap]: [OCCUPANCY_GRID] 시도 40 / 성공 40 / 구독자없음 0 / 실패 0
+[INFO] [1797431539.681382758] [servicecreator.ap]: [OPERATION_MODE] 시도 1 / 성공 1 / 구독자없음 0 / 실패 0
+[INFO] [1797431539.681384068] [servicecreator.ap]: [VECTOR_MAP] 시도 5 / 성공 4 / 구독자없음 1 / 실패 0
+2026/12/16 14:31:59.267730   57526452 001 ECU1 PLAA PLAA log info V 1 [Planning services active]
+2026/12/16 14:31:59.267755   57526452 002 ECU1 PLAA PLAA log info V 1 [Waiting for map, Lanelet route, odometry and operation mode]
+2026/12/16 14:31:59.459286   57528367 003 ECU1 PLAA PLAA log info V 1 [Subscribed to Service Creator 4308]
+2026/12/16 14:32:04.289477   57576669 004 ECU1 PLAA PLAA log info V 1 [Lanelet map ready for live planning]
+[ 5773.154540]~DLT~  219~INFO     ~FIFO /tmp/dlt cannot be opened. Retrying later...
+2026/12/16 14:32:19.784781   57731622 000 ECU1 CM-- PARA log error V 1 [[AsioTcpServer] accept error: Operation aborted. | operator():161 | Thread:133389745362496]
+[ 5773.162420]~DLT~  117~ERROR    ~dlt_user_log_send_log: File size (0 bytes) reached to defined maximum size (0 bytes)
+2026/12/16 14:32:13.251404   57666288 005 ECU1 OTC- OTAC log info V 4 [[OTAClient] Registration request published: client= autosar_ota_client , retry_ms= 16000]
+[ 5773.164488]~DLT~  198~INFO     ~FIFO /tmp/dlt cannot be opened. Retrying later...
+[ 5773.168456]~DLT~  117~INFO     ~FIFO /tmp/dlt cannot be opened. Retrying later...
+[ 5774.386906]~DLT~   54~INFO     ~FIFO /tmp/dlt cannot be opened. Retrying later...
+[0;90m2026-12-16 14:32:21.793 [0;1;93m[Warning][m: Application Exe_ServiceCreator not responding (last response 1548 milliseconds ago) --> removing it
+[ 5776.398098]~DLT~    7~INFO     ~FIFO /tmp/dlt cannot be opened. Retrying later...

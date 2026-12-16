@@ -1,0 +1,1 @@
+max_vel_mps=25.0 topic=/planning/scenario_planning/max_velocity_default
