@@ -1,0 +1,24 @@
+{
+  "scenario": "HWY-03",
+  "goal_error_m": 150.051,
+  "intermediate_stops": [
+    {
+      "x": 249.888,
+      "y": -248.111,
+      "time_s": 25.15,
+      "duration_s": 44.825,
+      "resumed": false
+    }
+  ],
+  "stopped_then_restarted": false,
+  "input_events": [
+    {
+      "event": "inputs_started",
+      "scenario": "HWY-03",
+      "count": 5,
+      "stamp_sec": 1797452483,
+      "stamp_nsec": 807250082,
+      "mono_ns": 19958595843316
+    }
+  ]
+}

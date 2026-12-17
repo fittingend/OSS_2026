@@ -1,0 +1,18 @@
+{
+  "odometry_samples": 2801,
+  "trajectory_messages": 561,
+  "max_actual_speed_kph": 35.538,
+  "max_trajectory_speed_kph": 36.015,
+  "displacement_m": 149.65,
+  "travel_distance_m": 149.65,
+  "last_speed_kph": 0.0,
+  "max_x": 249.955,
+  "first_xy": [
+    100.30471585952168,
+    -248.09994498001427
+  ],
+  "last_xy": [
+    249.9550326441621,
+    -248.11088751576213
+  ]
+}

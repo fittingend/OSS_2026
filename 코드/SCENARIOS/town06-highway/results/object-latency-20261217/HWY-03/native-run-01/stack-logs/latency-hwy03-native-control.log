@@ -1,0 +1,294 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-16-18-31-47-719483-ROG-Zephyrus-702651
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [component_container_mt-1]: process started with pid [702792]
+[INFO] [robot_state_publisher-2]: process started with pid [702794]
+[INFO] [autoware_duplicated_node_checker_node-3]: process started with pid [702796]
+[INFO] [processing_time_checker_node-4]: process started with pid [702798]
+[INFO] [service_log_checker_node-5]: process started with pid [702800]
+[INFO] [component_container-6]: process started with pid [702802]
+[INFO] [autoware_topic_state_monitor_node-7]: process started with pid [702804]
+[INFO] [autoware_topic_state_monitor_node-8]: process started with pid [702806]
+[INFO] [autoware_topic_state_monitor_node-9]: process started with pid [702808]
+[INFO] [autoware_topic_state_monitor_node-10]: process started with pid [702810]
+[INFO] [autoware_topic_state_monitor_node-11]: process started with pid [702812]
+[INFO] [autoware_topic_state_monitor_node-12]: process started with pid [702814]
+[INFO] [autoware_topic_state_monitor_node-13]: process started with pid [702816]
+[INFO] [autoware_topic_state_monitor_node-14]: process started with pid [702818]
+[INFO] [autoware_topic_state_monitor_node-15]: process started with pid [702820]
+[INFO] [autoware_topic_state_monitor_node-16]: process started with pid [702822]
+[INFO] [autoware_topic_state_monitor_node-17]: process started with pid [702826]
+[INFO] [component_container-18]: process started with pid [702829]
+[INFO] [component_container-19]: process started with pid [702841]
+[INFO] [autoware_diagnostic_graph_aggregator_node-20]: process started with pid [702844]
+[INFO] [component_state_diagnostics-21]: process started with pid [702850]
+[INFO] [autoware_hazard_status_converter_node-22]: process started with pid [702860]
+[INFO] [autoware_mrm_handler_node-23]: process started with pid [702868]
+[INFO] [autoware_dummy_diag_publisher_node-24]: process started with pid [702876]
+[INFO] [component_container_mt-25]: process started with pid [702879]
+[INFO] [component_container_mt-26]: process started with pid [702885]
+[INFO] [control_evaluator-27]: process started with pid [702890]
+[INFO] [component_container_mt-28]: process started with pid [702895]
+[INFO] [web_server.py-29]: process started with pid [702899]
+[INFO] [initial_pose_adaptor_node-30]: process started with pid [702901]
+[INFO] [routing_adaptor_node-31]: process started with pid [702907]
+[INFO] [component_container_mt-32]: process started with pid [702913]
+[INFO] [autoware_vehicle_door_simulator_node-33]: process started with pid [702917]
+[INFO] [autoware_simple_planning_simulator_node-34]: process started with pid [702919]
+[robot_state_publisher-2] [INFO] [1797445909.477688786] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1797445909.477836804] [robot_state_publisher]: got segment camera0/camera_link
+[robot_state_publisher-2] [INFO] [1797445909.477849055] [robot_state_publisher]: got segment camera0/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797445909.477856915] [robot_state_publisher]: got segment camera1/camera_link
+[robot_state_publisher-2] [INFO] [1797445909.477864059] [robot_state_publisher]: got segment camera1/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797445909.477871305] [robot_state_publisher]: got segment camera2/camera_link
+[robot_state_publisher-2] [INFO] [1797445909.477878222] [robot_state_publisher]: got segment camera2/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797445909.477885253] [robot_state_publisher]: got segment camera3/camera_link
+[robot_state_publisher-2] [INFO] [1797445909.477892459] [robot_state_publisher]: got segment camera3/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797445909.477899757] [robot_state_publisher]: got segment camera4/camera_link
+[robot_state_publisher-2] [INFO] [1797445909.477906922] [robot_state_publisher]: got segment camera4/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797445909.477913953] [robot_state_publisher]: got segment camera5/camera_link
+[robot_state_publisher-2] [INFO] [1797445909.477920988] [robot_state_publisher]: got segment camera5/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797445909.477928124] [robot_state_publisher]: got segment gnss_link
+[robot_state_publisher-2] [INFO] [1797445909.477935423] [robot_state_publisher]: got segment sensor_kit_base_link
+[robot_state_publisher-2] [INFO] [1797445909.477942725] [robot_state_publisher]: got segment tamagawa/imu_link
+[robot_state_publisher-2] [INFO] [1797445909.477949680] [robot_state_publisher]: got segment traffic_light_left_camera/camera_link
+[robot_state_publisher-2] [INFO] [1797445909.477956856] [robot_state_publisher]: got segment traffic_light_left_camera/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797445909.477963673] [robot_state_publisher]: got segment traffic_light_right_camera/camera_link
+[robot_state_publisher-2] [INFO] [1797445909.477970699] [robot_state_publisher]: got segment traffic_light_right_camera/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797445909.477977639] [robot_state_publisher]: got segment velodyne_left
+[robot_state_publisher-2] [INFO] [1797445909.477984910] [robot_state_publisher]: got segment velodyne_left_base_link
+[robot_state_publisher-2] [INFO] [1797445909.477992124] [robot_state_publisher]: got segment velodyne_rear
+[robot_state_publisher-2] [INFO] [1797445909.477998772] [robot_state_publisher]: got segment velodyne_rear_base_link
+[robot_state_publisher-2] [INFO] [1797445909.478005314] [robot_state_publisher]: got segment velodyne_right
+[robot_state_publisher-2] [INFO] [1797445909.478012250] [robot_state_publisher]: got segment velodyne_right_base_link
+[robot_state_publisher-2] [INFO] [1797445909.478019347] [robot_state_publisher]: got segment velodyne_top
+[robot_state_publisher-2] [INFO] [1797445909.478026334] [robot_state_publisher]: got segment velodyne_top_base_link
+[autoware_topic_state_monitor_node-11] [INFO] [1797445909.496649171] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[component_container_mt-1] [INFO] [1797445909.501041387] [pointcloud_container_control]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+[component_container_mt-1] [INFO] [1797445909.503307919] [pointcloud_container_control]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[component_container_mt-1] [INFO] [1797445909.503473226] [pointcloud_container_control]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[autoware_topic_state_monitor_node-13] [INFO] [1797445909.527883806] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445909.531203995] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-7] [INFO] [1797445909.533609793] [system.topic_state_monitor_vector_map]: /map/vector_map has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797445909.537606540] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[component_container-6] [INFO] [1797445909.546414122] [system.component_state_monitor.container]: Load Library: /opt/autoware/lib/libautoware_component_state_monitor.so
+[component_container-6] [INFO] [1797445909.548089754] [system.component_state_monitor.container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::component_state_monitor::StateMonitor>
+[component_container-6] [INFO] [1797445909.548134730] [system.component_state_monitor.container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::component_state_monitor::StateMonitor>
+[autoware_topic_state_monitor_node-10] [INFO] [1797445909.565658665] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/pointcloud_container/glog_component_control' in container '/pointcloud_container_control'
+[autoware_simple_planning_simulator_node-34] [INFO] [1797445909.583331916] [simulation.simple_planning_simulator]: waiting initialization...
+[autoware_topic_state_monitor_node-14] [INFO] [1797445909.591359710] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797445909.600414882] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-17] [INFO] [1797445909.602007076] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-16] [INFO] [1797445909.614047469] [system.topic_state_monitor_system_emergency_control_cmd]: /system/emergency/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_mrm_handler_node-23] [INFO] [1797445909.662729226] [system.mrm_handler]: waiting for operation_mode_availability msg...
+[autoware_topic_state_monitor_node-15] [INFO] [1797445909.668031027] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/system/component_state_monitor/component' in container '/system/component_state_monitor/container'
+[control_evaluator-27] [WARN] [1797445909.794539934] [route_handler]: setMap() for invalid version map: 
+[autoware_mrm_handler_node-23] [INFO] [1797445909.862601183] [system.mrm_handler]: waiting for mrm comfortable stop to become available...
+[web_server.py-29]  * Running on http://localhost:8888/ (Press CTRL+C to quit)
+[component_container_mt-25] [INFO] [1797445909.926322674] [control.control_container]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+[component_container_mt-25] [INFO] [1797445909.927320683] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[component_container_mt-25] [INFO] [1797445909.927351917] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[component_container-19] [INFO] [1797445909.937107076] [system.mrm_emergency_stop_operator.mrm_emergency_stop_operator_container]: Load Library: /opt/autoware/lib/libautoware_mrm_emergency_stop_operator_component.so
+[component_container-19] [INFO] [1797445909.938812677] [system.mrm_emergency_stop_operator.mrm_emergency_stop_operator_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::mrm_emergency_stop_operator::MrmEmergencyStopOperator>
+[component_container-19] [INFO] [1797445909.938865972] [system.mrm_emergency_stop_operator.mrm_emergency_stop_operator_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::mrm_emergency_stop_operator::MrmEmergencyStopOperator>
+[component_container_mt-26] [INFO] [1797445909.954971062] [control.control_check_container]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+[component_container_mt-26] [INFO] [1797445909.955630904] [control.control_check_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[component_container_mt-26] [INFO] [1797445909.955661529] [control.control_check_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[component_container_mt-25] [INFO] [1797445909.961599453] [control.control_container]: Load Library: /opt/autoware/lib/libcontroller_node.so
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/glog_control_container_component' in container '/control/control_container'
+[component_container_mt-25] [INFO] [1797445909.971412440] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::motion::control::trajectory_follower_node::Controller>
+[component_container_mt-25] [INFO] [1797445909.971460407] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::motion::control::trajectory_follower_node::Controller>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/system/mrm_emergency_stop_operator' in container '/system/mrm_emergency_stop_operator/mrm_emergency_stop_operator_container'
+[component_container_mt-26] [INFO] [1797445909.978969694] [control.control_check_container]: Load Library: /opt/autoware/lib/libautoware_lane_departure_checker.so
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/glog_control_check_container_component' in container '/control/control_check_container'
+[component_container_mt-26] [INFO] [1797445909.988699211] [control.control_check_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::lane_departure_checker::LaneDepartureCheckerNode>
+[component_container_mt-26] [INFO] [1797445909.988739859] [control.control_check_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::lane_departure_checker::LaneDepartureCheckerNode>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/autoware_state' in container '/adapi/container'
+[component_container_mt-26] [INFO] [1797445910.053087337] [control.control_check_container]: Load Library: /opt/autoware/lib/libautoware_control_validator_component.so
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/trajectory_follower/lane_departure_checker_node' in container '/control/control_check_container'
+[component_container_mt-26] [INFO] [1797445910.055558250] [control.control_check_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::control_validator::ControlValidator>
+[component_container_mt-26] [INFO] [1797445910.055600172] [control.control_check_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::control_validator::ControlValidator>
+[component_container_mt-25] [INFO] [1797445910.066646527] [control.control_container]: Load Library: /opt/autoware/lib/libautoware_external_cmd_selector_node.so
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/diagnostics' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/trajectory_follower/controller_node_exe' in container '/control/control_container'
+[component_container_mt-25] [INFO] [1797445910.069526282] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::external_cmd_selector::ExternalCmdSelector>
+[component_container_mt-25] [INFO] [1797445910.069567652] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::external_cmd_selector::ExternalCmdSelector>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/fail_safe' in container '/adapi/container'
+[component_container_mt-25] [INFO] [1797445910.094739529] [control.trajectory_follower.controller_node_exe]: Waiting for acceleration data
+[component_container_mt-25] [INFO] [1797445910.094808954] [control.trajectory_follower.controller_node_exe]: Control is skipped since input data is not ready.
+[component_container_mt-26] [INFO] [1797445910.111655154] [control.control_check_container]: Load Library: /opt/autoware/lib/libautoware_autonomous_emergency_braking_node.so
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/control_validator' in container '/control/control_check_container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/heartbeat' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/external_cmd_selector' in container '/control/control_container'
+[component_container_mt-25] [INFO] [1797445910.125111260] [control.control_container]: Load Library: /opt/autoware/lib/libautoware_external_cmd_converter.so
+[component_container_mt-25] [INFO] [1797445910.129227312] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::external_cmd_converter::ExternalCmdConverterNode>
+[component_container_mt-25] [INFO] [1797445910.129279847] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::external_cmd_converter::ExternalCmdConverterNode>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/interface' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/external_cmd_converter' in container '/control/control_container'
+[component_container_mt-25] [INFO] [1797445910.160290266] [control.control_container]: Load Library: /opt/autoware/lib/libautoware_shift_decider_node.so
+[component_container_mt-25] [INFO] [1797445910.163398242] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::shift_decider::ShiftDecider>
+[component_container_mt-25] [INFO] [1797445910.163435056] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::shift_decider::ShiftDecider>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/localization' in container '/adapi/container'
+[component_container_mt-26] [INFO] [1797445910.190077208] [control.trajectory_follower.lane_departure_checker_node]: waiting for current_twist msg...
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/autoware_shift_decider' in container '/control/control_container'
+[component_container_mt-25] [INFO] [1797445910.195495920] [control.control_container]: Load Library: /opt/autoware/lib/libvehicle_cmd_gate_node.so
+[component_container_mt-25] [INFO] [1797445910.202023373] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::vehicle_cmd_gate::VehicleCmdGate>
+[component_container_mt-25] [INFO] [1797445910.202067426] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::vehicle_cmd_gate::VehicleCmdGate>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/motion' in container '/adapi/container'
+[component_container_mt-26] [INFO] [1797445910.210631512] [control.control_check_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::motion::control::autonomous_emergency_braking::AEB>
+[component_container_mt-26] [INFO] [1797445910.210678087] [control.control_check_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::motion::control::autonomous_emergency_braking::AEB>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/operation_mode' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/perception' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/autonomous_emergency_braking' in container '/control/control_check_container'
+[component_container_mt-26] [INFO] [1797445910.306181379] [control.control_check_container]: Load Library: /opt/autoware/lib/libautoware_collision_detector.so
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/vehicle_cmd_gate' in container '/control/control_container'
+[component_container_mt-26] [INFO] [1797445910.309487395] [control.control_check_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::collision_detector::CollisionDetectorNode>
+[component_container_mt-26] [INFO] [1797445910.309538225] [control.control_check_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::collision_detector::CollisionDetectorNode>
+[component_container_mt-25] [INFO] [1797445910.318184445] [control.control_container]: Load Library: /opt/autoware/lib/libautoware_operation_mode_transition_manager_node.so
+[component_container_mt-25] [INFO] [1797445910.323823172] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::operation_mode_transition_manager::OperationModeTransitionManager>
+[component_container_mt-25] [INFO] [1797445910.323872164] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::operation_mode_transition_manager::OperationModeTransitionManager>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/planning' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/collision_detector' in container '/control/control_check_container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/autoware_operation_mode_transition_manager' in container '/control/control_container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/routing' in container '/adapi/container'
+[component_container_mt-25] [WARN] [1797445910.407375145] [control.vehicle_cmd_gate]: emergency_state_heartbeat_received_time_ is false
+[component_container_mt-25] [INFO] [1797445910.407444046] [control.vehicle_cmd_gate]: waiting topics...
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/vehicle' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/vehicle_info' in container '/adapi/container'
+[component_container_mt-26] [INFO] [1797445910.471518940] [control.collision_detector]: waiting for current odometry...
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/vehicle_door' in container '/adapi/container'
+[component_container_mt-25] [WARN] [1797445910.507297922] [control.vehicle_cmd_gate]: emergency_state_heartbeat_received_time_ is false
+[component_container_mt-25] [WARN] [1797445910.607530728] [control.vehicle_cmd_gate]: emergency_state_heartbeat_received_time_ is false
+[component_container_mt-25] [WARN] [1797445910.707508235] [control.vehicle_cmd_gate]: emergency_state_heartbeat_received_time_ is false
+[component_container_mt-25] [WARN] [1797445910.807309963] [control.vehicle_cmd_gate]: emergency_state_heartbeat_received_time_ is false
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/autoware_api/external/rtc_controller/node' in container '/autoware_api/external/rtc_controller/container'
+[component_container_mt-25] [WARN] [1797445910.907500840] [control.vehicle_cmd_gate]: emergency_state_heartbeat_received_time_ is false
+[component_container-18] [INFO] [1797445910.936240216] [system.mrm_comfortable_stop_operator.mrm_comfortable_stop_operator_container]: Load Library: /opt/autoware/lib/libautoware_mrm_comfortable_stop_operator_component.so
+[component_container-18] [INFO] [1797445910.937599647] [system.mrm_comfortable_stop_operator.mrm_comfortable_stop_operator_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::mrm_comfortable_stop_operator::MrmComfortableStopOperator>
+[component_container-18] [INFO] [1797445910.937641888] [system.mrm_comfortable_stop_operator.mrm_comfortable_stop_operator_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::mrm_comfortable_stop_operator::MrmComfortableStopOperator>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/system/mrm_comfortable_stop_operator' in container '/system/mrm_comfortable_stop_operator/mrm_comfortable_stop_operator_container'
+[component_container_mt-25] [WARN] [1797445911.007414243] [control.vehicle_cmd_gate]: emergency_state_heartbeat_received_time_ is false
+[component_container_mt-25] [WARN] [1797445911.107739103] [control.vehicle_cmd_gate]: emergency_state_heartbeat_received_time_ is false
+[autoware_topic_state_monitor_node-11] [INFO] [1797445912.496667500] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-10] [INFO] [1797445912.565706341] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445912.627154792] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-13] [INFO] [1797445912.627819016] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797445912.637026110] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-14] [INFO] [1797445912.691100770] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-17] [INFO] [1797445912.691364632] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797445912.697863619] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-15] [INFO] [1797445912.767582542] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+[autoware_simple_planning_simulator_node-34] [INFO] [1797445914.608026065] [simulation.simple_planning_simulator]: waiting initialization...
+[component_container_mt-25] [INFO] [1797445915.105276509] [control.trajectory_follower.controller_node_exe]: Waiting for acceleration data
+[component_container_mt-25] [INFO] [1797445915.105437497] [control.trajectory_follower.controller_node_exe]: Control is skipped since input data is not ready.
+[component_container_mt-26] [INFO] [1797445915.253088178] [control.trajectory_follower.lane_departure_checker_node]: waiting for current_twist msg...
+[component_container_mt-26] [INFO] [1797445915.404760461] [control.autonomous_emergency_braking]: [AEB] waiting for ego velocity
+[component_container_mt-26] [INFO] [1797445915.471524346] [control.collision_detector]: waiting for current odometry...
+[autoware_topic_state_monitor_node-11] [INFO] [1797445915.496671992] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445915.627178615] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-13] [INFO] [1797445915.627854160] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797445915.637044473] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-10] [INFO] [1797445915.665692734] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-15] [INFO] [1797445915.767600632] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-14] [INFO] [1797445915.791169053] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-17] [INFO] [1797445915.791343461] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797445915.797837985] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-11] [INFO] [1797445918.596767597] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445918.627181463] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-10] [INFO] [1797445918.665757522] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-13] [INFO] [1797445918.727837375] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797445918.737041028] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-17] [INFO] [1797445918.791418578] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797445918.797885855] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-15] [INFO] [1797445918.867526074] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-14] [INFO] [1797445918.891058274] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+[autoware_simple_planning_simulator_node-34] [INFO] [1797445919.633056764] [simulation.simple_planning_simulator]: waiting initialization...
+[component_container_mt-25] [INFO] [1797445920.114779643] [control.trajectory_follower.controller_node_exe]: Waiting for acceleration data
+[component_container_mt-25] [INFO] [1797445920.114893940] [control.trajectory_follower.controller_node_exe]: Control is skipped since input data is not ready.
+[component_container_mt-26] [INFO] [1797445920.253356074] [control.trajectory_follower.lane_departure_checker_node]: waiting for current_twist msg...
+[component_container_mt-26] [INFO] [1797445920.504708654] [control.autonomous_emergency_braking]: [AEB] waiting for ego velocity
+[component_container_mt-26] [INFO] [1797445920.571508451] [control.collision_detector]: waiting for current odometry...
+[component_container_mt-26] [INFO] [1797445920.853049421] [control.trajectory_follower.lane_departure_checker_node]: waiting for route msg...
+[component_container_mt-26] [WARN] [1797445920.871568508] [control.collision_detector]: waiting for dynamic object info...
+[component_container_mt-26] [INFO] [1797445921.152920675] [control.trajectory_follower.lane_departure_checker_node]: waiting for reference_trajectory msg...
+[autoware_topic_state_monitor_node-8] [INFO] [1797445921.627183052] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-11] [INFO] [1797445921.696680249] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-13] [INFO] [1797445921.727902304] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797445921.837023777] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797445921.897858819] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-11] [INFO] [1797445924.696698419] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445924.727149293] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-13] [INFO] [1797445924.827837301] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797445924.897911628] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797445924.936986187] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[component_container_mt-25] [INFO] [1797445925.124939434] [control.trajectory_follower.controller_node_exe]: Waiting for trajectory data
+[component_container_mt-25] [INFO] [1797445925.125123034] [control.trajectory_follower.controller_node_exe]: Control is skipped since input data is not ready.
+[component_container_mt-26] [WARN] [1797445925.871618067] [control.collision_detector]: waiting for dynamic object info...
+[component_container_mt-26] [INFO] [1797445926.153203352] [control.trajectory_follower.lane_departure_checker_node]: waiting for reference_trajectory msg...
+[autoware_topic_state_monitor_node-8] [INFO] [1797445927.727238761] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-11] [INFO] [1797445927.796718996] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-13] [INFO] [1797445927.827894235] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797445927.936999175] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797445927.997847630] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[component_container_mt-26] [INFO] [1797445929.904758265] [control.autonomous_emergency_braking]: [AEB] waiting for control predicted trajectory
+[component_container_mt-25] [INFO] [1797445930.134798376] [control.trajectory_follower.controller_node_exe]: Waiting for trajectory data
+[component_container_mt-25] [INFO] [1797445930.134856238] [control.trajectory_follower.controller_node_exe]: Control is skipped since input data is not ready.
+[autoware_topic_state_monitor_node-11] [INFO] [1797445930.796724710] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445930.827217038] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-13] [INFO] [1797445930.927813879] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[component_container_mt-26] [WARN] [1797445930.971612507] [control.collision_detector]: waiting for dynamic object info...
+[autoware_topic_state_monitor_node-12] [INFO] [1797445930.997892060] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797445931.036971912] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[component_container_mt-26] [INFO] [1797445931.253184590] [control.trajectory_follower.lane_departure_checker_node]: waiting for reference_trajectory msg...
+[autoware_topic_state_monitor_node-8] [INFO] [1797445933.827243405] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-11] [INFO] [1797445933.896709245] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-13] [INFO] [1797445933.927839782] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797445933.998022435] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797445934.037021299] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[component_container_mt-26] [INFO] [1797445934.904836183] [control.autonomous_emergency_braking]: [AEB] waiting for control predicted trajectory
+[component_container_mt-25] [INFO] [1797445935.144661868] [control.trajectory_follower.controller_node_exe]: Waiting for trajectory data
+[component_container_mt-25] [INFO] [1797445935.144705339] [control.trajectory_follower.controller_node_exe]: Control is skipped since input data is not ready.
+[component_container_mt-26] [WARN] [1797445936.071528493] [control.collision_detector]: waiting for dynamic object info...
+[component_container_mt-26] [INFO] [1797445936.253370436] [control.trajectory_follower.lane_departure_checker_node]: waiting for reference_trajectory msg...
+[autoware_topic_state_monitor_node-8] [INFO] [1797445936.827299708] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-11] [INFO] [1797445936.896737577] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-13] [INFO] [1797445936.927878405] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797445937.097822234] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797445937.136984087] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445939.927107264] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445942.927197914] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445946.027102431] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445949.027123507] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445952.027225820] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445955.127072058] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445958.127168094] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445961.227162915] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445964.227203066] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445967.327129354] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445970.327184842] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445973.413885718] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445976.427164290] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445979.527095932] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445982.527164593] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445985.627129536] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445988.727063587] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445991.727185623] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445994.827193033] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797445997.927156113] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797446000.927180745] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797446004.027114457] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797446007.027217068] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797446010.127198269] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797446010.636996113] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_mrm_handler_node-23] [INFO] [1797446010.762651286] [system.mrm_handler]: MRM State changed: NORMAL -> MRM_OPERATING
+[autoware_mrm_handler_node-23] [WARN] [1797446010.762755488] [system.mrm_handler]: MRM behavior is None. Do nothing.
+[autoware_mrm_handler_node-23] [WARN] [1797446010.763482075] [system.mrm_handler]: EMERGENCY_STOP is operated.
+[component_container_mt-25] [WARN] [1797446010.776189849] [control.vehicle_cmd_gate]: Emergency!
+[component_container_mt-25] [INFO] [1797446010.807492439] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+[component_container_mt-25] [INFO] [1797446010.907321431] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+[component_container_mt-25] [INFO] [1797446011.007434490] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+[component_container_mt-25] [INFO] [1797446011.107751444] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+[component_container_mt-25] [INFO] [1797446011.207352173] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+[component_container_mt-25] [INFO] [1797446011.307369466] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+[component_container_mt-25] [INFO] [1797446011.407648219] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:

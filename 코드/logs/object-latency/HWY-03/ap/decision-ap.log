@@ -1,0 +1,186 @@
+[ap] SOME/IP 주소 10.89.0.92 — 매니페스트 19개를 고친 사본을 씁니다 (/run/ap-etc)
+[ap] unicast-address 10.89.0.92 — 이미 있습니다
+[ap] MMF_DDS_DOMAIN_ID=42
+[ap] PARA_CONF=/run/ap-etc PARA_LOG_LEVEL=error (EM 직접 기동)
+Log level set to: [0;1;93m[Warning][m
+[0;90m2026-12-17 05:48:31.018 [0;1;93m[Warning][m: RouDi not found - waiting ...
+Log level set to: [0;1;93m[Warning][m
+Reserving 92775704 bytes in the shared memory [iceoryx_mgmt]
+Log level set to: [0;1;93m[Warning][m
+[0;90m2026-12-17 05:48:31.023 [0;1;93m[Warning][m: RouDi not found - waiting ...
+[ Reserving shared memory successful ] 
+Reserving 484809200 bytes in the shared memory [root]
+[ Reserving shared memory successful ] 
+RouDi is ready for clients
+[0;90m2026-12-17 05:48:31.318 [0;1;93m[Warning][m: ... RouDi found.
+[0;90m2026-12-17 05:48:31.323 [0;1;93m[Warning][m: ... RouDi found.
+Log level set to: [0;1;93m[Warning][m
+[INFO] [1797486511.874156090] [servicecreator.config]: 값 추적 켜짐 — 송수신 값을 로그로 남깁니다.
+Log level set to: [0;1;93m[Warning][m
+2026/12/17 05:48:31.879026  497375667 000 ECU1 OTC- OTAC log info V 2 [[OTAClient] DDS service initialized for client= autosar_ota_client]
+[49737.566739]~DLT~  208~ERROR    ~dlt_user_log_send_log: File size (0 bytes) reached to defined maximum size (0 bytes)
+[OTAClient] Configuration loaded: path=/opt/ap/opt/OTAClient/etc/ota_client_config.json, client=autosar_ota_client, domain=42
+[INFO] [1797486511.882036211] [servicecreator.config]: 값 추적 켜짐 — 송수신 값을 로그로 남깁니다.
+Log level set to: [0;1;93m[Warning][m
+2026/12/17 05:48:31.879067  497375667 001 ECU1 OTC- OTAC log info V 6 [[OTAClient] Configuration loaded: path= /opt/ap/opt/OTAClient/etc/ota_client_config.json , client= autosar_ota_client , domain= 42]
+[OTAClient] Registration request published: client=autosar_ota_client, retry_ms=2000
+Log level set to: [0;1;93m[Warning][m
+[INFO] [1797486511.895387344] [servicecreator.ap]: EM 에 kRunning 보고
+[INFO] [1797486511.900266672] [servicecreator.ap]: Skeleton offer 1/1
+[INFO] [1797486511.902253781] [servicecreator.ap]: [TRAJECTORY] StartFindService — Service 2317 을 기다린다
+[INFO] [1797486511.902265644] [servicecreator.ap]: [TRAJECTORY] 제공자 없음 — (재)등장을 기다린다
+[INFO] [1797486511.920830361] [servicecreator.ap]: [ROUTE_STATE] Service 1814 대기
+[INFO] [1797486511.921005220] [servicecreator.ap]: [METHOD] 제공자 없음 — (재)등장을 기다린다
+[INFO] [1797486511.921008568] [servicecreator.ap]: [METHOD] StartFindService — Service 1817 을 기다린다
+[INFO] [1797486511.921041052] [servicecreator]: Service Creator 기동 — 입력 Events 11 / 입력 Methods 3 / 출력 Events 1, AP 채널: para (ara::com) (연결됨)
+2026/12/17 05:48:31.921452  497376091 000 ECU1 PLAA PLAA log warn V 1 [Route state Event 10604 has no subscriber yet]
+[49737.609176]~DLT~  221~ERROR    ~dlt_user_log_send_log: File size (0 bytes) reached to defined maximum size (0 bytes)
+[INFO] [1797486511.922228181] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=391467 name=''
+PLAA_CONFIG simulation=1
+[WARN] [1797486511.923798195] [servicecreator.ap]: [VECTOR_MAP] 구독자 없음 — 송신 보류 (no clients)
+[WARN] [1797486511.923823922] [servicecreator]: [VECTOR_MAP] 구독자 없음 — 값을 보관하고 재시도한다
+[INFO] [1797486511.980476249] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[WARN] [1797486511.981303313] [servicecreator.ap]: [OCCUPANCY_GRID] 구독자 없음 — 송신 보류 (no clients)
+[INFO] [1797486512.028690216] [servicecreator.ap]: [TRAJECTORY] 제공자 발견 — service 2317 instance 1
+[INFO] [1797486512.029688598] [servicecreator.ap]: [TRAJECTORY] Subscribe(1) — 수신 대기
+[INFO] [1797486512.034676011] [servicecreator.ap]: [ROUTE] Event 10602 및 상태 Event 10604 구독
+[INFO] [1797486512.099727003] [servicecreator.ap]: [METHOD] 제공자 발견 — service 1817 instance 1
+[INFO] [1797486512.480182756] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486512.481806813] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 회복 — 보류 중 버린 1 건
+[INFO] [1797486512.984692102] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486513.480480675] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486513.510014334] [servicecreator.ap]: [OPERATION_MODE] 송신 값 mode=1 in_transition=0
+[INFO] [1797486513.510218497] [servicecreator.ap]: [OPERATION_MODE] 송신 시작
+2026/12/17 05:48:31.885856  497375735 002 ECU1 OTC- OTAC log info V 4 [[OTAClient] Registration request published: client= autosar_ota_client , retry_ms= 2000]
+[OTAClient] Registration request published: client=autosar_ota_client, retry_ms=4000
+[INFO] [1797486513.979831385] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486514.490220018] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486514.986779624] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486515.489843986] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486515.988231408] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486516.488943078] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486516.878047152] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=391467 name=''
+[INFO] [1797486516.890372483] [servicecreator.ap]: [VECTOR_MAP] 송신 회복 — 보류 중 버린 1 건
+[INFO] [1797486516.890490946] [servicecreator]: [VECTOR_MAP] 전송 회복 — 지도 주기 전송 유지
+PLAA_MAP received bytes=391467 duplicate=0 static_duplicate=0
+PLAA_MAP decode_start bytes=391467 generation=1
+PLAA_MAP decode_failed error=basic_string::_M_replace_aux
+[INFO] [1797486516.985513665] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486517.483931055] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+2026/12/17 05:48:33.887695  497395753 003 ECU1 OTC- OTAC log info V 4 [[OTAClient] Registration request published: client= autosar_ota_client , retry_ms= 4000]
+[OTAClient] Registration request published: client=autosar_ota_client, retry_ms=8000
+[INFO] [1797486517.987680355] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486518.490623713] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486518.991524630] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486519.492069620] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486519.986150198] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486520.484149738] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486520.986851342] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486521.488682613] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486521.877788381] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=391467 name=''
+PLAA_MAP received bytes=391467 duplicate=0 static_duplicate=1
+[INFO] [1797486521.984353169] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486522.488067134] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486522.985035222] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486523.484450275] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486523.987063100] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486524.483369916] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486524.985990160] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486525.490799005] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+2026/12/17 05:48:37.891453  497435791 004 ECU1 OTC- OTAC log info V 4 [[OTAClient] Registration request published: client= autosar_ota_client , retry_ms= 8000]
+[OTAClient] Registration request published: client=autosar_ota_client, retry_ms=16000
+[INFO] [1797486525.983644822] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486526.480883000] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486526.878415782] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=391467 name=''
+PLAA_MAP received bytes=391467 duplicate=0 static_duplicate=1
+[INFO] [1797486526.991628034] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486527.489259019] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486527.986840536] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486528.486512302] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486528.987490726] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486529.479735353] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486529.983988725] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486530.485550117] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486530.985849992] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486531.490478592] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486531.878575354] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=391467 name=''
+PLAA_MAP received bytes=391467 duplicate=0 static_duplicate=1
+[INFO] [1797486531.988418896] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486532.487109896] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486532.990250034] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486533.490233378] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486533.986913366] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486534.485212181] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486534.993391962] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486535.480868110] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486535.991116553] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486536.481328591] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486536.878811054] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=391467 name=''
+PLAA_MAP received bytes=391467 duplicate=0 static_duplicate=1
+[INFO] [1797486536.987058979] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486537.486482802] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486537.982124133] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486538.483047596] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486538.982493981] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486539.486697031] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486539.985353317] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486540.484658253] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486540.980037507] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486541.487074347] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486541.879626479] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=391467 name=''
+PLAA_MAP received bytes=391467 duplicate=0 static_duplicate=1
+2026/12/17 05:48:45.899339  497515870 005 ECU1 OTC- OTAC log info V 4 [[OTAClient] Registration request published: client= autosar_ota_client , retry_ms= 16000]
+[OTAClient] Registration request published: client=autosar_ota_client, retry_ms=30000
+[INFO] [1797486541.981270978] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486542.485200660] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486542.984076561] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486543.485527891] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486543.979872901] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486544.482062328] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486544.987075147] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486545.486814578] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486545.988272596] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486546.483110871] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486546.880054250] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=391467 name=''
+PLAA_MAP received bytes=391467 duplicate=0 static_duplicate=1
+[INFO] [1797486546.986024729] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486547.481799537] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486547.984131114] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486548.487942846] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486548.980439797] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486549.487504779] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486549.988110350] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486550.487307734] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486550.981383098] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486551.488145825] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486551.880370983] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=391467 name=''
+PLAA_MAP received bytes=391467 duplicate=0 static_duplicate=1
+[INFO] [1797486551.988228450] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486552.483704966] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486552.987040224] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486553.486749621] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486553.983718038] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486554.484409121] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486554.979808971] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486555.485521771] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486555.984648286] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797486556.463460797] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1797486556.463937343] [servicecreator]: [VECTOR_MAP] ROS 수신 1 / AP 전달 9 / 송신비용 avg 9177.3us max 13151.0us
+[INFO] [1797486556.463951188] [servicecreator]: [OCCUPANCY_GRID] ROS 수신 89 / AP 전달 89 / 송신비용 avg 1270.5us max 3670.1us
+[INFO] [1797486556.463953988] [servicecreator]: [OPERATION_MODE] ROS 수신 1 / AP 전달 1 / 송신비용 avg 270.4us max 270.4us
+[INFO] [1797486556.464075847] [servicecreator.ap]: [OCCUPANCY_GRID] 시도 89 / 성공 88 / 구독자없음 1 / 실패 0
+[INFO] [1797486556.464079402] [servicecreator.ap]: [OPERATION_MODE] 시도 1 / 성공 1 / 구독자없음 0 / 실패 0
+[INFO] [1797486556.464081213] [servicecreator.ap]: [VECTOR_MAP] 시도 9 / 성공 8 / 구독자없음 1 / 실패 0
+2026/12/17 05:49:01.914103  497676017 006 ECU1 OTC- OTAC log info V 4 [[OTAClient] Registration request published: client= autosar_ota_client , retry_ms= 30000]
+[49782.238482]~DLT~  208~INFO     ~FIFO /tmp/dlt cannot be opened. Retrying later...
+2026/12/17 05:48:31.927166  497376148 001 ECU1 PLAA PLAA log info V 1 [Planning services active]
+2026/12/17 05:48:31.927187  497376148 002 ECU1 PLAA PLAA log info V 1 [Waiting for map, Lanelet route, odometry and operation mode]
+2026/12/17 05:48:32.042898  497377305 003 ECU1 PLAA PLAA log info V 1 [Subscribed to Service Creator 4308]
+2026/12/17 05:48:36.903614  497425913 004 ECU1 PLAA PLAA log error V 2 [Cannot decode Lanelet map:  basic_string::_M_replace_aux]
+[49782.253100]~DLT~  221~INFO     ~FIFO /tmp/dlt cannot be opened. Retrying later...
+2026/12/17 05:49:16.565520  497822532 000 ECU1 CM-- PARA log error V 1 [[AsioTcpServer] accept error: Operation aborted. | operator():161 | Thread:136393553516096]
+[49782.253241]~DLT~  117~ERROR    ~dlt_user_log_send_log: File size (0 bytes) reached to defined maximum size (0 bytes)
+[49782.262606]~DLT~  117~INFO     ~FIFO /tmp/dlt cannot be opened. Retrying later...
+[49783.372377]~DLT~   54~INFO     ~FIFO /tmp/dlt cannot be opened. Retrying later...
+[0;90m2026-12-17 05:49:18.488 [0;1;93m[Warning][m: Application Exe_ServiceCreator not responding (last response 1584 milliseconds ago) --> removing it
+[49785.380959]~DLT~    7~INFO     ~FIFO /tmp/dlt cannot be opened. Retrying later...

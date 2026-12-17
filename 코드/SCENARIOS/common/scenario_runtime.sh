@@ -31,9 +31,7 @@ scenario_wait_aa_map() {
 }
 
 scenario_prepare_output() {
-  local map_dir="$1" out="$2"
-  mkdir -p "${out}"
-  sha256sum "${map_dir}/lanelet2_map.osm" >"${out}/map.sha256"
+  mkdir -p "$1"
 }
 
 scenario_stage_base_tools() {

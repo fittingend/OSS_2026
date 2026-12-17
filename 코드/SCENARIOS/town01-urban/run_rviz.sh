@@ -21,6 +21,7 @@ export KATECH_RVIZ="${KATECH_RVIZ:-true}"
 export KATECH_RVIZ_AFTER_MAP=true
 export KATECH_LOG_WINDOWS=false
 export KATECH_LOG_DIR="${KATECH_LOG_DIR:-${repo_dir}/logs/town01-map/stack-logs}"
-export INTEGRATED_IMAGE="${INTEGRATED_IMAGE:-decision-ap-integrated:scenario-9hz}"
+export KATECH_PERCEPTION_COMPONENT_OVERLAY="${repo_dir}/SCENARIOS/common/perception_overlay/perception_simulator_component.launch.xml"
+export INTEGRATED_IMAGE="${INTEGRATED_IMAGE:-decision-ap-integrated:scenario-8hz}"
 
 exec "${repo_dir}/work/decision-ap/docker/run/run-katech-stack.sh"

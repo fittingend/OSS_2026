@@ -14,11 +14,13 @@ for file in \
   SCENARIOS/town01-urban/run_once.sh \
   SCENARIOS/common/stack_lifecycle.sh SCENARIOS/common/run_batch.sh \
   SCENARIOS/common/scenario_runtime.sh SCENARIOS/common/start_drive.py \
-  LOG/trajectory_period.py \
+  SCENARIOS/common/perception_overlay/perception_simulator_component.launch.xml \
   SCENARIOS/town06-highway/run_rviz.sh SCENARIOS/town06-highway/run_scenario.sh \
   SCENARIOS/town06-highway/run_once.sh SCENARIOS/common/stop_scenario_jobs.py \
   SCENARIOS/common/monitor_drive.py SCENARIOS/common/capture_trajectory.py \
   SCENARIOS/town01-urban/publish_inputs.py \
+  SCENARIOS/town01-urban/comparison/record_drive.py \
+  SCENARIOS/town01-urban/analyze_drive.py \
   SCENARIOS/town06-highway/publish_inputs.py \
   SCENARIOS/common/visualize_drive.py \
   MAP/carla-town01-urban/town01.rviz MAP/carla-town06-highway/town06.rviz \
@@ -32,7 +34,7 @@ done
 for image in \
   ghcr.io/oss-test-group/adsw-perception:latest \
   ghcr.io/oss-test-group/adsw-control:latest \
-  decision-ap-integrated:scenario-9hz; do
+  decision-ap-integrated:scenario-8hz; do
   if ! docker image inspect "${image}" >/dev/null 2>&1; then
     echo "Missing Docker image: ${image}" >&2
     exit 1

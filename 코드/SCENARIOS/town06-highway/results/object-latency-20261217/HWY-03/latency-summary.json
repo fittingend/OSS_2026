@@ -1,0 +1,44 @@
+{
+  "scenario": "HWY-03",
+  "comparison_method": "Separate runs; compare per-message stamp-to-first-use latency distributions, not matched messages.",
+  "native_module": "obstacle_cruise_planner",
+  "clock_offset_sample": {
+    "offset_ns": 1797432525212129845,
+    "sample_width_ns": 97
+  },
+  "stages": {
+    "ap_recv": {
+      "count": 997,
+      "p10_ms": 0.986,
+      "median_ms": 1.112,
+      "p90_ms": 1.538,
+      "min_ms": 0.851,
+      "max_ms": 7.529
+    },
+    "ap_use": {
+      "count": 939,
+      "p10_ms": 3.094,
+      "median_ms": 3.201,
+      "p90_ms": 3.388,
+      "min_ms": 2.971,
+      "max_ms": 78.748
+    },
+    "native_use": {
+      "count": 641,
+      "p10_ms": 48.578,
+      "median_ms": 53.745,
+      "p90_ms": 61.178,
+      "min_ms": 40.921,
+      "max_ms": 76.928
+    }
+  },
+  "ap_receive_to_use": {
+    "count": 939,
+    "p10_ms": 1.832,
+    "median_ms": 2.095,
+    "p90_ms": 2.277,
+    "min_ms": 0.168,
+    "max_ms": 76.307
+  },
+  "native_minus_ap_median_ms": 50.544
+}

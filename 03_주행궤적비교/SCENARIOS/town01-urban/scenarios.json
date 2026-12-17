@@ -1,0 +1,49 @@
+{
+  "URB-01": {
+    "name": "신호 교차로 직진·정지·재출발",
+    "start": [250.0, -1.96],
+    "start_yaw_deg": 0.0,
+    "goal": [375.0, -1.98],
+    "goal_yaw_deg": 0.0,
+    "signal_group_id": 29952,
+    "signal": "red_until_stop_then_green",
+    "stop_reference": [320.17, -1.96],
+    "stop_detection_radius_m": 13.0,
+    "green_after_stop_s": 2.0,
+    "objects": []
+  },
+  "URB-02": {
+    "name": "녹색 신호 교차로 좌회전",
+    "start": [380.0, 2.02],
+    "start_yaw_deg": 180.0,
+    "goal": [334.95, -35.0],
+    "goal_yaw_deg": -90.0,
+    "signal_group_id": 29981,
+    "signal": "green",
+    "expect_intermediate_stop": false,
+    "objects": []
+  },
+  "URB-03": {
+    "name": "비표지 보행자 도로 횡단·정지·재출발",
+    "start": [185.0, -1.94],
+    "start_yaw_deg": 0.0,
+    "goal": [290.0, -1.95],
+    "goal_yaw_deg": 0.0,
+    "signal_group_id": 29952,
+    "signal": "green",
+    "objects": [
+      {
+        "id": 212,
+        "class": "PEDESTRIAN",
+        "start": [225.0, -7.0],
+        "end": [225.0, 7.0],
+        "speed_mps": 0.8,
+        "lifetime_s": 22.0,
+        "length": 0.6,
+        "width": 0.6,
+        "height": 1.7,
+        "trigger_travel_m": 10.0
+      }
+    ]
+  }
+}

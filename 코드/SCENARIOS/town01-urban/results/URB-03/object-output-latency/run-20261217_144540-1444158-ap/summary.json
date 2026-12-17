@@ -1,0 +1,21 @@
+{
+  "scenario": "URB-03",
+  "target": "ap",
+  "active_inputs": 201,
+  "trigger_ego_x": 195.715,
+  "trigger_ego_speed_mps": 3.671,
+  "internal_outputs": 161,
+  "unique_inputs_used": 161,
+  "first_internal_output_ms": 34.52,
+  "internal_output_mean_ms": 71.141,
+  "internal_output_p95_ms": 112.618,
+  "internal_output_max_ms": 118.506,
+  "final_trajectory_messages": 266,
+  "baseline_hazard_coverage": 17,
+  "baseline_moving_at_hazard": true,
+  "baseline_hazard_speed_mps": 4.17,
+  "first_observed_slowdown_ms": 3536.661,
+  "first_observed_stop_response_ms": 3536.661,
+  "response_verified": true,
+  "method": "Internal outputs are keyed by consumed object stamp and ID. Final ROS trajectory metrics compare speed of an interior point within 6 m of the hazard to the baseline median: slowdown is >=0.5 m/s below baseline, full stop is <=0.2 m/s. These are observed changes, not per-frame provenance or proof of cause."
+}

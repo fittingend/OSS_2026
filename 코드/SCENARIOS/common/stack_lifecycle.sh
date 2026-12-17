@@ -39,7 +39,7 @@ ensure_stack() {
     >"${managed_stack_log}" 2>&1 &
   managed_stack_pid=$!
   trap stop_managed_stack EXIT
-  for ((attempt=0; attempt<120; attempt++)); do
+  for ((attempt=0; attempt<${SCENARIO_MAP_READY_TIMEOUT_S:-120}; attempt++)); do
     if ! kill -0 "${managed_stack_pid}" 2>/dev/null; then
       wait "${managed_stack_pid}" 2>/dev/null || true
       echo "Stack startup failed; see ${managed_stack_log}" >&2

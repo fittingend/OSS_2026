@@ -1,0 +1,2 @@
+{"event": "inputs_started", "scenario": "HWY-03", "count": 5, "stamp_sec": 1797446192, "stamp_nsec": 288506175, "mono_ns": 13667077039213}
+{"event": "objects_cleared", "scenario": "HWY-03", "messages": 700}

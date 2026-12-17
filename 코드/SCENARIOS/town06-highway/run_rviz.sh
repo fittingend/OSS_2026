@@ -13,4 +13,5 @@ export KATECH_RVIZ_CONFIG="${base}/MAP/${map}/town06.rviz"
 export KATECH_RVIZ_AFTER_MAP=true
 export KATECH_COMMON_PARAM_PATH="${scenario_dir}/config/common.param.yaml"
 export KATECH_LOG_DIR="${KATECH_LOG_DIR:-${base}/logs/town06-map/stack-logs}"
+export KATECH_PERCEPTION_COMPONENT_OVERLAY="${base}/SCENARIOS/common/perception_overlay/perception_simulator_component.launch.xml"
 exec "${base}/MAP/run_carla_town06_rviz.sh"

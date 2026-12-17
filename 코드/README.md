@@ -11,10 +11,10 @@
 | `SCENARIOS/town01-urban/` | URB-01~03 설정, 신호·객체 주입기, 실행 코드 |
 | `SCENARIOS/town06-highway/` | HWY-01~03 설정, 장애물 주입기, 속도 설정, 실행 코드 |
 | `SCENARIOS/common/` | 공통 스택 수명 관리·주행 계측·발행기 정리·주행 시각화 코드 |
-| `LOG/trajectory_period.py` | 폴더 인자 없이 모든 `results/`의 궤적 수와 출력 주파수(Hz) 집계 |
+| [`../01_궤적생성주기/`](../01_궤적생성주기/README.md) | 궤적 수와 출력 주파수(Hz) 집계·그래프 |
 | `work/decision-ap/docker/`, `work/decision-ap/ros/` | AA 스택 실행에 필요한 런타임 스크립트 |
 
-두 시나리오 폴더는 `README.md`, `SCENARIO_INPUTS.md`, `scenarios.json`, `run_rviz.sh`, `run_scenario.sh`, `run_once.sh`, `publish_inputs.py`를 같은 구성으로 둔다. 반복 실행·지도 준비·차량 출발·주행 시각화는 `SCENARIOS/common/`의 스크립트를 함께 사용한다. Town01에만 주행 분석·native 비교 코드가 추가로 있다. RViz 설정은 `MAP/` 아래에 있다.
+두 시나리오 폴더는 `SCENARIO_INPUTS.md`, `scenarios.json`, `run_rviz.sh`, `run_scenario.sh`, `run_once.sh`, `publish_inputs.py`를 같은 구성으로 둔다. 반복 실행·지도 준비·차량 출발·주행 시각화는 `SCENARIOS/common/`의 스크립트를 함께 사용한다. Town01에만 주행 분석·native 비교 코드가 추가로 있다. RViz 설정은 `MAP/` 아래에 있다.
 
 Town01과 Town06은 **별도 스택**에서 실행한다. Docker와 X11/RViz 환경이 필요하며, 이 PC에 다음 amd64 Docker 이미지가 있어야 한다.
 
@@ -22,11 +22,50 @@ Town01과 Town06은 **별도 스택**에서 실행한다. Docker와 X11/RViz 환
 |---|---|
 | Perception | `ghcr.io/oss-test-group/adsw-perception:latest` |
 | Control | `ghcr.io/oss-test-group/adsw-control:latest` |
-| Town01·Town06 AA | `decision-ap-integrated:scenario-9hz` |
+| Town01·Town06 AA | `decision-ap-integrated:scenario-8hz` |
+
+### 실행 이미지와 시나리오 입력 인터페이스
+
+아래는 평가에 사용하는 주요 ROS 인터페이스다. 화살표는 발행자에서 구독자로 향한다. Town01과 Town06은 같은 구조로 각각 별도 스택에서 실행한다.
+
+```mermaid
+flowchart LR
+    Map["Lanelet2 / PCD 지도 파일"] --> P
+    Overlay["시나리오용 launch 설정<br/>객체 추적·예측 및 빈 객체 발행기 제외"] -. "객체 출력 경로 제거" .-> P
+
+    subgraph Images[Docker 이미지]
+        P["Perception<br/>adsw-perception"]
+        D["Decision<br/>decision-ap-integrated:scenario-8hz"]
+        C["Control<br/>adsw-control"]
+        Sim["차량 시뮬레이터<br/>adsw-control 내부"]
+    end
+
+    subgraph Scenario[시나리오 실행 코드]
+        U["Town01 / Town06 입력 주입기"]
+        Start["출발·경로 설정"]
+        Limit["Town06 속도 상한 발행기"]
+    end
+
+    P -- "/map/vector_map" --> D
+    P -- "/map/vector_map" --> C
+    P -- "/perception/obstacle_segmentation/pointcloud" --> D
+    U -- "/perception/object_recognition/objects<br/>PredictedObjects · 10 Hz" --> D
+    U -- "/perception/object_recognition/objects" --> C
+    U -- "Town01: /perception/traffic_light_recognition/traffic_signals" --> D
+    U -- "Town01: 빈 /perception/obstacle_segmentation/pointcloud" --> D
+    Limit -- "/planning/scenario_planning/max_velocity_default" --> D
+    Start -- "/initialpose3d · 경로/자율주행 API 서비스" --> C
+    C -- "/control/command/control_cmd" --> Sim
+    Sim -- "/localization/kinematic_state · Odometry" --> D
+    Sim -- "/localization/kinematic_state" --> U
+    D -- "/planning/scenario_planning/trajectory<br/>목표 8 Hz" --> C
+```
+
+`/perception/object_recognition/objects`는 주입기가 단독으로 발행한다. Perception 이미지의 해당 출력을 메시지 중간에서 가로채는 방식이 아니라, [시나리오용 launch 설정](SCENARIOS/common/perception_overlay/perception_simulator_component.launch.xml)에서 객체 추적·예측 노드와 빈 객체 발행기를 시작하지 않는다. URB-01/02와 HWY-01/02는 빈 객체 배열을, URB-03은 보행자를, HWY-03은 정지 차량 5대를 주입한다. Town01의 빈 점군은 시나리오 입력이며 Perception 이미지도 같은 점군 토픽을 발행할 수 있다. 출발·경로 설정은 주기적 인지 주입과 별도로 수행한다.
 
 Perception과 Control의 표준 이미지는 스택 실행기가 필요할 때 GHCR에서 받을 수 있다. AA 이미지는 이 패키지에 포함되지 않으며 Docker에 이미 로드되어 있어야 한다. 이 패키지는 **실행용**이다. AA 이미지 재빌드에 필요한 전체 `decision-ap` 소스와 SDK는 포함하지 않았다.
 
-Town01과 Town06은 같은 `scenario-9hz` AA 이미지를 사용한다. 이 이미지의 최종 궤적 Event 12506은 Odometry 타임스탬프를 기준으로 1/9초 간격 발행을 목표로 한다. 기존 스택이 실행 중이면 종료한 뒤 다시 시작해야 새 이미지가 적용된다.
+Town01과 Town06은 같은 `scenario-8hz` AA 이미지를 사용한다. 이 이미지는 별도 `decision-ap` 소스의 최종 궤적 Event 12506 발행 목표를 9Hz에서 **8Hz(125ms)**로 바꿔 다시 빌드한 것이다. Odometry 입력(40Hz)의 타임스탬프를 기준으로 발행 시점을 결정한다. 기존 스택이 실행 중이면 종료한 뒤 다시 시작해야 새 이미지가 적용된다.
 
 기존 평가 폴더를 삭제하기 전에 패키지 지도 파일의 SHA256과 런타임 파일·Docker 이미지 존재 여부를 확인한다.
 
@@ -81,95 +120,80 @@ cd /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/코드
 ./SCENARIOS/town06-highway/run_scenario.sh HWY-01 5
 ```
 
-`run_scenario.sh`가 열린 지도·스택을 재사용한다. HWY-02/03은 ID만 바꿔 같은 두 번째 터미널에서 실행한다. 5회 동안 지도를 다시 로드하지 않으며, 각 회차 결과는 `SCENARIOS/town06-highway/results/HWY-XX/batch-.../run-01`부터 `run-05`까지 저장한다. 기본 기록 시간은 회차당 HWY-01/02가 100초, HWY-03이 70초다. Town06의 Control·계획 속도 상한은 [공통 설정](SCENARIOS/town06-highway/config/common.param.yaml)의 60km/h이며 실제 차속은 경로와 가감속 제약에 따라 달라진다. 시간을 바꾸려면 세 번째 인수를 사용한다(예: `HWY-01 5 180`). 첫 번째 터미널을 종료하면 지도·스택·RViz도 종료된다. [Town06 시나리오 설명](SCENARIOS/town06-highway/README.md)을 참조한다.
+`run_scenario.sh`가 열린 지도·스택을 재사용한다. HWY-02/03은 ID만 바꿔 같은 두 번째 터미널에서 실행한다. 5회 동안 지도를 다시 로드하지 않으며, 각 회차 결과는 `SCENARIOS/town06-highway/results/HWY-XX/batch-.../run-01`부터 `run-05`까지 저장한다. 기본 기록 시간은 회차당 HWY-01/02가 100초, HWY-03이 70초다. Town06의 Control·계획 속도 상한은 [공통 설정](SCENARIOS/town06-highway/config/common.param.yaml)의 60km/h이며 실제 차속은 경로와 가감속 제약에 따라 달라진다. 시간을 바꾸려면 세 번째 인수를 사용한다(예: `HWY-01 5 180`). 첫 번째 터미널을 종료하면 지도·스택·RViz도 종료된다. 입력과 장애물 배치는 [Town06 시나리오 입력 사양](SCENARIOS/town06-highway/SCENARIO_INPUTS.md)을 참조한다.
 
 `run_scenario.sh`만 실행해도 지도·스택·RViz를 한 번 시작하고 5회 후 자동으로 종료한다. Town01과 마찬가지로 시나리오별 실행 래퍼 없이 `run_scenario.sh`의 첫 번째 인수로 ID를 지정한다.
 
-## 시나리오 입력 주입 방식
 
-### Town01: URB-01~03
+## 계획 궤적 생성 주기 집계
 
-[Town01 주입기](SCENARIOS/town01-urban/publish_inputs.py)는 아래 인지 토픽과 RViz 마커를 **목표 10Hz(100ms 간격)**로 반복 발행한다. 실제 발행 간격은 실행 환경에 따라 달라질 수 있다. 신호·객체·점군은 `RELIABLE`, depth 10이며, RViz 마커는 `RELIABLE`, `TRANSIENT_LOCAL`, depth 1이다.
-
-| ROS 토픽 | 메시지 | 주입 내용 |
-|---|---|---|
-| `/perception/traffic_light_recognition/traffic_signals` | `TrafficLightGroupArray` | 지도 신호 그룹 ID와 RED/GREEN 상태. 원형(`CIRCLE`) 고정 신호(`SOLID_ON`), 신뢰도 1.0으로 발행한다. |
-| `/perception/object_recognition/objects` | `PredictedObjects` | URB-01/02에는 빈 객체 배열을 계속 발행한다. URB-03에서는 보행자 1명이 활성화된 동안 현재 위치·속도·크기와 0.5초 간격의 예측 자세 25개를 보낸다. |
-| `/perception/obstacle_segmentation/pointcloud` | `PointCloud2` | `base_link` 좌표계의 점 0개짜리 빈 점군이다. 실제 장애물 점을 주입하지 않는다. |
-| `/urban/traffic_signal_markers` | `MarkerArray` | 신호 상태를 RViz에 표시하는 마커다. 판단용 신호 입력은 위 `traffic_signals` 토픽이다. |
-| `/urban/scenario_objects` | `MarkerArray` | URB-03의 보행자와 예측 경로를 RViz에 표시하는 마커다. URB-01/02에서는 발행하지 않는다. |
-
-| 시나리오 | 조건과 입력값 |
-|---|---|
-| URB-01 | 그룹 29952를 RED로 발행한다. 자차가 출발점에서 이동한 뒤 기준점 `(320.17, -1.96)` 반경 13m 안에서 속도 0.2m/s 미만으로 정지하면, 2초 후 GREEN으로 전환한다. 조건이 충족되지 않으면 RED를 유지한다. |
-| URB-02 | 그룹 29981의 일반 원형 GREEN 신호를 유지한다. 좌회전 화살표는 주입하지 않는다. |
-| URB-03 | 그룹 29952를 GREEN으로 유지한다. 자차가 출발점에서 10m 이상 이동하면 보행자 ID 212를 `(225, -7)`에서 활성화한다. 보행자는 `(225, 7)` 방향으로 0.8m/s로 이동하고 활성화 후 22초가 지나면 객체 배열에서 제거된다. |
-
-주입기는 `/localization/kinematic_state`의 `Odometry`를 **구독**해 자차 위치·속도로 URB-01의 신호 전환과 URB-03의 보행자 시작을 판단한다. 이 Odometry 토픽은 주입기가 발행하지 않는다. 상세 좌표와 예측 객체 형식은 [Town01 입력 사양](SCENARIOS/town01-urban/SCENARIO_INPUTS.md)에 있다.
-
-### Town06: HWY-01~03
-
-[Town06 객체 주입기](SCENARIOS/town06-highway/publish_inputs.py)는 **HWY-03에서만** `/perception/object_recognition/objects`에 `PredictedObjects`를 목표 **10Hz(100ms 간격)**로 발행한다. `map` 좌표계의 `x=260m`에 정지 차량 ID 191~195를 다섯 차로에 배치하며, 매 메시지에 현재 ROS 시각을 기록한다. 이 토픽은 `RELIABLE`, depth 10이다. HWY-01/02에서는 객체 발행기를 실행하지 않는다. 두 시나리오의 `objects.log`에 기록된 `objects: 0`은 ROS 토픽 발행 기록이 아니다.
-
-세 Town06 시나리오에서 [공통 시각화 코드](SCENARIOS/common/visualize_drive.py)는 [공통 설정](SCENARIOS/town06-highway/config/common.param.yaml)의 `max_vel` 값 16.6666666667m/s(60km/h)를 `/planning/scenario_planning/max_velocity_default`에 `VelocityLimit`으로 **구독자 연결 확인 후 한 번** 발행한다. 이 발행기는 `TRANSIENT_LOCAL`로 마지막 값을 유지하며 계획 속도 상한 입력으로 사용한다. 별도의 RViz용 `/highway/ego_markers`는 `MarkerArray`를 **10Hz**로 발행하며 판단 입력이 아니다. Town01의 `/urban/effective_max_velocity`는 RViz 표시용 상태 토픽으로, 시작 시 한 번 발행하고 유효 속도 상한이 바뀔 때만 갱신한다. 상세 객체 좌표는 [Town06 입력 사양](SCENARIOS/town06-highway/SCENARIO_INPUTS.md)에 있다.
-
-속도 상한 발행 방식은 [Autoware 원본 RViz 상태 패널](https://github.com/autowarefoundation/autoware_universe/blob/main/visualization/tier4_state_rviz_plugin/src/autoware_state_panel.cpp)의 사용자 적용 시 단발 발행 동작을 참고했다. 최신 원본 코드의 토픽은 `max_velocity_candidates`이고, 이 패키지는 현재 평가 스택의 `max_velocity_default`를 사용한다. 실행 시 정해진 값을 구독자 연결 후 자동으로 한 번 발행한다.
-
-인지 입력 10Hz는 사용 중인 Autoware Perception 이미지의 다중 객체 추적기 `publish_rate: 10.0`과 Autoware 시뮬레이션 신호 발행기의 10Hz 기본값을 기준으로 정했다. 이 평가 스택에는 실측할 신호등 인식 발행 노드가 없다. [Town01 입력 사양](SCENARIOS/town01-urban/SCENARIO_INPUTS.md)에 주입 조건과 토픽별 주기를 정리했다.
-
-### 토픽이 아닌 설정과 서비스 호출
-
-각 회차에서 [공통 출발 코드](SCENARIOS/common/start_drive.py)가 `/initialpose3d`에 `PoseWithCovarianceStamped`를 발행해 자차 초기 위치를 설정한다. Odometry로 시작 위치가 확인될 때까지 반복하며 고정 주기는 없다. 목적지는 `/api/routing/set_route_points` **서비스 호출**로 설정하고, `/api/operation_mode/change_to_autonomous` **서비스 호출**로 자율주행을 요청한다. 반복 회차의 이전 경로 정리에는 정지·경로 삭제 서비스를 사용한다. 출발점·목적지·신호·객체 값은 각 폴더의 `scenarios.json`에서 읽는 설정값이며, JSON 파일 자체를 ROS 토픽으로 발행하지 않는다. `/planning/scenario_planning/trajectory`는 주입 입력이 아니라 판단 스택이 발행하는 결과다.
-
-## 결과 확인
-
-각 결과 폴더의 `drive.json`에서 실제 최고속도와 마지막 위치를, `trajectory.json`에서 발행 궤적을 확인한다. `map.sha256`은 실행에 사용한 지도를 식별한다. Town01의 `analysis.json`은 정지·도착 여부를 정리한다. RViz에서 차로가 비어 보이면 지도 로딩 완료를 기다린 뒤 표시 토픽 `/map/vector_map_marker`와 스택 로그의 `PLAA_MAP ready`를 확인한다. `decode_failed`가 기록되면 해당 스택을 종료하고 다시 실행한다.
-
-### 생성된 6개 시나리오 로그
-
-2026-12-11에 생성된 결과는 시나리오마다 하나의 `batch-.../` 아래 `run-01`~`run-03`으로 나뉜다. 아래 링크는 각 시나리오의 `run-01`을 가리킨다. 같은 배치의 다른 회차에도 동일한 이름의 파일이 있다. 이후 실행에서는 배치 이름과 회차 수가 달라질 수 있다.
-
-이 배치는 주기 변경 전에 생성되었다. 당시 Town01 인지 입력·마커는 20Hz였고, Town06 객체는 40Hz, 속도 상한은 1Hz, 마커는 10Hz였다. 위 발행 방식은 새 실행에 적용되는 코드 설정이다.
-
-| 시나리오 | 결과 폴더 (`run-01`) | 먼저 확인할 기록 |
-|---|---|---|
-| URB-01 적색 신호 정지·재출발 | [URB-01 결과](SCENARIOS/town01-urban/results/URB-01/batch-20261211_173902-1251536/run-01/) | `inputs.log`의 적색 정지·녹색 전환 이벤트와 `analysis.json`의 중간 정지·재출발 |
-| URB-02 녹색 신호 좌회전 | [URB-02 결과](SCENARIOS/town01-urban/results/URB-02/batch-20261211_174255-1315298/run-01/) | `frames.jsonl`의 녹색 신호 상태, `drive.csv`의 주행 위치와 `analysis.json`의 목표점 오차 |
-| URB-03 보행자 횡단 대응 | [URB-03 결과](SCENARIOS/town01-urban/results/URB-03/batch-20261211_174645-1378615/run-01/) | `inputs.log`의 보행자 주입 이벤트, `drive.csv`의 감속·정지 구간과 `analysis.json`의 재출발 여부 |
-| HWY-01 본선 합류 | [HWY-01 결과](SCENARIOS/town06-highway/results/HWY-01/batch-20261211_175116-1446397/run-01/) | `drive.csv`의 합류 경로와 `drive.json`의 주행 거리·마지막 위치. `objects.log`의 객체 수는 0 |
-| HWY-02 곡선 진출 램프 | [HWY-02 결과](SCENARIOS/town06-highway/results/HWY-02/batch-20261211_175704-1513268/run-01/) | `drive.csv`의 곡선 경로와 `drive.json`의 마지막 위치. `objects.log`의 객체 수는 0 |
-| HWY-03 정지 차량 장애물 | [HWY-03 결과](SCENARIOS/town06-highway/results/HWY-03/batch-20261211_180232-1577885/run-01/) | `objects.log`의 정지 차량 5대 주입 기록과 `drive.csv`의 장애물 접근 속도 |
-
-모든 시나리오의 각 `run-XX/`에 다음 파일이 있다.
-
-| 파일 | 기록 내용 |
-|---|---|
-| `drive.csv` | Odometry 시계열. `mono_ns`는 단조 시계 수신 시각, `stamp_sec`·`stamp_nsec`는 ROS 메시지 시각이며 `x`, `y`는 지도 좌표(m), `speed_kph`는 실제 차속(km/h)이다. |
-| `drive.json` | 회차 요약. Odometry·궤적 메시지 수, 실제·계획 궤적 최고속도, 이동 거리, 마지막 속도와 시작·마지막 좌표 등을 담는다. |
-| `trajectory-stamps.csv` | 수신한 계획 궤적 메시지마다 수신 시각(`received_ns`), ROS 타임스탬프, 궤적 점 수(`point_count`)를 기록한다. 궤적 발행 주기 분석에 사용한다. |
-| `trajectory.json` | 경로와 입력이 준비된 후 받은 **비어 있지 않은 계획 궤적 1개**의 타임스탬프, 좌표계, 점별 `(x, y)` 좌표다. 회차 전체 궤적의 발행 시각은 `trajectory-stamps.csv`에서 확인한다. |
-| `map.sha256` | 실행에 사용한 `lanelet2_map.osm`의 SHA256 해시와 지도 파일 경로다. |
-
-Town01(URB-01~03)의 각 회차에는 다음 파일이 추가된다.
-
-| 파일 | 기록 내용 |
-|---|---|
-| `inputs.log` | 신호·보행자 입력 발행기의 JSON 이벤트 줄. 시나리오에 따라 입력 시작, 신호 전환, 보행자 주입 등이 나타난다. |
-| `analysis.json` | `drive.csv`와 `inputs.log`를 이용해 계산한 목표점 거리(`goal_error_m`), 중간 정지 위치·시간, 재출발 여부, 입력 이벤트다. |
-| `frames.jsonl` | 줄마다 계획 궤적 한 프레임과 당시 차량 위치·속도, 신호·객체 상태, 궤적 점의 위치·속도 등 상세 값을 담는다. |
-| `recorder.log` | `frames.jsonl` 기록 프로세스의 표준 출력·오류다. 위 2026-12-11 배치에서는 프로세스 종료 시 `ExternalShutdownException` 추적이 남아 있으므로, 기록 유무와 분량은 `frames.jsonl`에서 직접 확인한다. |
-
-Town06(HWY-01~03)의 각 회차에는 다음 파일이 추가된다.
-
-| 파일 | 기록 내용 |
-|---|---|
-| `objects.log` | 객체 발행 기록. HWY-01/02는 `objects: 0`이며, HWY-03은 정지 차량 5대의 발행 시작 이벤트를 담는다. |
-| `visualize.log` | RViz용 차량·속도 마커 발행 프로세스의 표준 출력·오류다. 정상 실행 중에도 빈 파일일 수 있다. |
-
-반복 실행의 궤적 메시지 수와 최저·최고·평균 출력 주파수는 패키지 루트에서 `./LOG/trajectory_period.py`를 실행해 확인한다. 모든 `results/`를 자동 집계하며, 타임스탬프가 없는 결과는 궤적 수만 표시하고 주파수 분석 회차에서 제외한다. Town01의 초기 위치 미리보기로 생기는 5초 준비 공백은 주파수 계산에서 제외한다.
+집계 방법·결과·그래프는 [01_궤적생성주기](../01_궤적생성주기/README.md)에서 관리한다.
 
 Town01 RViz의 `Ego Odometry`는 현재 자세 화살표 1개만 표시한다. 파란 주행 이력은 `Ego Vehicle + Speed + Trail`에서 나오며, 회차 시작과 차량 위치 초기화 시 이전 마커를 지운다. RViz가 이미 열려 있다면 변경된 `MAP/carla-town01-urban/town01.rviz` 설정은 RViz를 다시 열 때 적용된다.
 
-이 패키지는 6건의 AA 주행과 입력 재현을 위한 것이다. Town01의 ROS native 비교와 Town06의 AA↔native 동등성 판정을 자동으로 수행하는 단계는 포함하지 않는다.
+## 장애물 입력의 Decision 처리 시각 단독 시험
+
+URB-03 보행자 또는 HWY-03 정지 차량을 **한 번의 시험에서 3초 간격으로 5번** 발행한다. AP와 native는 **별도 실행**한다. 각 실행에서 지도·경로를 준비하고 5초 기다린 뒤 장애물을 발행하며, 주행 모드로 전환하지 않은 정지 상태에서 계측한다. 필요한 로컬 이미지는 `decision-ap-integrated:five-stage-20261217`과 `decision-latency:five-stage-20261217`이다.
+
+**AP 시험:** 첫 번째 터미널에서 스택을 유지하고, 두 번째 터미널에서 시험을 한 번 실행한다.
+
+```bash
+cd /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/코드
+./SCENARIOS/object-latency/run_ap_stack.sh URB-03
+```
+
+```bash
+cd /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/코드
+./SCENARIOS/object-latency/run_scenario.sh URB-03 ap
+```
+
+AP 시험 후 첫 번째 터미널에서 Ctrl-C로 스택을 종료한다. **native 시험:** 같은 방식으로 스택을 따로 시작한다.
+
+```bash
+./SCENARIOS/object-latency/run_native_stack.sh URB-03
+```
+
+```bash
+./SCENARIOS/object-latency/run_scenario.sh URB-03 native
+```
+
+native 스택 스크립트도 RViz를 띄운다. Town01은 `MAP/carla-town01-urban/town01.rviz`, Town06은 `MAP/carla-town06-highway/town06.rviz` 설정을 사용한다. 화면 연결이 없는 환경에서는 RViz만 생략한다. 화면이 있어도 RViz 없이 실행하려면 `NATIVE_RVIZ=false ./SCENARIOS/object-latency/run_native_stack.sh URB-03`을 사용한다. 이미 실행 중인 native 스택에는 설정이 적용되지 않으므로 첫 번째 터미널을 종료하고 다시 시작한다.
+
+고속도로 장애물 시험은 네 명령의 `URB-03`을 `HWY-03`으로 바꾼다. `run_scenario.sh`에는 반복 횟수 인수가 없으며, 실행할 때마다 5개 메시지를 기록한 새 결과 폴더를 만든다. 예를 들면 `SCENARIOS/town01-urban/results/URB-03/object-latency/run-날짜-번호-ap/`와 `...-native/`다. 시험 스크립트는 `metadata.json`, `setup.log`, `publisher.jsonl`, `ap-events.log` 또는 `native-events.log`만 저장한다. `samples.csv`와 `summary.json`은 사용자가 분석 스크립트를 실행할 때 생성된다. 스택 기동 로그는 `logs/object-latency/` 아래에 저장한다.
+
+### 객체 지연 시험 결과 파일
+
+아래 설명은 실제 AP 시험 폴더 `SCENARIOS/town01-urban/results/URB-03/object-latency/run-20261217_135534-1325717-ap/`를 기준으로 한다. native 시험 폴더는 `ap-events.log` 대신 `native-events.log`를 생성한다.
+
+| 파일 | 내용과 확인할 항목 |
+|---|---|
+| `metadata.json` | 시나리오(`scenario`), 대상 스택(`target`), native 분석 대상 모듈(`native_module`), 예상 장애물 메시지 수(`expected_messages`: 5). 분석기가 읽는 시험 설정이다. |
+| `setup.log` | 차량 초기 위치, 정지 모드 전환, 경로 설정 서비스의 응답. 초기 위치·경로 설정에 실패했다면 먼저 확인한다. 지도 기동 오류는 `logs/object-latency/`의 스택 로그에서 확인한다. |
+| `publisher.jsonl` | 주입기가 기록한 JSON 이벤트. `object_publish`가 정확히 5줄인지 확인한다. 각 줄의 `stamp_sec`, `stamp_nsec`, `id0`는 단계별 로그와 대응하는 키이고, `injector_pub_start_mono_ns`는 해당 스택의 `publish()` 호출 직전 단조 시각이다. AP와 native를 따로 실행하므로 `mirror_pub_*` 값은 `null`이다. `inputs_started`는 주입기 시작 이벤트이며 장애물 발행 건수에 포함하지 않는다. |
+| `ap-events.log` | AP Decision 컨테이너에서 추출한 객체 계측 원본 줄. `ap_bridge_recv`는 ServiceCreator ROS 콜백 수신, `ap_recv`는 Decision AP 입력 콜백, `ap_use`는 계획 루프에서 객체를 꺼낸 시점이다. 각 줄의 `mono_ns`는 해당 단계의 단조 시각이다. |
+| `native-events.log` | native 시험에서 생성된다. `native_recv`는 같은 객체 토픽의 계측용 수신 콜백, `native_use`는 원래 `takeData()` 이후 계획 함수의 객체 사용 시점이다. 여러 계획 모듈의 줄이 들어갈 수 있으며 분석기는 `metadata.json`의 모듈만 선택한다. |
+| `samples.csv` | **분석 스크립트 실행 후 생성.** 장애물 메시지 1건당 1행, 정상 시험이면 5행. `*_ms` 열은 **해당 단계의 `mono_ns` − `injector_pub_start_mono_ns`**를 ms로 환산한 값이다. 단계에 대응하는 로그가 없으면 해당 칸이 빈다. |
+| `summary.json` | **분석 스크립트 실행 후 생성.** 발행 건수(`published`), 단계별 대응 건수(`stage_count`), 단계별 지연 평균 ms(`stage_mean_ms`), 누락된 메시지·단계(`missing`). `missing`이 비어 있고 각 단계가 5건이면 전체 대응에 성공한 것이다. |
+
+예를 들어 위 AP 폴더의 첫 장애물은 `publisher.jsonl`의 `stamp_sec=1797483348`, `stamp_nsec=192266398`, `id0=212`가 `ap-events.log`의 세 단계와 일치한다. `ap_use`의 `mono_ns`에서 발행 직전 시각을 빼면 `samples.csv` 첫 행의 `ap_use_ms=8.2`가 된다. `stamp`는 **메시지 대응용 ROS 시각**, `mono_ns`는 **지연 계산용 단조 시각**이다.
+
+AP와 native 양쪽 결과 폴더를 분석하면 두 실행의 평균 비교가 **터미널에 출력**된다. `comparison.json`은 생성하지 않는다. 두 실행은 독립적이므로 같은 발행 메시지끼리 짝지은 결과로 해석하지 않는다. 스택 기동 로그는 실행 결과 폴더가 아닌 `logs/object-latency/`에 저장된다.
+
+시험 중에는 분석이 자동 실행되지 않는다. 두 시험을 마친 뒤 최신 AP·native 실행 로그를 찾아 분석하고 비교하려면 사용자가 다음처럼 실행한다.
+
+```bash
+./ANALYSIS/02_object_latency/analyze.py URB-03
+./ANALYSIS/02_object_latency/analyze.py HWY-03
+```
+
+분석기는 주입기의 `header.stamp`와 첫 객체 ID로 각 단계의 로그를 연결하고 5건 중 빠진 단계를 표시한다. AP에서는 `ap_bridge_recv`, `ap_recv`, `ap_use`를, native에서는 `native_recv`, `native_use`를 기록한다. 각 단계의 지연은 **그 실행의 주입기 `publish()` 호출 직전**부터 계산한다. AP와 native는 별도 실행이므로 서로 다른 실행의 메시지를 같은 발행 건으로 직접 대응시키지 않는다.
+
+특정 실행만 분석하려면 해당 결과 폴더를 한 인수로 준다. AP와 native 결과 폴더를 **두 인수**로 주면 선택한 두 실행의 비교값을 터미널에 출력한다. 서로 다른 실행의 평균 비교이며 메시지별 짝 비교는 아니다.
+
+위 5건 시험은 객체를 계획에 사용하기까지의 지연을 측정한다. 10Hz 장애물 입력 후 궤적 출력 시점을 비교하는 시험은 별도 폴더 [02_객체인지출력시점비교](../02_객체인지출력시점비교/README.md)로 옮겼다.
+
+## 10Hz 장애물 입력 → 궤적 출력 시험
+
+실행 스크립트, 지도, 분석기, 결과 로그는 [별도 시험 폴더](../02_객체인지출력시점비교/README.md)에 있다. 이 폴더에서 명령을 실행하고 새 결과를 저장한다.
 
 새 경로에서 수행한 짧은 실행 점검은 [verification/README.md](verification/README.md)에 기록했다. 전체 시나리오의 완료 여부는 위 실행 시간으로 각각 주행해 확인한다.

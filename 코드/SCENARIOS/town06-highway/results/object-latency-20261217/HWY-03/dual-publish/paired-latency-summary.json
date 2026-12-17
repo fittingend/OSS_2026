@@ -1,0 +1,71 @@
+{
+  "scenario": "HWY-03",
+  "method": "One input was published by the relay to each domain; each publish-to-use interval uses its own publish timestamp.",
+  "native_module": "obstacle_cruise_planner",
+  "min_stamp_ns": 1797452483807250082,
+  "counts": {
+    "ap_recv": 767,
+    "ap_use": 767,
+    "native_use": 767,
+    "relayed": 767,
+    "matched": 767
+  },
+  "deltas": {
+    "ap_pub_to_recv_ms": {
+      "count": 767,
+      "p10_ms": 0.497,
+      "median_ms": 0.623,
+      "p90_ms": 1.034,
+      "min_ms": 0.07,
+      "max_ms": 2.555
+    },
+    "ap_pub_to_use_ms": {
+      "count": 767,
+      "p10_ms": 13.05,
+      "median_ms": 14.368,
+      "p90_ms": 15.104,
+      "min_ms": 6.264,
+      "max_ms": 39.083
+    },
+    "native_pub_to_use_ms": {
+      "count": 767,
+      "p10_ms": 5.12,
+      "median_ms": 8.826,
+      "p90_ms": 14.297,
+      "min_ms": 0.593,
+      "max_ms": 29.562
+    },
+    "native_minus_ap_pub_to_use_ms": {
+      "count": 767,
+      "p10_ms": -9.364,
+      "median_ms": -5.434,
+      "p90_ms": 0.178,
+      "min_ms": -18.582,
+      "max_ms": 20.329
+    },
+    "native_minus_ap_use_ms": {
+      "count": 767,
+      "p10_ms": -9.205,
+      "median_ms": -5.433,
+      "p90_ms": 0.147,
+      "min_ms": -18.813,
+      "max_ms": 19.623
+    },
+    "native_pub_minus_ap_pub_ms": {
+      "count": 767,
+      "p10_ms": -0.495,
+      "median_ms": 0.27,
+      "p90_ms": 0.657,
+      "min_ms": -1.273,
+      "max_ms": 2.851
+    },
+    "ap_recv_to_use_ms": {
+      "count": 767,
+      "p10_ms": 12.264,
+      "median_ms": 13.712,
+      "p90_ms": 14.468,
+      "min_ms": 5.748,
+      "max_ms": 38.464
+    }
+  }
+}

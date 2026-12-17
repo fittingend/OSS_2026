@@ -1,0 +1,1 @@
+{"scenario":"URB-03","target":"ap","native_module":"obstacle_cruise_planner","rate_hz":10,"baseline_s":7,"active_s":20,"clear_s":5}

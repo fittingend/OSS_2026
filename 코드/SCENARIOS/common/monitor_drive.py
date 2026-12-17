@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Record actual odometry speed and generated trajectory speed during a drive."""
+"""Record odometry and the trajectory messages received during a drive."""
 
 import argparse
 import csv
@@ -15,6 +15,7 @@ def main():
     parser.add_argument("--csv", type=Path, required=True)
     parser.add_argument("--json", type=Path, required=True)
     parser.add_argument("--trajectory-csv", type=Path)
+    parser.add_argument("--trajectory-points-csv", type=Path)
     args = parser.parse_args()
     if args.duration <= 0:
         parser.error("duration must be positive")
@@ -29,6 +30,18 @@ def main():
     trajectory_count = 0
     trajectory_rows = []
     max_trajectory_kph = 0.0
+    trajectory_points_stream = None
+    trajectory_points_writer = None
+    if args.trajectory_points_csv:
+        trajectory_points_stream = args.trajectory_points_csv.open("w", newline="")
+        trajectory_points_writer = csv.writer(trajectory_points_stream)
+        trajectory_points_writer.writerow((
+            "message_index", "received_ns", "stamp_sec", "stamp_nsec", "frame_id",
+            "point_count", "point_index", "x_m", "y_m", "z_m", "qx", "qy", "qz", "qw",
+            "longitudinal_velocity_mps", "lateral_velocity_mps", "acceleration_mps2",
+            "heading_rate_rps", "front_wheel_angle_rad", "rear_wheel_angle_rad",
+            "time_from_start_s",
+        ))
 
     def on_odom(msg):
         p = msg.pose.pose.position
@@ -40,8 +53,25 @@ def main():
     def on_trajectory(msg):
         nonlocal trajectory_count, max_trajectory_kph
         trajectory_count += 1
-        trajectory_rows.append((time.monotonic_ns(), msg.header.stamp.sec,
+        received_ns = time.monotonic_ns()
+        trajectory_rows.append((received_ns, msg.header.stamp.sec,
                                 msg.header.stamp.nanosec, len(msg.points)))
+        if trajectory_points_writer is not None:
+            for point_index, point in enumerate(msg.points):
+                pose = point.pose
+                elapsed = point.time_from_start
+                trajectory_points_writer.writerow((
+                    trajectory_count, received_ns, msg.header.stamp.sec,
+                    msg.header.stamp.nanosec, msg.header.frame_id, len(msg.points),
+                    point_index, pose.position.x, pose.position.y, pose.position.z,
+                    pose.orientation.x, pose.orientation.y, pose.orientation.z,
+                    pose.orientation.w, point.longitudinal_velocity_mps,
+                    point.lateral_velocity_mps, point.acceleration_mps2,
+                    point.heading_rate_rps, point.front_wheel_angle_rad,
+                    point.rear_wheel_angle_rad,
+                    elapsed.sec + elapsed.nanosec * 1e-9,
+                ))
+            trajectory_points_stream.flush()
         if msg.points:
             max_trajectory_kph = max(
                 max_trajectory_kph,
@@ -58,6 +88,8 @@ def main():
     finally:
         node.destroy_node()
         rclpy.shutdown()
+        if trajectory_points_stream is not None:
+            trajectory_points_stream.close()
     if not rows:
         raise RuntimeError("no odometry samples received")
     with args.csv.open("w", newline="") as stream:

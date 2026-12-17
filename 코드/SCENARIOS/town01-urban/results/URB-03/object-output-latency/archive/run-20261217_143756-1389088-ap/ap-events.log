@@ -1,0 +1,836 @@
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49106208884318 stamp_sec=1797485880 stamp_nsec=449238911 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49106323554370 stamp_sec=1797485880 stamp_nsec=603416630 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49106441986096 stamp_sec=1797485880 stamp_nsec=704858997 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49106571387545 stamp_sec=1797485880 stamp_nsec=857143867 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49106690277390 stamp_sec=1797485880 stamp_nsec=958891228 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49106816582307 stamp_sec=1797485881 stamp_nsec=110799461 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49106951037185 stamp_sec=1797485881 stamp_nsec=212461830 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49107066782823 stamp_sec=1797485881 stamp_nsec=313504091 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49107191684891 stamp_sec=1797485881 stamp_nsec=414673866 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49107315382856 stamp_sec=1797485881 stamp_nsec=514719603 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49107441277931 stamp_sec=1797485881 stamp_nsec=714725645 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49107566974898 stamp_sec=1797485881 stamp_nsec=814789096 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49107690353146 stamp_sec=1797485881 stamp_nsec=914730035 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49107817021554 stamp_sec=1797485882 stamp_nsec=14728587 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49107943143386 stamp_sec=1797485882 stamp_nsec=214706920 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49108066546956 stamp_sec=1797485882 stamp_nsec=314794270 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49108191228183 stamp_sec=1797485882 stamp_nsec=414736885 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49108322930510 stamp_sec=1797485882 stamp_nsec=514745776 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49108446270678 stamp_sec=1797485882 stamp_nsec=714729126 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49108566908401 stamp_sec=1797485882 stamp_nsec=814746376 id0=0 count=0 points=171
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49108693352367 stamp_sec=1797485882 stamp_nsec=914732170 id0=0 count=0 points=172
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49108814912646 stamp_sec=1797485883 stamp_nsec=14745340 id0=0 count=0 points=172
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49108941760325 stamp_sec=1797485883 stamp_nsec=214732010 id0=0 count=0 points=172
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49109067598304 stamp_sec=1797485883 stamp_nsec=314730518 id0=0 count=0 points=173
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49109190851313 stamp_sec=1797485883 stamp_nsec=414727699 id0=0 count=0 points=173
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49109317339775 stamp_sec=1797485883 stamp_nsec=514738499 id0=0 count=0 points=174
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49109441257719 stamp_sec=1797485883 stamp_nsec=714724463 id0=0 count=0 points=175
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49109565874869 stamp_sec=1797485883 stamp_nsec=814768694 id0=0 count=0 points=176
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49109700971695 stamp_sec=1797485883 stamp_nsec=914729091 id0=0 count=0 points=172
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49109818296234 stamp_sec=1797485884 stamp_nsec=14725918 id0=0 count=0 points=178
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49109943381636 stamp_sec=1797485884 stamp_nsec=214747639 id0=0 count=0 points=169
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49110065593500 stamp_sec=1797485884 stamp_nsec=314728949 id0=0 count=0 points=170
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49110104843471 stamp_sec=1797485884 stamp_nsec=414845460 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49110105222161 stamp_sec=1797485884 stamp_nsec=414845460 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49110127523309 stamp_sec=1797485884 stamp_nsec=414845460 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49110190162222 stamp_sec=1797485884 stamp_nsec=414845460 id0=212 count=1 points=175
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49110204256903 stamp_sec=1797485884 stamp_nsec=514703688 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49110205086732 stamp_sec=1797485884 stamp_nsec=514703688 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49110227585266 stamp_sec=1797485884 stamp_nsec=514703688 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49110303257974 stamp_sec=1797485884 stamp_nsec=614721992 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49110303658847 stamp_sec=1797485884 stamp_nsec=614721992 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49110319024868 stamp_sec=1797485884 stamp_nsec=514703688 id0=212 count=1 points=171
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49110327528176 stamp_sec=1797485884 stamp_nsec=614721992 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49110403519310 stamp_sec=1797485884 stamp_nsec=714719650 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49110404280049 stamp_sec=1797485884 stamp_nsec=714719650 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49110427649746 stamp_sec=1797485884 stamp_nsec=714719650 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49110441250519 stamp_sec=1797485884 stamp_nsec=714719650 id0=212 count=1 points=172
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49110503609712 stamp_sec=1797485884 stamp_nsec=814727703 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49110505315905 stamp_sec=1797485884 stamp_nsec=814727703 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49110527614493 stamp_sec=1797485884 stamp_nsec=814727703 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49110565721672 stamp_sec=1797485884 stamp_nsec=814727703 id0=212 count=1 points=167
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49110603509290 stamp_sec=1797485884 stamp_nsec=914721382 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49110604525600 stamp_sec=1797485884 stamp_nsec=914721382 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49110627678686 stamp_sec=1797485884 stamp_nsec=914721382 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49110699202389 stamp_sec=1797485884 stamp_nsec=914721382 id0=212 count=1 points=163
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49110703278969 stamp_sec=1797485885 stamp_nsec=14728979 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49110703575860 stamp_sec=1797485885 stamp_nsec=14728979 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49110727678024 stamp_sec=1797485885 stamp_nsec=14728979 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49110803473072 stamp_sec=1797485885 stamp_nsec=114723415 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49110804097497 stamp_sec=1797485885 stamp_nsec=114723415 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49110817288772 stamp_sec=1797485885 stamp_nsec=14728979 id0=212 count=1 points=164
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49110827488486 stamp_sec=1797485885 stamp_nsec=114723415 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49110903401498 stamp_sec=1797485885 stamp_nsec=214724135 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49110903689615 stamp_sec=1797485885 stamp_nsec=214724135 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49110927532346 stamp_sec=1797485885 stamp_nsec=214724135 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49110941171088 stamp_sec=1797485885 stamp_nsec=214724135 id0=212 count=1 points=160
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49111004229743 stamp_sec=1797485885 stamp_nsec=314725427 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49111005726208 stamp_sec=1797485885 stamp_nsec=314725427 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49111027412184 stamp_sec=1797485885 stamp_nsec=314725427 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49111068012912 stamp_sec=1797485885 stamp_nsec=314725427 id0=212 count=1 points=162
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49111104190883 stamp_sec=1797485885 stamp_nsec=414731365 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49111105294388 stamp_sec=1797485885 stamp_nsec=414731365 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49111127546335 stamp_sec=1797485885 stamp_nsec=414731365 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49111188891509 stamp_sec=1797485885 stamp_nsec=414731365 id0=212 count=1 points=158
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49111203832255 stamp_sec=1797485885 stamp_nsec=514731025 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49111204572407 stamp_sec=1797485885 stamp_nsec=514731025 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49111227542398 stamp_sec=1797485885 stamp_nsec=514731025 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49111303648990 stamp_sec=1797485885 stamp_nsec=614729247 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49111303908917 stamp_sec=1797485885 stamp_nsec=614729247 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49111313908591 stamp_sec=1797485885 stamp_nsec=514731025 id0=212 count=1 points=160
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49111327475142 stamp_sec=1797485885 stamp_nsec=614729247 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49111403687675 stamp_sec=1797485885 stamp_nsec=714728144 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49111403946535 stamp_sec=1797485885 stamp_nsec=714728144 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49111427713836 stamp_sec=1797485885 stamp_nsec=714728144 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49111439266288 stamp_sec=1797485885 stamp_nsec=714728144 id0=212 count=1 points=162
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49111503596230 stamp_sec=1797485885 stamp_nsec=814694553 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49111503857444 stamp_sec=1797485885 stamp_nsec=814694553 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49111527557747 stamp_sec=1797485885 stamp_nsec=814694553 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49111565890095 stamp_sec=1797485885 stamp_nsec=814694553 id0=212 count=1 points=159
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49111603338664 stamp_sec=1797485885 stamp_nsec=914725381 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49111603613074 stamp_sec=1797485885 stamp_nsec=914725381 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49111627517807 stamp_sec=1797485885 stamp_nsec=914725381 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49111692283826 stamp_sec=1797485885 stamp_nsec=914725381 id0=212 count=1 points=156
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49111703882301 stamp_sec=1797485886 stamp_nsec=14735995 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49111704558156 stamp_sec=1797485886 stamp_nsec=14735995 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49111727608267 stamp_sec=1797485886 stamp_nsec=14735995 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49111804799991 stamp_sec=1797485886 stamp_nsec=114737138 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49111805150542 stamp_sec=1797485886 stamp_nsec=114737138 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49111819196017 stamp_sec=1797485886 stamp_nsec=14735995 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49111827439190 stamp_sec=1797485886 stamp_nsec=114737138 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49111904344831 stamp_sec=1797485886 stamp_nsec=214731975 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49111904844737 stamp_sec=1797485886 stamp_nsec=214731975 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49111927656221 stamp_sec=1797485886 stamp_nsec=214731975 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49111943822101 stamp_sec=1797485886 stamp_nsec=214731975 id0=212 count=1 points=156
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49112003917609 stamp_sec=1797485886 stamp_nsec=314728265 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49112004450247 stamp_sec=1797485886 stamp_nsec=314728265 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49112027557368 stamp_sec=1797485886 stamp_nsec=314728265 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49112064611545 stamp_sec=1797485886 stamp_nsec=314728265 id0=212 count=1 points=154
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49112103362108 stamp_sec=1797485886 stamp_nsec=414729740 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49112103955188 stamp_sec=1797485886 stamp_nsec=414729740 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49112127772611 stamp_sec=1797485886 stamp_nsec=414729740 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49112190224997 stamp_sec=1797485886 stamp_nsec=414729740 id0=212 count=1 points=151
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49112203345241 stamp_sec=1797485886 stamp_nsec=514725714 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49112203669592 stamp_sec=1797485886 stamp_nsec=514725714 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49112227570157 stamp_sec=1797485886 stamp_nsec=514725714 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49112304478635 stamp_sec=1797485886 stamp_nsec=614671494 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49112304746360 stamp_sec=1797485886 stamp_nsec=614671494 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49112317390588 stamp_sec=1797485886 stamp_nsec=514725714 id0=212 count=1 points=159
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49112328236566 stamp_sec=1797485886 stamp_nsec=614671494 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49112403868202 stamp_sec=1797485886 stamp_nsec=714728652 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49112404176576 stamp_sec=1797485886 stamp_nsec=714728652 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49112427417654 stamp_sec=1797485886 stamp_nsec=714728652 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49112440300490 stamp_sec=1797485886 stamp_nsec=714728652 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49112503318285 stamp_sec=1797485886 stamp_nsec=814750375 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49112503777441 stamp_sec=1797485886 stamp_nsec=814750375 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49112527589407 stamp_sec=1797485886 stamp_nsec=814750375 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49112566542768 stamp_sec=1797485886 stamp_nsec=814750375 id0=212 count=1 points=155
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49112604283137 stamp_sec=1797485886 stamp_nsec=914867370 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49112604511733 stamp_sec=1797485886 stamp_nsec=914867370 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49112627540039 stamp_sec=1797485886 stamp_nsec=914867370 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49112692761406 stamp_sec=1797485886 stamp_nsec=914867370 id0=212 count=1 points=149
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49112704079657 stamp_sec=1797485887 stamp_nsec=14726896 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49112704624673 stamp_sec=1797485887 stamp_nsec=14726896 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49112727810611 stamp_sec=1797485887 stamp_nsec=14726896 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49112804634595 stamp_sec=1797485887 stamp_nsec=114744516 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49112805263891 stamp_sec=1797485887 stamp_nsec=114744516 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49112818399711 stamp_sec=1797485887 stamp_nsec=14726896 id0=212 count=1 points=158
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49112827450239 stamp_sec=1797485887 stamp_nsec=114744516 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49112903367313 stamp_sec=1797485887 stamp_nsec=214721159 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49112903632729 stamp_sec=1797485887 stamp_nsec=214721159 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49112927446256 stamp_sec=1797485887 stamp_nsec=214721159 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49112942290663 stamp_sec=1797485887 stamp_nsec=214721159 id0=212 count=1 points=157
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49113003757827 stamp_sec=1797485887 stamp_nsec=314725876 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49113004872926 stamp_sec=1797485887 stamp_nsec=314725876 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49113027462427 stamp_sec=1797485887 stamp_nsec=314725876 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49113066718812 stamp_sec=1797485887 stamp_nsec=314725876 id0=212 count=1 points=157
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49113104553697 stamp_sec=1797485887 stamp_nsec=414737701 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49113105813651 stamp_sec=1797485887 stamp_nsec=414737701 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49113127355315 stamp_sec=1797485887 stamp_nsec=414737701 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49113194876620 stamp_sec=1797485887 stamp_nsec=414737701 id0=212 count=1 points=151
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49113204251510 stamp_sec=1797485887 stamp_nsec=514756557 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49113205248387 stamp_sec=1797485887 stamp_nsec=514756557 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49113227606446 stamp_sec=1797485887 stamp_nsec=514756557 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49113304668356 stamp_sec=1797485887 stamp_nsec=614744047 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49113305017498 stamp_sec=1797485887 stamp_nsec=614744047 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49113317111144 stamp_sec=1797485887 stamp_nsec=514756557 id0=212 count=1 points=150
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49113327503611 stamp_sec=1797485887 stamp_nsec=614744047 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49113403637086 stamp_sec=1797485887 stamp_nsec=714729056 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49113403914946 stamp_sec=1797485887 stamp_nsec=714729056 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49113427554413 stamp_sec=1797485887 stamp_nsec=714729056 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49113440206747 stamp_sec=1797485887 stamp_nsec=714729056 id0=212 count=1 points=149
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49113504728208 stamp_sec=1797485887 stamp_nsec=814738489 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49113505713566 stamp_sec=1797485887 stamp_nsec=814738489 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49113527520738 stamp_sec=1797485887 stamp_nsec=814738489 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49113572088570 stamp_sec=1797485887 stamp_nsec=814738489 id0=212 count=1 points=154
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49113604198008 stamp_sec=1797485887 stamp_nsec=914732259 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49113604456315 stamp_sec=1797485887 stamp_nsec=914732259 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49113627529484 stamp_sec=1797485887 stamp_nsec=914732259 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49113698980722 stamp_sec=1797485887 stamp_nsec=914732259 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49113704231783 stamp_sec=1797485888 stamp_nsec=14731867 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49113704520415 stamp_sec=1797485888 stamp_nsec=14731867 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49113727640825 stamp_sec=1797485888 stamp_nsec=14731867 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49113804923353 stamp_sec=1797485888 stamp_nsec=114745816 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49113805476333 stamp_sec=1797485888 stamp_nsec=114745816 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49113817974466 stamp_sec=1797485888 stamp_nsec=14731867 id0=212 count=1 points=158
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49113827627162 stamp_sec=1797485888 stamp_nsec=114745816 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49113903471178 stamp_sec=1797485888 stamp_nsec=214724634 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49113903809585 stamp_sec=1797485888 stamp_nsec=214724634 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49113927380676 stamp_sec=1797485888 stamp_nsec=214724634 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49113940448834 stamp_sec=1797485888 stamp_nsec=214724634 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49114003831407 stamp_sec=1797485888 stamp_nsec=314728403 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49114004699521 stamp_sec=1797485888 stamp_nsec=314728403 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49114027495549 stamp_sec=1797485888 stamp_nsec=314728403 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49114065822144 stamp_sec=1797485888 stamp_nsec=314728403 id0=212 count=1 points=157
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49114103547305 stamp_sec=1797485888 stamp_nsec=414730359 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49114103844220 stamp_sec=1797485888 stamp_nsec=414730359 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49114127527167 stamp_sec=1797485888 stamp_nsec=414730359 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49114190732252 stamp_sec=1797485888 stamp_nsec=414730359 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49114204136919 stamp_sec=1797485888 stamp_nsec=514724745 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49114204467114 stamp_sec=1797485888 stamp_nsec=514724745 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49114227555039 stamp_sec=1797485888 stamp_nsec=514724745 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49114303389664 stamp_sec=1797485888 stamp_nsec=614727256 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49114303861260 stamp_sec=1797485888 stamp_nsec=614727256 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49114316957867 stamp_sec=1797485888 stamp_nsec=514724745 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49114327462991 stamp_sec=1797485888 stamp_nsec=614727256 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49114403481203 stamp_sec=1797485888 stamp_nsec=714726312 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49114403922246 stamp_sec=1797485888 stamp_nsec=714726312 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49114427870332 stamp_sec=1797485888 stamp_nsec=714726312 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49114441131401 stamp_sec=1797485888 stamp_nsec=714726312 id0=212 count=1 points=151
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49114503596034 stamp_sec=1797485888 stamp_nsec=814737122 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49114503828075 stamp_sec=1797485888 stamp_nsec=814737122 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49114527507205 stamp_sec=1797485888 stamp_nsec=814737122 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49114567882808 stamp_sec=1797485888 stamp_nsec=814737122 id0=212 count=1 points=156
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49114605246017 stamp_sec=1797485888 stamp_nsec=914741197 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49114606483826 stamp_sec=1797485888 stamp_nsec=914741197 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49114627456066 stamp_sec=1797485888 stamp_nsec=914741197 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49114693599862 stamp_sec=1797485888 stamp_nsec=914741197 id0=212 count=1 points=156
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49114703782135 stamp_sec=1797485889 stamp_nsec=14727231 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49114704473870 stamp_sec=1797485889 stamp_nsec=14727231 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49114727637732 stamp_sec=1797485889 stamp_nsec=14727231 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49114803961496 stamp_sec=1797485889 stamp_nsec=114726731 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49114805149539 stamp_sec=1797485889 stamp_nsec=114726731 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49114823809698 stamp_sec=1797485889 stamp_nsec=14727231 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49114827494605 stamp_sec=1797485889 stamp_nsec=114726731 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49114903308822 stamp_sec=1797485889 stamp_nsec=214748105 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49114903586454 stamp_sec=1797485889 stamp_nsec=214748105 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49114927613426 stamp_sec=1797485889 stamp_nsec=214748105 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49114942483326 stamp_sec=1797485889 stamp_nsec=214748105 id0=212 count=1 points=157
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49115004118678 stamp_sec=1797485889 stamp_nsec=314728796 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49115005097693 stamp_sec=1797485889 stamp_nsec=314728796 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49115027468019 stamp_sec=1797485889 stamp_nsec=314728796 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49115065257137 stamp_sec=1797485889 stamp_nsec=314728796 id0=212 count=1 points=157
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49115104230762 stamp_sec=1797485889 stamp_nsec=414728636 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49115104582899 stamp_sec=1797485889 stamp_nsec=414728636 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49115127759176 stamp_sec=1797485889 stamp_nsec=414728636 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49115190511836 stamp_sec=1797485889 stamp_nsec=414728636 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49115203934888 stamp_sec=1797485889 stamp_nsec=514642347 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49115205113508 stamp_sec=1797485889 stamp_nsec=514642347 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49115227907469 stamp_sec=1797485889 stamp_nsec=514642347 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49115304803518 stamp_sec=1797485889 stamp_nsec=614737404 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49115306179839 stamp_sec=1797485889 stamp_nsec=614737404 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49115324213349 stamp_sec=1797485889 stamp_nsec=514642347 id0=212 count=1 points=157
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49115327377358 stamp_sec=1797485889 stamp_nsec=614737404 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49115403709552 stamp_sec=1797485889 stamp_nsec=714734050 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49115404297165 stamp_sec=1797485889 stamp_nsec=714734050 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49115427583257 stamp_sec=1797485889 stamp_nsec=714734050 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49115442618482 stamp_sec=1797485889 stamp_nsec=714734050 id0=212 count=1 points=157
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49115503364191 stamp_sec=1797485889 stamp_nsec=814729084 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49115503674387 stamp_sec=1797485889 stamp_nsec=814729084 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49115527601437 stamp_sec=1797485889 stamp_nsec=814729084 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49115565698034 stamp_sec=1797485889 stamp_nsec=814729084 id0=212 count=1 points=157
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49115607635190 stamp_sec=1797485889 stamp_nsec=914745240 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49115608867383 stamp_sec=1797485889 stamp_nsec=914745240 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49115627557333 stamp_sec=1797485889 stamp_nsec=914745240 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49115689644515 stamp_sec=1797485889 stamp_nsec=914745240 id0=212 count=1 points=157
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49115703387146 stamp_sec=1797485890 stamp_nsec=14734731 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49115703631868 stamp_sec=1797485890 stamp_nsec=14734731 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49115727554995 stamp_sec=1797485890 stamp_nsec=14734731 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49115803326094 stamp_sec=1797485890 stamp_nsec=114725260 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49115803570568 stamp_sec=1797485890 stamp_nsec=114725260 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49115817360817 stamp_sec=1797485890 stamp_nsec=14734731 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49115827643530 stamp_sec=1797485890 stamp_nsec=114725260 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49115904869474 stamp_sec=1797485890 stamp_nsec=214740392 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49115905583983 stamp_sec=1797485890 stamp_nsec=214740392 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49115928321496 stamp_sec=1797485890 stamp_nsec=214740392 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49115941013873 stamp_sec=1797485890 stamp_nsec=214740392 id0=212 count=1 points=157
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49116004820094 stamp_sec=1797485890 stamp_nsec=314732948 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49116005204357 stamp_sec=1797485890 stamp_nsec=314732948 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49116027545140 stamp_sec=1797485890 stamp_nsec=314732948 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49116068097921 stamp_sec=1797485890 stamp_nsec=314732948 id0=212 count=1 points=157
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49116105463476 stamp_sec=1797485890 stamp_nsec=414740649 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49116106172347 stamp_sec=1797485890 stamp_nsec=414740649 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49116127555537 stamp_sec=1797485890 stamp_nsec=414740649 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49116191321763 stamp_sec=1797485890 stamp_nsec=414740649 id0=212 count=1 points=157
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49116204077320 stamp_sec=1797485890 stamp_nsec=514731561 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49116204514185 stamp_sec=1797485890 stamp_nsec=514731561 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49116227881886 stamp_sec=1797485890 stamp_nsec=514731561 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49116305409338 stamp_sec=1797485890 stamp_nsec=614758076 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49116305985327 stamp_sec=1797485890 stamp_nsec=614758076 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49116321118762 stamp_sec=1797485890 stamp_nsec=514731561 id0=212 count=1 points=157
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49116327461720 stamp_sec=1797485890 stamp_nsec=614758076 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49116404780243 stamp_sec=1797485890 stamp_nsec=714744084 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49116405125910 stamp_sec=1797485890 stamp_nsec=714744084 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49116427566482 stamp_sec=1797485890 stamp_nsec=714744084 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49116439461903 stamp_sec=1797485890 stamp_nsec=714744084 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49116504157094 stamp_sec=1797485890 stamp_nsec=814737451 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49116504875459 stamp_sec=1797485890 stamp_nsec=814737451 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49116527769205 stamp_sec=1797485890 stamp_nsec=814737451 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49116564146557 stamp_sec=1797485890 stamp_nsec=814737451 id0=212 count=1 points=156
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49116604601641 stamp_sec=1797485890 stamp_nsec=914773720 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49116605173493 stamp_sec=1797485890 stamp_nsec=914773720 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49116627514222 stamp_sec=1797485890 stamp_nsec=914773720 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49116690997145 stamp_sec=1797485890 stamp_nsec=914773720 id0=212 count=1 points=156
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49116704352472 stamp_sec=1797485891 stamp_nsec=14762559 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49116704683124 stamp_sec=1797485891 stamp_nsec=14762559 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49116727711315 stamp_sec=1797485891 stamp_nsec=14762559 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49116805842650 stamp_sec=1797485891 stamp_nsec=114745645 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49116806782049 stamp_sec=1797485891 stamp_nsec=114745645 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49116819012827 stamp_sec=1797485891 stamp_nsec=14762559 id0=212 count=1 points=156
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49116827412256 stamp_sec=1797485891 stamp_nsec=114745645 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49116904024160 stamp_sec=1797485891 stamp_nsec=214731560 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49116904591946 stamp_sec=1797485891 stamp_nsec=214731560 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49116927556708 stamp_sec=1797485891 stamp_nsec=214731560 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49116941319582 stamp_sec=1797485891 stamp_nsec=214731560 id0=212 count=1 points=150
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49117003838069 stamp_sec=1797485891 stamp_nsec=314739407 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49117004250030 stamp_sec=1797485891 stamp_nsec=314739407 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49117027540221 stamp_sec=1797485891 stamp_nsec=314739407 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49117063260412 stamp_sec=1797485891 stamp_nsec=314739407 id0=212 count=1 points=159
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49117104107993 stamp_sec=1797485891 stamp_nsec=414726729 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49117104408081 stamp_sec=1797485891 stamp_nsec=414726729 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49117127553131 stamp_sec=1797485891 stamp_nsec=414726729 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49117187983684 stamp_sec=1797485891 stamp_nsec=414726729 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49117203728780 stamp_sec=1797485891 stamp_nsec=514679149 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49117204368815 stamp_sec=1797485891 stamp_nsec=514679149 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49117227430825 stamp_sec=1797485891 stamp_nsec=514679149 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49117304131587 stamp_sec=1797485891 stamp_nsec=614733919 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49117304392984 stamp_sec=1797485891 stamp_nsec=614733919 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49117313420327 stamp_sec=1797485891 stamp_nsec=514679149 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49117327471954 stamp_sec=1797485891 stamp_nsec=614733919 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49117404189070 stamp_sec=1797485891 stamp_nsec=714657085 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49117404898885 stamp_sec=1797485891 stamp_nsec=714657085 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49117427495481 stamp_sec=1797485891 stamp_nsec=714657085 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49117442712694 stamp_sec=1797485891 stamp_nsec=714657085 id0=212 count=1 points=151
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49117504426883 stamp_sec=1797485891 stamp_nsec=814731154 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49117504723901 stamp_sec=1797485891 stamp_nsec=814731154 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49117527594180 stamp_sec=1797485891 stamp_nsec=814731154 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49117569490939 stamp_sec=1797485891 stamp_nsec=814731154 id0=212 count=1 points=151
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49117604116901 stamp_sec=1797485891 stamp_nsec=914676493 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49117604631637 stamp_sec=1797485891 stamp_nsec=914676493 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49117627515547 stamp_sec=1797485891 stamp_nsec=914676493 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49117695741412 stamp_sec=1797485891 stamp_nsec=914676493 id0=212 count=1 points=150
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49117704275861 stamp_sec=1797485892 stamp_nsec=14741878 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49117705058805 stamp_sec=1797485892 stamp_nsec=14741878 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49117727598143 stamp_sec=1797485892 stamp_nsec=14741878 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49117804303615 stamp_sec=1797485892 stamp_nsec=114725593 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49117804654503 stamp_sec=1797485892 stamp_nsec=114725593 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49117815360193 stamp_sec=1797485892 stamp_nsec=14741878 id0=212 count=1 points=154
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49117827512219 stamp_sec=1797485892 stamp_nsec=114725593 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49117903748866 stamp_sec=1797485892 stamp_nsec=214732071 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49117905187223 stamp_sec=1797485892 stamp_nsec=214732071 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49117927548179 stamp_sec=1797485892 stamp_nsec=214732071 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49117938995125 stamp_sec=1797485892 stamp_nsec=214732071 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49118005040450 stamp_sec=1797485892 stamp_nsec=314744417 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49118005924048 stamp_sec=1797485892 stamp_nsec=314744417 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49118027521144 stamp_sec=1797485892 stamp_nsec=314744417 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49118065562176 stamp_sec=1797485892 stamp_nsec=314744417 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49118103817326 stamp_sec=1797485892 stamp_nsec=414726985 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49118104877853 stamp_sec=1797485892 stamp_nsec=414726985 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49118127949722 stamp_sec=1797485892 stamp_nsec=414726985 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49118192891803 stamp_sec=1797485892 stamp_nsec=414726985 id0=212 count=1 points=151
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49118204256310 stamp_sec=1797485892 stamp_nsec=514737276 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49118205088544 stamp_sec=1797485892 stamp_nsec=514737276 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49118227597367 stamp_sec=1797485892 stamp_nsec=514737276 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49118304206170 stamp_sec=1797485892 stamp_nsec=614703621 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49118305536662 stamp_sec=1797485892 stamp_nsec=614703621 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49118318943315 stamp_sec=1797485892 stamp_nsec=514737276 id0=212 count=1 points=155
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49118327583167 stamp_sec=1797485892 stamp_nsec=614703621 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49118404218342 stamp_sec=1797485892 stamp_nsec=714680967 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49118405167179 stamp_sec=1797485892 stamp_nsec=714680967 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49118427591665 stamp_sec=1797485892 stamp_nsec=714680967 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49118440718766 stamp_sec=1797485892 stamp_nsec=714680967 id0=212 count=1 points=149
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49118504240088 stamp_sec=1797485892 stamp_nsec=814728830 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49118504491164 stamp_sec=1797485892 stamp_nsec=814728830 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49118528054913 stamp_sec=1797485892 stamp_nsec=814728830 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49118566490289 stamp_sec=1797485892 stamp_nsec=814728830 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49118603614812 stamp_sec=1797485892 stamp_nsec=914707334 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49118604629373 stamp_sec=1797485892 stamp_nsec=914707334 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49118627631628 stamp_sec=1797485892 stamp_nsec=914707334 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49118692508283 stamp_sec=1797485892 stamp_nsec=914707334 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49118703256856 stamp_sec=1797485893 stamp_nsec=14723382 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49118703935381 stamp_sec=1797485893 stamp_nsec=14723382 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49118727596769 stamp_sec=1797485893 stamp_nsec=14723382 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49118803582331 stamp_sec=1797485893 stamp_nsec=114725408 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49118803918746 stamp_sec=1797485893 stamp_nsec=114725408 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49118812880838 stamp_sec=1797485893 stamp_nsec=14723382 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49118827427720 stamp_sec=1797485893 stamp_nsec=114725408 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49118903685004 stamp_sec=1797485893 stamp_nsec=214722929 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49118904670262 stamp_sec=1797485893 stamp_nsec=214722929 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49118927620106 stamp_sec=1797485893 stamp_nsec=214722929 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49118941481377 stamp_sec=1797485893 stamp_nsec=214722929 id0=212 count=1 points=151
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49119003460467 stamp_sec=1797485893 stamp_nsec=314731674 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49119003715766 stamp_sec=1797485893 stamp_nsec=314731674 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49119027809460 stamp_sec=1797485893 stamp_nsec=314731674 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49119065897680 stamp_sec=1797485893 stamp_nsec=314731674 id0=212 count=1 points=155
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49119105944719 stamp_sec=1797485893 stamp_nsec=414747010 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49119106472636 stamp_sec=1797485893 stamp_nsec=414747010 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49119127396032 stamp_sec=1797485893 stamp_nsec=414747010 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49119191321260 stamp_sec=1797485893 stamp_nsec=414747010 id0=212 count=1 points=149
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49119203696728 stamp_sec=1797485893 stamp_nsec=514733493 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49119204919756 stamp_sec=1797485893 stamp_nsec=514733493 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49119227844037 stamp_sec=1797485893 stamp_nsec=514733493 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49119303810406 stamp_sec=1797485893 stamp_nsec=614732499 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49119304206252 stamp_sec=1797485893 stamp_nsec=614732499 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49119313850520 stamp_sec=1797485893 stamp_nsec=514733493 id0=212 count=1 points=154
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49119327530612 stamp_sec=1797485893 stamp_nsec=614732499 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49119403731806 stamp_sec=1797485893 stamp_nsec=714738538 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49119403995051 stamp_sec=1797485893 stamp_nsec=714738538 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49119427675208 stamp_sec=1797485893 stamp_nsec=714738538 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49119439732399 stamp_sec=1797485893 stamp_nsec=714738538 id0=212 count=1 points=158
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49119503771303 stamp_sec=1797485893 stamp_nsec=814761566 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49119504453863 stamp_sec=1797485893 stamp_nsec=814761566 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49119527731177 stamp_sec=1797485893 stamp_nsec=814761566 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49119563507235 stamp_sec=1797485893 stamp_nsec=814761566 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49119603713208 stamp_sec=1797485893 stamp_nsec=914741930 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49119604368524 stamp_sec=1797485893 stamp_nsec=914741930 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49119627516072 stamp_sec=1797485893 stamp_nsec=914741930 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49119688290876 stamp_sec=1797485893 stamp_nsec=914741930 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49119703778495 stamp_sec=1797485894 stamp_nsec=14699125 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49119704227440 stamp_sec=1797485894 stamp_nsec=14699125 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49119727822700 stamp_sec=1797485894 stamp_nsec=14699125 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49119803783422 stamp_sec=1797485894 stamp_nsec=114738128 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49119804110461 stamp_sec=1797485894 stamp_nsec=114738128 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49119813220033 stamp_sec=1797485894 stamp_nsec=14699125 id0=212 count=1 points=151
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49119827558185 stamp_sec=1797485894 stamp_nsec=114738128 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49119903773820 stamp_sec=1797485894 stamp_nsec=214729988 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49119904361829 stamp_sec=1797485894 stamp_nsec=214729988 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49119927790484 stamp_sec=1797485894 stamp_nsec=214729988 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49119939193970 stamp_sec=1797485894 stamp_nsec=214729988 id0=212 count=1 points=156
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49120003467378 stamp_sec=1797485894 stamp_nsec=314729497 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49120004317080 stamp_sec=1797485894 stamp_nsec=314729497 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49120027614586 stamp_sec=1797485894 stamp_nsec=314729497 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49120062472211 stamp_sec=1797485894 stamp_nsec=314729497 id0=212 count=1 points=155
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49120103967249 stamp_sec=1797485894 stamp_nsec=414734125 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49120104641610 stamp_sec=1797485894 stamp_nsec=414734125 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49120127832902 stamp_sec=1797485894 stamp_nsec=414734125 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49120193142078 stamp_sec=1797485894 stamp_nsec=414734125 id0=212 count=1 points=150
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49120203708968 stamp_sec=1797485894 stamp_nsec=514724504 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49120204665312 stamp_sec=1797485894 stamp_nsec=514724504 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49120227540552 stamp_sec=1797485894 stamp_nsec=514724504 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49120304358691 stamp_sec=1797485894 stamp_nsec=614732091 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49120304623988 stamp_sec=1797485894 stamp_nsec=614732091 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49120312431184 stamp_sec=1797485894 stamp_nsec=514724504 id0=212 count=1 points=155
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49120327687533 stamp_sec=1797485894 stamp_nsec=614732091 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49120404053449 stamp_sec=1797485894 stamp_nsec=714721169 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49120404817372 stamp_sec=1797485894 stamp_nsec=714721169 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49120427822303 stamp_sec=1797485894 stamp_nsec=714721169 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49120447362465 stamp_sec=1797485894 stamp_nsec=714721169 id0=212 count=1 points=154
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49120504523908 stamp_sec=1797485894 stamp_nsec=814760615 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49120505775695 stamp_sec=1797485894 stamp_nsec=814760615 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49120527586980 stamp_sec=1797485894 stamp_nsec=814760615 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49120562999948 stamp_sec=1797485894 stamp_nsec=814760615 id0=212 count=1 points=154
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49120605417336 stamp_sec=1797485894 stamp_nsec=914739101 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49120606488607 stamp_sec=1797485894 stamp_nsec=914739101 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49120627494704 stamp_sec=1797485894 stamp_nsec=914739101 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49120687103532 stamp_sec=1797485894 stamp_nsec=914739101 id0=212 count=1 points=159
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49120703353912 stamp_sec=1797485895 stamp_nsec=14725051 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49120703607195 stamp_sec=1797485895 stamp_nsec=14725051 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49120728220981 stamp_sec=1797485895 stamp_nsec=14725051 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49120804387171 stamp_sec=1797485895 stamp_nsec=114731353 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49120804877033 stamp_sec=1797485895 stamp_nsec=114731353 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49120812694567 stamp_sec=1797485895 stamp_nsec=14725051 id0=212 count=1 points=154
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49120827557560 stamp_sec=1797485895 stamp_nsec=114731353 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49120904755487 stamp_sec=1797485895 stamp_nsec=214790217 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49120905433377 stamp_sec=1797485895 stamp_nsec=214790217 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49120927814003 stamp_sec=1797485895 stamp_nsec=214790217 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49120937600063 stamp_sec=1797485895 stamp_nsec=214790217 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49121005794067 stamp_sec=1797485895 stamp_nsec=314748740 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49121006184654 stamp_sec=1797485895 stamp_nsec=314748740 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49121027679625 stamp_sec=1797485895 stamp_nsec=314748740 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49121065204392 stamp_sec=1797485895 stamp_nsec=314748740 id0=212 count=1 points=158
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49121103673138 stamp_sec=1797485895 stamp_nsec=414721426 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49121103973374 stamp_sec=1797485895 stamp_nsec=414721426 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49121127784858 stamp_sec=1797485895 stamp_nsec=414721426 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49121200296148 stamp_sec=1797485895 stamp_nsec=414721426 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49121205142090 stamp_sec=1797485895 stamp_nsec=514751308 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49121205734908 stamp_sec=1797485895 stamp_nsec=514751308 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49121227992536 stamp_sec=1797485895 stamp_nsec=514751308 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49121305228563 stamp_sec=1797485895 stamp_nsec=614740887 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49121305630782 stamp_sec=1797485895 stamp_nsec=614740887 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49121313651674 stamp_sec=1797485895 stamp_nsec=514751308 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49121327596243 stamp_sec=1797485895 stamp_nsec=614740887 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49121403840473 stamp_sec=1797485895 stamp_nsec=714730662 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49121404865322 stamp_sec=1797485895 stamp_nsec=714730662 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49121427633821 stamp_sec=1797485895 stamp_nsec=714730662 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49121438251527 stamp_sec=1797485895 stamp_nsec=714730662 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49121505182746 stamp_sec=1797485895 stamp_nsec=814756032 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49121505645578 stamp_sec=1797485895 stamp_nsec=814756032 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49121527724563 stamp_sec=1797485895 stamp_nsec=814756032 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49121564313946 stamp_sec=1797485895 stamp_nsec=814756032 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49121605111511 stamp_sec=1797485895 stamp_nsec=914730599 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49121605648526 stamp_sec=1797485895 stamp_nsec=914730599 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49121627956766 stamp_sec=1797485895 stamp_nsec=914730599 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49121687135220 stamp_sec=1797485895 stamp_nsec=914730599 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49121703848295 stamp_sec=1797485896 stamp_nsec=14724198 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49121704834342 stamp_sec=1797485896 stamp_nsec=14724198 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49121727511606 stamp_sec=1797485896 stamp_nsec=14724198 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49121803943936 stamp_sec=1797485896 stamp_nsec=114733422 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49121804756090 stamp_sec=1797485896 stamp_nsec=114733422 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49121813027400 stamp_sec=1797485896 stamp_nsec=14724198 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49121827915663 stamp_sec=1797485896 stamp_nsec=114733422 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49121904380521 stamp_sec=1797485896 stamp_nsec=214729071 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49121905222621 stamp_sec=1797485896 stamp_nsec=214729071 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49121927715370 stamp_sec=1797485896 stamp_nsec=214729071 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49121936872128 stamp_sec=1797485896 stamp_nsec=214729071 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49122004544262 stamp_sec=1797485896 stamp_nsec=314682120 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49122004920000 stamp_sec=1797485896 stamp_nsec=314682120 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49122027634909 stamp_sec=1797485896 stamp_nsec=314682120 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49122070018852 stamp_sec=1797485896 stamp_nsec=314682120 id0=212 count=1 points=158
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49122104625867 stamp_sec=1797485896 stamp_nsec=414744863 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49122105391939 stamp_sec=1797485896 stamp_nsec=414744863 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49122127944248 stamp_sec=1797485896 stamp_nsec=414744863 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49122186260243 stamp_sec=1797485896 stamp_nsec=414744863 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49122203386911 stamp_sec=1797485896 stamp_nsec=514727954 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49122203844493 stamp_sec=1797485896 stamp_nsec=514727954 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49122228125631 stamp_sec=1797485896 stamp_nsec=514727954 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49122305128226 stamp_sec=1797485896 stamp_nsec=614738033 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49122306280883 stamp_sec=1797485896 stamp_nsec=614738033 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49122315804811 stamp_sec=1797485896 stamp_nsec=514727954 id0=212 count=1 points=158
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49122327390270 stamp_sec=1797485896 stamp_nsec=614738033 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49122404073583 stamp_sec=1797485896 stamp_nsec=714737147 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49122406202020 stamp_sec=1797485896 stamp_nsec=714737147 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49122427699870 stamp_sec=1797485896 stamp_nsec=714737147 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49122440175661 stamp_sec=1797485896 stamp_nsec=714737147 id0=212 count=1 points=159
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49122504934955 stamp_sec=1797485896 stamp_nsec=814742075 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49122505398742 stamp_sec=1797485896 stamp_nsec=814742075 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49122528346735 stamp_sec=1797485896 stamp_nsec=814742075 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49122561232972 stamp_sec=1797485896 stamp_nsec=814742075 id0=212 count=1 points=154
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49122604608543 stamp_sec=1797485896 stamp_nsec=914738135 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49122604953692 stamp_sec=1797485896 stamp_nsec=914738135 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49122627902251 stamp_sec=1797485896 stamp_nsec=914738135 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49122688435679 stamp_sec=1797485896 stamp_nsec=914738135 id0=212 count=1 points=154
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49122705558931 stamp_sec=1797485897 stamp_nsec=14739113 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49122706186571 stamp_sec=1797485897 stamp_nsec=14739113 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49122727994767 stamp_sec=1797485897 stamp_nsec=14739113 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49122805131125 stamp_sec=1797485897 stamp_nsec=114730768 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49122805517635 stamp_sec=1797485897 stamp_nsec=114730768 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49122814667412 stamp_sec=1797485897 stamp_nsec=14739113 id0=212 count=1 points=149
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49122827682399 stamp_sec=1797485897 stamp_nsec=114730768 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49122903235894 stamp_sec=1797485897 stamp_nsec=214723329 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49122903491281 stamp_sec=1797485897 stamp_nsec=214723329 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49122927769402 stamp_sec=1797485897 stamp_nsec=214723329 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49122938624755 stamp_sec=1797485897 stamp_nsec=214723329 id0=212 count=1 points=149
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49123004572036 stamp_sec=1797485897 stamp_nsec=314732589 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49123005035256 stamp_sec=1797485897 stamp_nsec=314732589 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49123028345439 stamp_sec=1797485897 stamp_nsec=314732589 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49123067307328 stamp_sec=1797485897 stamp_nsec=314732589 id0=212 count=1 points=150
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49123106515721 stamp_sec=1797485897 stamp_nsec=414808279 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49123107560326 stamp_sec=1797485897 stamp_nsec=414808279 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49123128068557 stamp_sec=1797485897 stamp_nsec=414808279 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49123188583716 stamp_sec=1797485897 stamp_nsec=414808279 id0=212 count=1 points=155
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49123204826329 stamp_sec=1797485897 stamp_nsec=514748795 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49123205289533 stamp_sec=1797485897 stamp_nsec=514748795 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49123227731806 stamp_sec=1797485897 stamp_nsec=514748795 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49123304916289 stamp_sec=1797485897 stamp_nsec=614747339 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49123306362707 stamp_sec=1797485897 stamp_nsec=614747339 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49123320601777 stamp_sec=1797485897 stamp_nsec=514748795 id0=212 count=1 points=150
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49123327668726 stamp_sec=1797485897 stamp_nsec=614747339 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49123404496371 stamp_sec=1797485897 stamp_nsec=714749179 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49123405257851 stamp_sec=1797485897 stamp_nsec=714749179 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49123427933459 stamp_sec=1797485897 stamp_nsec=714749179 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49123438092727 stamp_sec=1797485897 stamp_nsec=714749179 id0=212 count=1 points=155
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49123504384346 stamp_sec=1797485897 stamp_nsec=814749019 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49123505287712 stamp_sec=1797485897 stamp_nsec=814749019 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49123528210423 stamp_sec=1797485897 stamp_nsec=814749019 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49123573394754 stamp_sec=1797485897 stamp_nsec=814749019 id0=212 count=1 points=150
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49123605071364 stamp_sec=1797485897 stamp_nsec=914744680 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49123605557791 stamp_sec=1797485897 stamp_nsec=914744680 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49123627833784 stamp_sec=1797485897 stamp_nsec=914744680 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49123685141208 stamp_sec=1797485897 stamp_nsec=914744680 id0=212 count=1 points=156
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49123706501019 stamp_sec=1797485898 stamp_nsec=14723614 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49123709926438 stamp_sec=1797485898 stamp_nsec=14723614 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49123727881424 stamp_sec=1797485898 stamp_nsec=14723614 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49123805430659 stamp_sec=1797485898 stamp_nsec=114795219 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49123806032049 stamp_sec=1797485898 stamp_nsec=114795219 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49123816729122 stamp_sec=1797485898 stamp_nsec=14723614 id0=212 count=1 points=156
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49123827544623 stamp_sec=1797485898 stamp_nsec=114795219 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49123903362882 stamp_sec=1797485898 stamp_nsec=214735981 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49123903642097 stamp_sec=1797485898 stamp_nsec=214735981 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49123927732016 stamp_sec=1797485898 stamp_nsec=214735981 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49123934113731 stamp_sec=1797485898 stamp_nsec=214735981 id0=212 count=1 points=156
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49124004386372 stamp_sec=1797485898 stamp_nsec=314731344 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49124005451927 stamp_sec=1797485898 stamp_nsec=314731344 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49124028412424 stamp_sec=1797485898 stamp_nsec=314731344 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49124060649988 stamp_sec=1797485898 stamp_nsec=314731344 id0=212 count=1 points=156
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49124105917852 stamp_sec=1797485898 stamp_nsec=414736828 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49124106933657 stamp_sec=1797485898 stamp_nsec=414736828 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49124127686510 stamp_sec=1797485898 stamp_nsec=414736828 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49124186254592 stamp_sec=1797485898 stamp_nsec=414736828 id0=212 count=1 points=151
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49124205343718 stamp_sec=1797485898 stamp_nsec=514734902 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49124206257132 stamp_sec=1797485898 stamp_nsec=514734902 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49124227929148 stamp_sec=1797485898 stamp_nsec=514734902 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49124304558962 stamp_sec=1797485898 stamp_nsec=614732504 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49124306132530 stamp_sec=1797485898 stamp_nsec=614732504 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49124316396335 stamp_sec=1797485898 stamp_nsec=514734902 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49124327616744 stamp_sec=1797485898 stamp_nsec=614732504 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49124403292371 stamp_sec=1797485898 stamp_nsec=714726233 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49124403520844 stamp_sec=1797485898 stamp_nsec=714726233 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49124427713342 stamp_sec=1797485898 stamp_nsec=714726233 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49124437657660 stamp_sec=1797485898 stamp_nsec=714726233 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49124506066034 stamp_sec=1797485898 stamp_nsec=814770050 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49124506655237 stamp_sec=1797485898 stamp_nsec=814770050 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49124528348983 stamp_sec=1797485898 stamp_nsec=814770050 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49124562420263 stamp_sec=1797485898 stamp_nsec=814770050 id0=212 count=1 points=157
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49124605554333 stamp_sec=1797485898 stamp_nsec=914740571 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49124606676135 stamp_sec=1797485898 stamp_nsec=914740571 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49124628036066 stamp_sec=1797485898 stamp_nsec=914740571 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49124688114755 stamp_sec=1797485898 stamp_nsec=914740571 id0=212 count=1 points=157
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49124704135683 stamp_sec=1797485899 stamp_nsec=14730559 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49124704442350 stamp_sec=1797485899 stamp_nsec=14730559 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49124728029021 stamp_sec=1797485899 stamp_nsec=14730559 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49124805836995 stamp_sec=1797485899 stamp_nsec=114751741 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49124806429146 stamp_sec=1797485899 stamp_nsec=114751741 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49124819278199 stamp_sec=1797485899 stamp_nsec=14730559 id0=212 count=1 points=158
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49124827526001 stamp_sec=1797485899 stamp_nsec=114751741 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49124905546353 stamp_sec=1797485899 stamp_nsec=214757887 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49124906179258 stamp_sec=1797485899 stamp_nsec=214757887 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49124928234278 stamp_sec=1797485899 stamp_nsec=214757887 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49124938031119 stamp_sec=1797485899 stamp_nsec=214757887 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49125004095572 stamp_sec=1797485899 stamp_nsec=314728308 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49125004347515 stamp_sec=1797485899 stamp_nsec=314728308 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49125027782760 stamp_sec=1797485899 stamp_nsec=314728308 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49125065724043 stamp_sec=1797485899 stamp_nsec=314728308 id0=212 count=1 points=158
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49125105228371 stamp_sec=1797485899 stamp_nsec=414787225 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49125105751012 stamp_sec=1797485899 stamp_nsec=414787225 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49125128240659 stamp_sec=1797485899 stamp_nsec=414787225 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49125195092317 stamp_sec=1797485899 stamp_nsec=414787225 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49125204347628 stamp_sec=1797485899 stamp_nsec=514752079 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49125204958527 stamp_sec=1797485899 stamp_nsec=514752079 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49125228257274 stamp_sec=1797485899 stamp_nsec=514752079 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49125305526909 stamp_sec=1797485899 stamp_nsec=614815060 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49125305978828 stamp_sec=1797485899 stamp_nsec=614815060 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49125314400163 stamp_sec=1797485899 stamp_nsec=514752079 id0=212 count=1 points=153
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49125327471229 stamp_sec=1797485899 stamp_nsec=614815060 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49125403607979 stamp_sec=1797485899 stamp_nsec=714738061 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49125405749673 stamp_sec=1797485899 stamp_nsec=714738061 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49125427692119 stamp_sec=1797485899 stamp_nsec=714738061 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49125439360135 stamp_sec=1797485899 stamp_nsec=714738061 id0=212 count=1 points=159
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49125503367951 stamp_sec=1797485899 stamp_nsec=814730716 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49125504087760 stamp_sec=1797485899 stamp_nsec=814730716 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49125527642073 stamp_sec=1797485899 stamp_nsec=814730716 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49125558185476 stamp_sec=1797485899 stamp_nsec=814730716 id0=212 count=1 points=154
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49125603246817 stamp_sec=1797485899 stamp_nsec=914658834 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49125603500338 stamp_sec=1797485899 stamp_nsec=914658834 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49125627594090 stamp_sec=1797485899 stamp_nsec=914658834 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49125683042916 stamp_sec=1797485899 stamp_nsec=914658834 id0=212 count=1 points=149
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49125703354698 stamp_sec=1797485900 stamp_nsec=14680534 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49125703848683 stamp_sec=1797485900 stamp_nsec=14680534 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49125727603997 stamp_sec=1797485900 stamp_nsec=14680534 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49125807037126 stamp_sec=1797485900 stamp_nsec=114744383 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49125807973722 stamp_sec=1797485900 stamp_nsec=114744383 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49125815588272 stamp_sec=1797485900 stamp_nsec=14680534 id0=212 count=1 points=149
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49125827810177 stamp_sec=1797485900 stamp_nsec=114744383 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49125904667728 stamp_sec=1797485900 stamp_nsec=214806819 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49125905267322 stamp_sec=1797485900 stamp_nsec=214806819 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49125928254585 stamp_sec=1797485900 stamp_nsec=214806819 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49125940670375 stamp_sec=1797485900 stamp_nsec=214806819 id0=212 count=1 points=149
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49126005066894 stamp_sec=1797485900 stamp_nsec=314774259 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49126005641573 stamp_sec=1797485900 stamp_nsec=314774259 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49126027670086 stamp_sec=1797485900 stamp_nsec=314774259 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49126059617485 stamp_sec=1797485900 stamp_nsec=314774259 id0=212 count=1 points=155
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49126105715997 stamp_sec=1797485900 stamp_nsec=414732549 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49126107206704 stamp_sec=1797485900 stamp_nsec=414732549 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49126127792269 stamp_sec=1797485900 stamp_nsec=414732549 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49126187800248 stamp_sec=1797485900 stamp_nsec=414732549 id0=212 count=1 points=150
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49126203854577 stamp_sec=1797485900 stamp_nsec=514736144 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49126204313490 stamp_sec=1797485900 stamp_nsec=514736144 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49126227940837 stamp_sec=1797485900 stamp_nsec=514736144 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49126307529490 stamp_sec=1797485900 stamp_nsec=614768730 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49126308091815 stamp_sec=1797485900 stamp_nsec=614768730 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49126318488010 stamp_sec=1797485900 stamp_nsec=514736144 id0=212 count=1 points=150
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49126327364119 stamp_sec=1797485900 stamp_nsec=614768730 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49126403424070 stamp_sec=1797485900 stamp_nsec=714731697 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49126403702143 stamp_sec=1797485900 stamp_nsec=714731697 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49126427821603 stamp_sec=1797485900 stamp_nsec=714731697 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49126435856621 stamp_sec=1797485900 stamp_nsec=714731697 id0=212 count=1 points=150
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49126505249863 stamp_sec=1797485900 stamp_nsec=814776326 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49126506842693 stamp_sec=1797485900 stamp_nsec=814776326 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49126527819165 stamp_sec=1797485900 stamp_nsec=814776326 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49126564047960 stamp_sec=1797485900 stamp_nsec=814776326 id0=212 count=1 points=150
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49126605576727 stamp_sec=1797485900 stamp_nsec=914746861 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49126606084816 stamp_sec=1797485900 stamp_nsec=914746861 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49126628307809 stamp_sec=1797485900 stamp_nsec=914746861 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49126687703511 stamp_sec=1797485900 stamp_nsec=914746861 id0=212 count=1 points=151
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49126705434010 stamp_sec=1797485901 stamp_nsec=14743923 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49126706461821 stamp_sec=1797485901 stamp_nsec=14743923 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49126728579210 stamp_sec=1797485901 stamp_nsec=14743923 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49126805509037 stamp_sec=1797485901 stamp_nsec=114747640 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49126806253164 stamp_sec=1797485901 stamp_nsec=114747640 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49126812484893 stamp_sec=1797485901 stamp_nsec=14743923 id0=212 count=1 points=151
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49126827681285 stamp_sec=1797485901 stamp_nsec=114747640 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49126905045976 stamp_sec=1797485901 stamp_nsec=214802222 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49126905468803 stamp_sec=1797485901 stamp_nsec=214802222 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49126927931921 stamp_sec=1797485901 stamp_nsec=214802222 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49126934580549 stamp_sec=1797485901 stamp_nsec=214802222 id0=212 count=1 points=151
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49127006508532 stamp_sec=1797485901 stamp_nsec=314745140 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49127007547372 stamp_sec=1797485901 stamp_nsec=314745140 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49127028422651 stamp_sec=1797485901 stamp_nsec=314745140 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49127060294984 stamp_sec=1797485901 stamp_nsec=314745140 id0=212 count=1 points=151
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49127104177668 stamp_sec=1797485901 stamp_nsec=414731400 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49127104462980 stamp_sec=1797485901 stamp_nsec=414731400 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49127127639646 stamp_sec=1797485901 stamp_nsec=414731400 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49127195429827 stamp_sec=1797485901 stamp_nsec=414731400 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49127204156015 stamp_sec=1797485901 stamp_nsec=514732326 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49127204408946 stamp_sec=1797485901 stamp_nsec=514732326 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49127227846754 stamp_sec=1797485901 stamp_nsec=514732326 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49127306579181 stamp_sec=1797485901 stamp_nsec=614746728 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49127307601338 stamp_sec=1797485901 stamp_nsec=614746728 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49127320293190 stamp_sec=1797485901 stamp_nsec=514732326 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49127327763639 stamp_sec=1797485901 stamp_nsec=614746728 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49127403954244 stamp_sec=1797485901 stamp_nsec=714731479 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49127404562709 stamp_sec=1797485901 stamp_nsec=714731479 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49127427858597 stamp_sec=1797485901 stamp_nsec=714731479 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49127437719479 stamp_sec=1797485901 stamp_nsec=714731479 id0=212 count=1 points=152
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49127505278400 stamp_sec=1797485901 stamp_nsec=814753321 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49127506710722 stamp_sec=1797485901 stamp_nsec=814753321 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49127527819741 stamp_sec=1797485901 stamp_nsec=814753321 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49127563588963 stamp_sec=1797485901 stamp_nsec=814753321 id0=212 count=1 points=151
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49127606168652 stamp_sec=1797485901 stamp_nsec=914789350 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49127607509988 stamp_sec=1797485901 stamp_nsec=914789350 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49127628588332 stamp_sec=1797485901 stamp_nsec=914789350 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49127686375622 stamp_sec=1797485901 stamp_nsec=914789350 id0=212 count=1 points=149
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49127705187286 stamp_sec=1797485902 stamp_nsec=14769616 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49127705796605 stamp_sec=1797485902 stamp_nsec=14769616 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49127728185886 stamp_sec=1797485902 stamp_nsec=14769616 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49127805226428 stamp_sec=1797485902 stamp_nsec=114755818 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49127805665777 stamp_sec=1797485902 stamp_nsec=114755818 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49127811380104 stamp_sec=1797485902 stamp_nsec=14769616 id0=212 count=1 points=149
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49127827711975 stamp_sec=1797485902 stamp_nsec=114755818 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49127903899228 stamp_sec=1797485902 stamp_nsec=214738566 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49127904653503 stamp_sec=1797485902 stamp_nsec=214738566 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49127928020648 stamp_sec=1797485902 stamp_nsec=214738566 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49127938548883 stamp_sec=1797485902 stamp_nsec=214738566 id0=212 count=1 points=148
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49128005491650 stamp_sec=1797485902 stamp_nsec=314740125 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49128006480172 stamp_sec=1797485902 stamp_nsec=314740125 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49128027911487 stamp_sec=1797485902 stamp_nsec=314740125 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49128058153910 stamp_sec=1797485902 stamp_nsec=314740125 id0=212 count=1 points=147
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49128106852191 stamp_sec=1797485902 stamp_nsec=414783094 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49128107633583 stamp_sec=1797485902 stamp_nsec=414783094 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49128127631903 stamp_sec=1797485902 stamp_nsec=414783094 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49128183243545 stamp_sec=1797485902 stamp_nsec=414783094 id0=212 count=1 points=145
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49128205342815 stamp_sec=1797485902 stamp_nsec=514753420 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49128206338624 stamp_sec=1797485902 stamp_nsec=514753420 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49128228341525 stamp_sec=1797485902 stamp_nsec=514753420 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49128305522705 stamp_sec=1797485902 stamp_nsec=614756521 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49128306105586 stamp_sec=1797485902 stamp_nsec=614756521 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49128315547411 stamp_sec=1797485902 stamp_nsec=514753420 id0=212 count=1 points=144
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49128327374023 stamp_sec=1797485902 stamp_nsec=614756521 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49128404331350 stamp_sec=1797485902 stamp_nsec=714743585 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49128405070516 stamp_sec=1797485902 stamp_nsec=714743585 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49128427902497 stamp_sec=1797485902 stamp_nsec=714743585 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49128435801997 stamp_sec=1797485902 stamp_nsec=714743585 id0=212 count=1 points=144
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49128507041370 stamp_sec=1797485902 stamp_nsec=814773629 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49128508084150 stamp_sec=1797485902 stamp_nsec=814773629 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49128528206380 stamp_sec=1797485902 stamp_nsec=814773629 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49128562383646 stamp_sec=1797485902 stamp_nsec=814773629 id0=212 count=1 points=143
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49128605720215 stamp_sec=1797485902 stamp_nsec=914776061 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49128607109710 stamp_sec=1797485902 stamp_nsec=914776061 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49128628080746 stamp_sec=1797485902 stamp_nsec=914776061 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49128689660193 stamp_sec=1797485902 stamp_nsec=914776061 id0=212 count=1 points=136
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49128704455856 stamp_sec=1797485903 stamp_nsec=14732933 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49128704966495 stamp_sec=1797485903 stamp_nsec=14732933 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49128728300107 stamp_sec=1797485903 stamp_nsec=14732933 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49128805585434 stamp_sec=1797485903 stamp_nsec=114769224 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49128806331094 stamp_sec=1797485903 stamp_nsec=114769224 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49128812975359 stamp_sec=1797485903 stamp_nsec=14732933 id0=212 count=1 points=135
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49128827540760 stamp_sec=1797485903 stamp_nsec=114769224 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49128903949554 stamp_sec=1797485903 stamp_nsec=214752243 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49128904655457 stamp_sec=1797485903 stamp_nsec=214752243 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49128927848813 stamp_sec=1797485903 stamp_nsec=214752243 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49128937223227 stamp_sec=1797485903 stamp_nsec=214752243 id0=212 count=1 points=134
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49129006898701 stamp_sec=1797485903 stamp_nsec=314784495 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49129007700592 stamp_sec=1797485903 stamp_nsec=314784495 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49129028092243 stamp_sec=1797485903 stamp_nsec=314784495 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49129072461515 stamp_sec=1797485903 stamp_nsec=314784495 id0=212 count=1 points=134
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49129107660732 stamp_sec=1797485903 stamp_nsec=414815105 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49129108839261 stamp_sec=1797485903 stamp_nsec=414815105 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49129127740908 stamp_sec=1797485903 stamp_nsec=414815105 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49129184659929 stamp_sec=1797485903 stamp_nsec=414815105 id0=212 count=1 points=132
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49129205683110 stamp_sec=1797485903 stamp_nsec=514742527 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49129206246431 stamp_sec=1797485903 stamp_nsec=514742527 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49129227734024 stamp_sec=1797485903 stamp_nsec=514742527 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49129306019359 stamp_sec=1797485903 stamp_nsec=614767224 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49129306713738 stamp_sec=1797485903 stamp_nsec=614767224 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49129313774092 stamp_sec=1797485903 stamp_nsec=514742527 id0=212 count=1 points=131
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49129327600634 stamp_sec=1797485903 stamp_nsec=614767224 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49129403864577 stamp_sec=1797485903 stamp_nsec=714758310 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49129404654434 stamp_sec=1797485903 stamp_nsec=714758310 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49129427984830 stamp_sec=1797485903 stamp_nsec=714758310 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49129436558610 stamp_sec=1797485903 stamp_nsec=714758310 id0=212 count=1 points=130
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49129505838591 stamp_sec=1797485903 stamp_nsec=814734646 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49129506607604 stamp_sec=1797485903 stamp_nsec=814734646 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49129527954301 stamp_sec=1797485903 stamp_nsec=814734646 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49129562939864 stamp_sec=1797485903 stamp_nsec=814734646 id0=212 count=1 points=130
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49129607040038 stamp_sec=1797485903 stamp_nsec=914801500 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49129607855461 stamp_sec=1797485903 stamp_nsec=914801500 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49129629417992 stamp_sec=1797485903 stamp_nsec=914801500 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49129689485590 stamp_sec=1797485903 stamp_nsec=914801500 id0=212 count=1 points=128
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49129705622857 stamp_sec=1797485904 stamp_nsec=14742324 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49129706510260 stamp_sec=1797485904 stamp_nsec=14742324 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49129728090145 stamp_sec=1797485904 stamp_nsec=14742324 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49129805955637 stamp_sec=1797485904 stamp_nsec=114799980 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49129806603543 stamp_sec=1797485904 stamp_nsec=114799980 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49129813401814 stamp_sec=1797485904 stamp_nsec=14742324 id0=212 count=1 points=127
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49129827706256 stamp_sec=1797485904 stamp_nsec=114799980 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49129904808726 stamp_sec=1797485904 stamp_nsec=214747477 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49129905179342 stamp_sec=1797485904 stamp_nsec=214747477 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49129928095407 stamp_sec=1797485904 stamp_nsec=214747477 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49129935219964 stamp_sec=1797485904 stamp_nsec=214747477 id0=212 count=1 points=126
+PLAA_OBJECT_LATENCY stage=ap_bridge_recv mono_ns=49130007898730 stamp_sec=1797485904 stamp_nsec=314790633 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_recv mono_ns=49130009124765 stamp_sec=1797485904 stamp_nsec=314790633 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_use mono_ns=49130027860234 stamp_sec=1797485904 stamp_nsec=314790633 id0=212 count=1
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49130069100161 stamp_sec=1797485904 stamp_nsec=314790633 id0=212 count=1 points=125
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49130186151300 stamp_sec=1797485904 stamp_nsec=414833609 id0=0 count=0 points=129
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49130311611643 stamp_sec=1797485904 stamp_nsec=514741250 id0=0 count=0 points=123
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49130439490996 stamp_sec=1797485904 stamp_nsec=714742449 id0=0 count=0 points=122
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49130559417225 stamp_sec=1797485904 stamp_nsec=814759147 id0=0 count=0 points=121
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49130686870529 stamp_sec=1797485904 stamp_nsec=914764461 id0=0 count=0 points=119
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49130817314704 stamp_sec=1797485905 stamp_nsec=14733665 id0=0 count=0 points=119
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49130936453119 stamp_sec=1797485905 stamp_nsec=214733278 id0=0 count=0 points=118
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49131067632141 stamp_sec=1797485905 stamp_nsec=314744909 id0=0 count=0 points=117
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49131184877613 stamp_sec=1797485905 stamp_nsec=414762869 id0=0 count=0 points=115
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49131310655001 stamp_sec=1797485905 stamp_nsec=514745928 id0=0 count=0 points=114
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49131431704962 stamp_sec=1797485905 stamp_nsec=714747478 id0=0 count=0 points=114
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49131560969774 stamp_sec=1797485905 stamp_nsec=814761350 id0=0 count=0 points=118
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49131688862101 stamp_sec=1797485905 stamp_nsec=914746189 id0=0 count=0 points=106
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49131813769859 stamp_sec=1797485906 stamp_nsec=14737999 id0=0 count=0 points=105
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49131933716433 stamp_sec=1797485906 stamp_nsec=214757496 id0=0 count=0 points=105
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49132060818167 stamp_sec=1797485906 stamp_nsec=314777042 id0=0 count=0 points=104
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49132186381902 stamp_sec=1797485906 stamp_nsec=414826769 id0=0 count=0 points=102
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49132319229527 stamp_sec=1797485906 stamp_nsec=514739145 id0=0 count=0 points=101
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49132432348439 stamp_sec=1797485906 stamp_nsec=714754180 id0=0 count=0 points=100
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49132562368691 stamp_sec=1797485906 stamp_nsec=814759763 id0=0 count=0 points=100
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49132687680892 stamp_sec=1797485906 stamp_nsec=914796553 id0=0 count=0 points=99
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49132811599519 stamp_sec=1797485907 stamp_nsec=14741461 id0=0 count=0 points=98
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49132937876085 stamp_sec=1797485907 stamp_nsec=214738997 id0=0 count=0 points=97
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49133059510298 stamp_sec=1797485907 stamp_nsec=314746467 id0=0 count=0 points=95
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49133181056698 stamp_sec=1797485907 stamp_nsec=414754236 id0=0 count=0 points=94
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49133306193213 stamp_sec=1797485907 stamp_nsec=514745684 id0=0 count=0 points=93
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49133435220489 stamp_sec=1797485907 stamp_nsec=714762017 id0=0 count=0 points=92
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49133558664167 stamp_sec=1797485907 stamp_nsec=814689591 id0=0 count=0 points=91
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49133689529513 stamp_sec=1797485907 stamp_nsec=914740520 id0=0 count=0 points=90
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49133813929733 stamp_sec=1797485908 stamp_nsec=14745485 id0=0 count=0 points=89
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49133932838907 stamp_sec=1797485908 stamp_nsec=214734605 id0=0 count=0 points=89
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49134060118882 stamp_sec=1797485908 stamp_nsec=314759509 id0=0 count=0 points=88
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49134183900915 stamp_sec=1797485908 stamp_nsec=414773894 id0=0 count=0 points=87
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49134309512903 stamp_sec=1797485908 stamp_nsec=514789837 id0=0 count=0 points=86
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49134432977359 stamp_sec=1797485908 stamp_nsec=714740682 id0=0 count=0 points=84
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49134556235709 stamp_sec=1797485908 stamp_nsec=814742043 id0=0 count=0 points=83
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49134689909757 stamp_sec=1797485908 stamp_nsec=914745662 id0=0 count=0 points=83
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49134813501169 stamp_sec=1797485909 stamp_nsec=14735685 id0=0 count=0 points=81
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49134933202262 stamp_sec=1797485909 stamp_nsec=214761795 id0=0 count=0 points=85
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49135059196133 stamp_sec=1797485909 stamp_nsec=314769890 id0=0 count=0 points=83
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49135184696976 stamp_sec=1797485909 stamp_nsec=314769890 id0=0 count=0 points=81
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49135313893852 stamp_sec=1797485909 stamp_nsec=314769890 id0=0 count=0 points=80
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49135435226656 stamp_sec=1797485909 stamp_nsec=314769890 id0=0 count=0 points=79
+PLAA_OBJECT_LATENCY stage=ap_output mono_ns=49135560494317 stamp_sec=0 stamp_nsec=0 id0=0 count=0 points=77

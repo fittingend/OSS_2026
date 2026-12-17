@@ -4,6 +4,7 @@
 import argparse
 import json
 import math
+import os
 import time
 from pathlib import Path
 
@@ -217,6 +218,9 @@ def main():
                         default=Path(__file__).with_name("scenarios.json"))
     parser.add_argument("--duration", type=float, default=120.0)
     parser.add_argument("--hold", action="store_true")
+    parser.add_argument("--object-count", type=int, default=0)
+    parser.add_argument("--object-interval", type=float, default=3.0)
+    parser.add_argument("--start-file", type=Path)
     args = parser.parse_args()
     spec = load_scenario(args.config, args.scenario)
     if args.duration <= 0.0:
@@ -225,6 +229,7 @@ def main():
     import rclpy
     from autoware_perception_msgs.msg import PredictedObjects, TrafficLightGroupArray
     from nav_msgs.msg import Odometry
+    from rclpy.context import Context
     from sensor_msgs.msg import PointCloud2, PointField
     from rclpy.qos import QoSProfile, ReliabilityPolicy, DurabilityPolicy
     from visualization_msgs.msg import MarkerArray
@@ -239,7 +244,18 @@ def main():
         QoSProfile(depth=1, reliability=ReliabilityPolicy.RELIABLE,
                    durability=DurabilityPolicy.TRANSIENT_LOCAL))
     object_pub = node.create_publisher(
-        PredictedObjects, "/perception/object_recognition/objects", qos)
+        PredictedObjects, os.environ.get("SCENARIO_OBJECT_TOPIC", "/perception/object_recognition/objects"), qos)
+    mirror_context = None
+    mirror_node = None
+    mirror_object_pub = None
+    if os.environ.get("SCENARIO_MIRROR_DOMAIN"):
+        mirror_context = Context()
+        rclpy.init(context=mirror_context,
+                   domain_id=int(os.environ["SCENARIO_MIRROR_DOMAIN"]))
+        mirror_node = rclpy.create_node("urban_scenario_objects_mirror",
+                                        context=mirror_context)
+        mirror_object_pub = mirror_node.create_publisher(
+            PredictedObjects, "/perception/object_recognition/objects", qos)
     pointcloud_pub = node.create_publisher(
         PointCloud2, "/perception/obstacle_segmentation/pointcloud", qos)
     marker_pub = node.create_publisher(
@@ -256,12 +272,16 @@ def main():
 
     odom_sub = node.create_subscription(
         Odometry, "/localization/kinematic_state", on_odom, qos)
-    deadline = time.monotonic() + 20.0
-    while (signal_pub.get_subscription_count() == 0 or
-           (spec["objects"] and object_pub.get_subscription_count() == 0)):
-        if time.monotonic() >= deadline:
-            raise RuntimeError("signal or object topic has no subscriber")
-        rclpy.spin_once(node, timeout_sec=0.1)
+    if args.object_count:
+        time.sleep(2.0)
+    else:
+        deadline = time.monotonic() + 20.0
+        while (signal_pub.get_subscription_count() == 0 or
+               (spec["objects"] and object_pub.get_subscription_count() == 0) or
+               (mirror_object_pub and mirror_object_pub.get_subscription_count() == 0)):
+            if time.monotonic() >= deadline:
+                raise RuntimeError("signal or object topic has no subscriber")
+            rclpy.spin_once(node, timeout_sec=0.1)
 
     started = time.monotonic()
     start_seen = False
@@ -271,6 +291,8 @@ def main():
     object_starts = {}
     cleared_objects = set()
     tick = 0
+    object_sent = 0
+    next_object_at = None
     event("inputs_started", args.scenario, signal_group_id=spec["signal_group_id"])
     try:
         while args.hold or time.monotonic() - started < args.duration:
@@ -305,6 +327,11 @@ def main():
             colors = {group_id: "GREEN" for group_id in
                       spec.get("additional_signal_group_ids", [])}
             colors[spec["signal_group_id"]] = color
+            sparse_ready = bool(args.object_count and args.start_file and args.start_file.exists())
+            if sparse_ready and next_object_at is None:
+                next_object_at = now
+                for source in spec["objects"]:
+                    object_starts[source["id"]] = now
             for source in spec["objects"]:
                 if (start_seen and traveled is not None and
                         traveled >= source["trigger_travel_m"] and
@@ -319,7 +346,7 @@ def main():
                     if ident not in object_starts:
                         continue
                     age = now - object_starts[ident]
-                    if age < source.get("lifetime_s", float("inf")):
+                    if sparse_ready or age < source.get("lifetime_s", float("inf")):
                         elapsed[ident] = age
                     elif ident not in cleared_objects:
                         cleared_objects.add(ident)
@@ -341,7 +368,39 @@ def main():
             cloud.row_step = 0
             cloud.is_dense = True
             pointcloud_pub.publish(cloud)
-            object_pub.publish(make_objects(spec["objects"], elapsed, stamp))
+            pulse = bool(sparse_ready and object_sent < args.object_count and
+                         now >= next_object_at)
+            objects = make_objects(spec["objects"],
+                                   elapsed if not args.object_count or pulse else {}, stamp)
+            send_objects = not args.object_count or pulse or not objects.objects
+            if send_objects and mirror_object_pub and tick % 2:
+                mirror_start_ns = time.monotonic_ns()
+                mirror_object_pub.publish(objects)
+                mirror_end_ns = time.monotonic_ns()
+                publish_start_ns = time.monotonic_ns()
+                object_pub.publish(objects)
+                publish_end_ns = time.monotonic_ns()
+            elif send_objects:
+                publish_start_ns = time.monotonic_ns()
+                object_pub.publish(objects)
+                publish_end_ns = time.monotonic_ns()
+                mirror_start_ns = mirror_end_ns = None
+                if mirror_object_pub:
+                    mirror_start_ns = time.monotonic_ns()
+                    mirror_object_pub.publish(objects)
+                    mirror_end_ns = time.monotonic_ns()
+            if send_objects and objects.objects:
+                print(json.dumps({"event": "object_publish", "scenario": args.scenario,
+                                  "stamp_sec": stamp.sec, "stamp_nsec": stamp.nanosec,
+                                  "id0": int(objects.objects[0].object_id.uuid[0]),
+                                  "count": len(objects.objects),
+                                  "injector_pub_start_mono_ns": publish_start_ns,
+                                  "injector_pub_end_mono_ns": publish_end_ns,
+                                  "mirror_pub_start_mono_ns": mirror_start_ns,
+                                  "mirror_pub_end_mono_ns": mirror_end_ns}), flush=True)
+                if args.object_count:
+                    object_sent += 1
+                    next_object_at = now + args.object_interval
             signal_marker_pub.publish(make_signal_markers(colors, stamp))
             if spec["objects"]:
                 marker_pub.publish(make_object_markers(
@@ -349,6 +408,9 @@ def main():
             tick += 1
             time.sleep(max(0.0, started + tick / 10.0 - time.monotonic()))
     finally:
+        if mirror_node:
+            mirror_node.destroy_node()
+            rclpy.shutdown(context=mirror_context)
         node.destroy_subscription(odom_sub)
         node.destroy_node()
         rclpy.shutdown()

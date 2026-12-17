@@ -1,0 +1,62 @@
+{
+  "scenario": "HWY-03",
+  "method": "Same PredictedObjects stamp forwarded to both ROS domains; exact stamp and object ID matched.",
+  "native_module": "obstacle_cruise_planner",
+  "counts": {
+    "ap_recv": 762,
+    "ap_use": 728,
+    "native_use": 632,
+    "relayed": 631,
+    "matched": 629
+  },
+  "deltas": {
+    "native_minus_ap_use_ms": {
+      "count": 629,
+      "p10_ms": 4.099,
+      "median_ms": 7.437,
+      "p90_ms": 12.91,
+      "min_ms": 0.464,
+      "max_ms": 23.084
+    },
+    "relay_pub_minus_ap_recv_ms": {
+      "count": 629,
+      "p10_ms": 0.753,
+      "median_ms": 1.441,
+      "p90_ms": 2.636,
+      "min_ms": -3.924,
+      "max_ms": 4.21
+    },
+    "native_use_minus_relay_pub_ms": {
+      "count": 629,
+      "p10_ms": 13.222,
+      "median_ms": 16.442,
+      "p90_ms": 21.422,
+      "min_ms": 9.925,
+      "max_ms": 32.333
+    },
+    "ap_recv_to_use_ms": {
+      "count": 629,
+      "p10_ms": 10.113,
+      "median_ms": 10.469,
+      "p90_ms": 10.797,
+      "min_ms": 4.35,
+      "max_ms": 15.112
+    },
+    "native_input_to_use_minus_ap_input_to_use_ms": {
+      "count": 629,
+      "p10_ms": 2.692,
+      "median_ms": 5.959,
+      "p90_ms": 11.094,
+      "min_ms": -0.746,
+      "max_ms": 20.463
+    },
+    "relay_recv_to_pub_ms": {
+      "count": 629,
+      "p10_ms": 0.308,
+      "median_ms": 0.456,
+      "p90_ms": 0.909,
+      "min_ms": 0.251,
+      "max_ms": 1.835
+    }
+  }
+}

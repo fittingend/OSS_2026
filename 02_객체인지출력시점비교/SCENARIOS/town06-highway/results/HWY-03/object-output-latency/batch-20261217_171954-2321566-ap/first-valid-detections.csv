@@ -1,0 +1,6 @@
+trial,run,verified,first_valid_delay_ms
+1,/home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/02_객체인지출력시점비교/SCENARIOS/town06-highway/results/HWY-03/object-output-latency/run-20261217_171954-2321566-r01-ap,True,118.361
+2,/home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/02_객체인지출력시점비교/SCENARIOS/town06-highway/results/HWY-03/object-output-latency/run-20261217_171954-2321566-r02-ap,True,137.421
+3,/home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/02_객체인지출력시점비교/SCENARIOS/town06-highway/results/HWY-03/object-output-latency/run-20261217_171954-2321566-r03-ap,True,128.484
+4,/home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/02_객체인지출력시점비교/SCENARIOS/town06-highway/results/HWY-03/object-output-latency/run-20261217_171954-2321566-r04-ap,True,118.533
+5,/home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/02_객체인지출력시점비교/SCENARIOS/town06-highway/results/HWY-03/object-output-latency/run-20261217_171954-2321566-r05-ap,True,130.341

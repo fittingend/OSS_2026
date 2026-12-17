@@ -1,0 +1,10 @@
+{
+  "scenario": "URB-01",
+  "target": "native",
+  "family": "urban",
+  "image": "decision-latency:output-20261217",
+  "duration_s": 70,
+  "drive_start_mono_ns": 61077316541760,
+  "setup_exit_code": 0,
+  "trajectory_topic": "/planning/scenario_planning/trajectory"
+}

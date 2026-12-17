@@ -42,13 +42,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
     parser.add_argument("--duration", type=float, default=75.0)
+    parser.add_argument("--signals-optional", action="store_true",
+                        help="record an empty signal state when no signal publisher exists")
     args = parser.parse_args()
     if args.duration <= 0:
         parser.error("duration must be positive")
     rclpy.init()
     node = rclpy.create_node("town01_moving_trajectory_recorder")
     qos = QoSProfile(depth=20, reliability=ReliabilityPolicy.RELIABLE)
-    latest = {"ego": None, "signals": None, "objects": None}
+    latest = {"ego": None,
+              "signals": {"colors": {}, "received_ns": None} if args.signals_optional else None,
+              "objects": None}
     counts = {"trajectory": 0, "recorded": 0}
 
     def on_ego(msg):
@@ -106,13 +110,15 @@ def main():
 
         subscriptions = [
             node.create_subscription(Odometry, "/localization/kinematic_state", on_ego, qos),
-            node.create_subscription(TrafficLightGroupArray,
-                "/perception/traffic_light_recognition/traffic_signals", on_signals, qos),
             node.create_subscription(PredictedObjects,
                 "/perception/object_recognition/objects", on_objects, qos),
             node.create_subscription(Trajectory, "/planning/scenario_planning/trajectory",
                 on_trajectory, qos),
         ]
+        if not args.signals_optional:
+            subscriptions.append(node.create_subscription(
+                TrafficLightGroupArray,
+                "/perception/traffic_light_recognition/traffic_signals", on_signals, qos))
         deadline = time.monotonic() + args.duration
         while time.monotonic() < deadline:
             rclpy.spin_once(node, timeout_sec=0.05)

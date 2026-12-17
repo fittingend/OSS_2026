@@ -1,0 +1,94 @@
+{
+  "scenario": "HWY-03",
+  "method": "Injector publishes the same stamped message directly in both domains; each latency starts immediately before that domain's publish() call.",
+  "native_module": "obstacle_cruise_planner",
+  "counts": {
+    "injector": 760,
+    "ap_recv": 761,
+    "ap_use": 732,
+    "native_use": 742,
+    "matched": 717
+  },
+  "latencies": {
+    "ap_pub_to_recv_ms": {
+      "count": 717,
+      "p10_ms": 0.838,
+      "median_ms": 1.009,
+      "p90_ms": 1.39,
+      "min_ms": 0.614,
+      "max_ms": 10.048
+    },
+    "ap_pub_to_use_ms": {
+      "count": 717,
+      "p10_ms": 11.441,
+      "median_ms": 11.941,
+      "p90_ms": 12.317,
+      "min_ms": 10.231,
+      "max_ms": 62.376
+    },
+    "native_pub_to_use_ms": {
+      "count": 717,
+      "p10_ms": 89.57,
+      "median_ms": 92.42,
+      "p90_ms": 96.502,
+      "min_ms": 0.603,
+      "max_ms": 99.991
+    },
+    "native_minus_ap_pub_to_use_ms": {
+      "count": 717,
+      "p10_ms": 77.726,
+      "median_ms": 80.47,
+      "p90_ms": 84.555,
+      "min_ms": -11.434,
+      "max_ms": 88.044
+    },
+    "native_minus_ap_use_ms": {
+      "count": 717,
+      "p10_ms": 77.747,
+      "median_ms": 80.547,
+      "p90_ms": 84.635,
+      "min_ms": -11.516,
+      "max_ms": 87.668
+    },
+    "native_pub_minus_ap_pub_ms": {
+      "count": 717,
+      "p10_ms": -0.48,
+      "median_ms": 0.26,
+      "p90_ms": 0.555,
+      "min_ms": -7.611,
+      "max_ms": 1.925
+    },
+    "first_pub_to_ap_use_ms": {
+      "count": 717,
+      "p10_ms": 11.855,
+      "median_ms": 12.116,
+      "p90_ms": 12.418,
+      "min_ms": 11.192,
+      "max_ms": 62.376
+    },
+    "first_pub_to_native_use_ms": {
+      "count": 717,
+      "p10_ms": 89.787,
+      "median_ms": 92.674,
+      "p90_ms": 96.874,
+      "min_ms": 0.603,
+      "max_ms": 99.991
+    },
+    "ap_publish_call_ms": {
+      "count": 717,
+      "p10_ms": 0.308,
+      "median_ms": 0.415,
+      "p90_ms": 0.646,
+      "min_ms": 0.242,
+      "max_ms": 2.118
+    },
+    "native_publish_call_ms": {
+      "count": 717,
+      "p10_ms": 0.295,
+      "median_ms": 0.397,
+      "p90_ms": 0.589,
+      "min_ms": 0.236,
+      "max_ms": 7.61
+    }
+  }
+}

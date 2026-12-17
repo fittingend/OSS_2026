@@ -1,0 +1,22 @@
+{
+  "scenario": "HWY-03",
+  "target": "native",
+  "verified": true,
+  "first_input_stamp_sec": 1797491992,
+  "first_input_stamp_nsec": 823548249,
+  "first_input_id0": 191,
+  "first_input_publish_mono_ns": 55218511597885,
+  "trajectory_recv_mono_ns": 55218618390189,
+  "trajectory_stamp_sec": 1797491992,
+  "trajectory_stamp_nsec": 903259944,
+  "hazard_distance_m": 0.107,
+  "hazard_speed_mps": 0.0,
+  "baseline_speed_mps": 4.17,
+  "delay_ms": 106.792,
+  "trajectory_delay_mode": "none",
+  "relay_requested_delay_ms": null,
+  "relay_actual_delay_ms": null,
+  "relay_target_first_response_ms": null,
+  "relay_raw_elapsed_ms": null,
+  "target_range_met": null
+}

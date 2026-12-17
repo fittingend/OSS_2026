@@ -1,0 +1,750 @@
+{"time": "2026-12-17T17:19:33+0900", "kind": "publishers", "topic": "/planning/scenario_planning/trajectory", "publishers": []}
+{"time": "2026-12-17T17:19:33+0900", "kind": "status", "received": 0}
+{"time": "2026-12-17T17:19:35+0900", "kind": "publishers", "topic": "/planning/scenario_planning/trajectory", "publishers": [["/servicecreator", "ReliabilityPolicy.RELIABLE", "DurabilityPolicy.VOLATILE"]]}
+{"time": "2026-12-17T17:19:35+0900", "kind": "status", "received": 0}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_initialpose3d: localization_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_mission_planning_route: planning_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_trajectory_follower_control_cmd: control_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "system_availability", "stop": true, "autonomous": false, "local": false, "remote": false}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "dummy_diag_empty", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "localization: ekf_localizer", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "localization_error_monitor: ellipse_error_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "ndt_scan_matcher: scan_matching_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_obstacle_segmentation_pointcloud: perception_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_pointcloud_map: map_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_pose_twist_fusion_filter_pose: localization_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_scenario_planning_trajectory: planning_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_vehicle_status_velocity_status: vehicle_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_system_emergency_control_cmd: system_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "duplicated_node_checker: duplicated_node_checker", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_vehicle_status_steering_status: vehicle_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_object_recognition_objects: perception_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_structure", "id": "18f1fcb3cbb85111", "nodes": 20, "leaves": 38}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 2}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_change", "path": "/autoware/control", "level": 2}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_change", "path": "/autoware/localization", "level": 2}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_change", "path": "/autoware/map", "level": 2}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_change", "path": "/autoware/perception", "level": 2}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_change", "path": "/autoware/planning", "level": 2}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_change", "path": "/autoware/planning/trajectory_validation", "level": 2}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_change", "path": "/autoware/system", "level": 2}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_change", "path": "/autoware/vehicle", "level": 2}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/routing/state", "level": 3, "message": ""}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/route", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/trajectory", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/finite", "level": 3, "message": ""}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/interval", "level": 3, "message": ""}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/curvature", "level": 3, "message": ""}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/angle", "level": 3, "message": ""}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/lateral_acceleration", "level": 3, "message": ""}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/acceleration", "level": 3, "message": ""}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/deceleration", "level": 3, "message": ""}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering", "level": 3, "message": ""}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering_rate", "level": 3, "message": ""}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/velocity_deviation", "level": 3, "message": ""}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_control_command_control_cmd: control_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_transform_map_to_base_link: localization_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_vector_map: map_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_system_emergency_control_cmd: system_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "diagnostic_change", "name": "external_cmd_converter: remote_control_topic_status", "level": 0, "message": "Node starting up"}
+{"time": "2026-12-17T17:19:35+0900", "kind": "graph_change", "path": "/autoware/map", "level": 0}
+{"time": "2026-12-17T17:19:36+0900", "kind": "diagnostic_change", "name": "controller_node_exe: MPC_solve_checker", "level": 0, "message": "Node starting up"}
+{"time": "2026-12-17T17:19:36+0900", "kind": "diagnostic_change", "name": "controller_node_exe: control_state", "level": 0, "message": "Node starting up"}
+{"time": "2026-12-17T17:19:36+0900", "kind": "diagnostic_change", "name": "control_validator: control_validation_over_velocity", "level": 0, "message": "Node starting up"}
+{"time": "2026-12-17T17:19:36+0900", "kind": "diagnostic_change", "name": "external_cmd_selector: heartbeat", "level": 0, "message": "Alive"}
+{"time": "2026-12-17T17:19:36+0900", "kind": "diagnostic_change", "name": "lane_departure_checker_node: trajectory_deviation", "level": 0, "message": "Node starting up"}
+{"time": "2026-12-17T17:19:36+0900", "kind": "diagnostic_change", "name": "vehicle_cmd_gate: emergency_stop_operation", "level": 0, "message": "Node starting up"}
+{"time": "2026-12-17T17:19:36+0900", "kind": "diagnostic_change", "name": "collision_detector: collision_detect", "level": 0, "message": "Node starting up"}
+{"time": "2026-12-17T17:19:36+0900", "kind": "diagnostic_change", "name": "component_state_diagnostics: localization_state", "level": 2, "message": ""}
+{"time": "2026-12-17T17:19:36+0900", "kind": "diagnostic_change", "name": "component_state_diagnostics: route_state", "level": 3, "message": ""}
+{"time": "2026-12-17T17:19:36+0900", "kind": "diagnostic_change", "name": "autonomous_emergency_braking: aeb_emergency_stop", "level": 0, "message": "[AEB]: No Collision"}
+{"time": "2026-12-17T17:19:36+0900", "kind": "graph_change", "path": "/autoware/system", "level": 0}
+{"time": "2026-12-17T17:19:36+0900", "kind": "diagnostic_change", "name": "vehicle_cmd_gate: heartbeat", "level": 0, "message": "Alive"}
+{"time": "2026-12-17T17:19:36+0900", "kind": "diagnostic_change", "name": "collision_detector: collision_detect", "level": 2, "message": "No message was set"}
+{"time": "2026-12-17T17:19:36+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": false, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:19:36+0900", "kind": "diagnostic_change", "name": "service_log_checker: response_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:37+0900", "kind": "diagnostic_change", "name": "control_validator: control_validation_max_distance_deviation", "level": 2, "message": "control output is deviated from trajectory"}
+{"time": "2026-12-17T17:19:37+0900", "kind": "diagnostic_change", "name": "control_validator: control_validation_rolling_back", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:37+0900", "kind": "diagnostic_change", "name": "lane_departure_checker_node: lane_departure", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:37+0900", "kind": "status", "received": 0}
+{"time": "2026-12-17T17:19:39+0900", "kind": "status", "received": 0}
+{"time": "2026-12-17T17:19:41+0900", "kind": "status", "received": 0}
+{"time": "2026-12-17T17:19:43+0900", "kind": "status", "received": 0}
+{"time": "2026-12-17T17:19:45+0900", "kind": "status", "received": 0}
+{"time": "2026-12-17T17:19:47+0900", "kind": "status", "received": 0}
+{"time": "2026-12-17T17:19:49+0900", "kind": "status", "received": 0}
+{"time": "2026-12-17T17:19:51+0900", "kind": "status", "received": 0}
+{"time": "2026-12-17T17:19:53+0900", "kind": "status", "received": 0}
+{"time": "2026-12-17T17:19:55+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_object_recognition_objects: perception_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:55+0900", "kind": "graph_change", "path": "/autoware/perception", "level": 0}
+{"time": "2026-12-17T17:19:55+0900", "kind": "status", "received": 0}
+{"time": "2026-12-17T17:19:56+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_vehicle_status_velocity_status: vehicle_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:56+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_vehicle_status_steering_status: vehicle_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:56+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_initialpose3d: localization_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:56+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_transform_map_to_base_link: localization_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:56+0900", "kind": "graph_change", "path": "/autoware/vehicle", "level": 0}
+{"time": "2026-12-17T17:19:56+0900", "kind": "system_availability", "stop": true, "autonomous": false, "local": true, "remote": true}
+{"time": "2026-12-17T17:19:56+0900", "kind": "diagnostic_change", "name": "service_log_checker: response_status", "level": 2, "message": "ERROR"}
+{"time": "2026-12-17T17:19:56+0900", "kind": "diagnostic_change", "name": "component_state_diagnostics: localization_state", "level": 0, "message": ""}
+{"time": "2026-12-17T17:19:56+0900", "kind": "diagnostic_change", "name": "component_state_diagnostics: route_state", "level": 2, "message": ""}
+{"time": "2026-12-17T17:19:56+0900", "kind": "graph_change", "path": "/autoware/localization", "level": 0}
+{"time": "2026-12-17T17:19:56+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/routing/state", "level": 2, "message": ""}
+{"time": "2026-12-17T17:19:56+0900", "kind": "diagnostic_change", "name": "collision_detector: collision_detect", "level": 0, "message": ""}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "planning_validator: trajectory_validation_size", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "planning_validator: trajectory_validation_finite", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "planning_validator: trajectory_validation_interval", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "planning_validator: trajectory_validation_relative_angle", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "planning_validator: trajectory_validation_curvature", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "planning_validator: trajectory_validation_lateral_acceleration", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "planning_validator: trajectory_validation_acceleration", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "planning_validator: trajectory_validation_deceleration", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "planning_validator: trajectory_validation_steering", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "planning_validator: trajectory_validation_steering_rate", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "planning_validator: trajectory_validation_velocity_deviation", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "planning_validator: trajectory_validation_distance_deviation", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "planning_validator: trajectory_validation_longitudinal_distance_deviation", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "planning_validator: trajectory_validation_forward_trajectory_length", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1, "stamp": [1797495597, 296258211], "frame_id": "map", "points": 163, "first": [95.86701066173237, -248.0583230378432, 0.0, 0.0], "last": [130.00001199081663, -248.0699669130034, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "control_validator: control_validation_max_distance_deviation", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_trajectory_follower_control_cmd: control_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_change", "path": "/autoware/planning/trajectory_validation", "level": 0}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/finite", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/interval", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/curvature", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/angle", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/lateral_acceleration", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/acceleration", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/deceleration", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering_rate", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/velocity_deviation", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_control_command_control_cmd: control_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_scenario_planning_trajectory: planning_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:57+0900", "kind": "route", "start": [100.0, -248.1], "goal": [400.0, -248.2], "lane_ids": [15728, 6967]}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_mission_planning_route: planning_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "service_log_checker: response_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_change", "path": "/autoware/control", "level": 0}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/route", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/trajectory", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:19:57+0900", "kind": "status", "received": 3}
+{"time": "2026-12-17T17:19:57+0900", "kind": "diagnostic_change", "name": "component_state_diagnostics: route_state", "level": 0, "message": ""}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 0}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_change", "path": "/autoware/planning", "level": 0}
+{"time": "2026-12-17T17:19:57+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/routing/state", "level": 0, "message": ""}
+{"time": "2026-12-17T17:19:57+0900", "kind": "system_availability", "stop": true, "autonomous": true, "local": true, "remote": true}
+{"time": "2026-12-17T17:19:57+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:19:57+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": true, "control_enabled": true, "in_transition": true}
+{"time": "2026-12-17T17:19:58+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:19:59+0900", "kind": "status", "received": 19}
+{"time": "2026-12-17T17:20:01+0900", "kind": "status", "received": 35}
+{"time": "2026-12-17T17:20:02+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 42, "stamp": [1797495602, 421065568], "frame_id": "map", "points": 162, "first": [97.86701054536127, -248.05900530200353, 0.0, 0.2500287890434265], "last": [133.10724993675046, -248.07102691728625, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:20:03+0900", "kind": "status", "received": 51}
+{"time": "2026-12-17T17:20:05+0900", "kind": "status", "received": 67}
+{"time": "2026-12-17T17:20:07+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 83, "stamp": [1797495607, 546062231], "frame_id": "map", "points": 150, "first": [116.36700946892861, -248.06531624548992, 0.0, 4.0003790855407715], "last": [162.84099967539282, -248.08117031165511, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:20:07+0900", "kind": "status", "received": 83}
+{"time": "2026-12-17T17:20:09+0900", "kind": "status", "received": 99}
+{"time": "2026-12-17T17:20:11+0900", "kind": "status", "received": 115}
+{"time": "2026-12-17T17:20:12+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 124, "stamp": [1797495612, 671140670], "frame_id": "map", "points": 153, "first": [137.367008247006, -248.07248009557662, 0.0, 4.170000076293945], "last": [184.20829547710645, -248.08845956659195, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:20:13+0900", "kind": "status", "received": 131}
+{"time": "2026-12-17T17:20:15+0900", "kind": "status", "received": 147}
+{"time": "2026-12-17T17:20:17+0900", "kind": "status", "received": 163}
+{"time": "2026-12-17T17:20:17+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 165, "stamp": [1797495617, 796144247], "frame_id": "map", "points": 152, "first": [158.86700699595346, -248.07981462088236, 0.0, 4.170000076293945], "last": [205.58153692672505, -248.0957508498314, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:20:19+0900", "kind": "status", "received": 179}
+{"time": "2026-12-17T17:20:21+0900", "kind": "status", "received": 195}
+{"time": "2026-12-17T17:20:22+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 206, "stamp": [1797495622, 921021223], "frame_id": "map", "points": 155, "first": [179.86700577399515, -248.08697857584352, 0.0, 4.170000076293945], "last": [226.95329660214935, -248.1030416275773, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:20:23+0900", "kind": "status", "received": 211}
+{"time": "2026-12-17T17:20:25+0900", "kind": "status", "received": 227}
+{"time": "2026-12-17T17:20:27+0900", "kind": "status", "received": 243}
+{"time": "2026-12-17T17:20:28+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 247, "stamp": [1797495628, 46096086], "frame_id": "map", "points": 154, "first": [201.36700452294264, -248.0943131011609, 0.0, 4.170000076293945], "last": [248.3254168573906, -248.11033252833167, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:20:29+0900", "kind": "status", "received": 259}
+{"time": "2026-12-17T17:20:31+0900", "kind": "status", "received": 275}
+{"time": "2026-12-17T17:20:33+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 288, "stamp": [1797495633, 171086072], "frame_id": "map", "points": 153, "first": [222.86700327189007, -248.10164762647827, 0.0, 4.170000076293945], "last": [269.6970552782618, -248.11762326471276, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:20:33+0900", "kind": "status", "received": 291}
+{"time": "2026-12-17T17:20:35+0900", "kind": "status", "received": 307}
+{"time": "2026-12-17T17:20:37+0900", "kind": "status", "received": 323}
+{"time": "2026-12-17T17:20:38+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 328, "stamp": [1797495638, 171078681], "frame_id": "map", "points": 162, "first": [240.86700222449724, -248.10778815930212, 0.0, 3.498920202255249], "last": [276.1111494806481, -248.1198113735059, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:20:39+0900", "kind": "status", "received": 339}
+{"time": "2026-12-17T17:20:41+0900", "kind": "status", "received": 355}
+{"time": "2026-12-17T17:20:43+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 369, "stamp": [1797495643, 296085357], "frame_id": "map", "points": 173, "first": [244.86700199174328, -248.10915272215186, 0.0, 2.7207489013671875], "last": [279.93495769477386, -248.1211158302402, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:20:43+0900", "kind": "status", "received": 371}
+{"time": "2026-12-17T17:20:45+0900", "kind": "status", "received": 387}
+{"time": "2026-12-17T17:20:47+0900", "kind": "status", "received": 403}
+{"time": "2026-12-17T17:20:48+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 409, "stamp": [1797495648, 296139717], "frame_id": "map", "points": 173, "first": [244.86700199174328, -248.10915272215186, 0.0, 2.7207489013671875], "last": [279.93495769477386, -248.1211158302402, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:20:49+0900", "kind": "status", "received": 419}
+{"time": "2026-12-17T17:20:51+0900", "kind": "status", "received": 435}
+{"time": "2026-12-17T17:20:53+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 450, "stamp": [1797495653, 421145915], "frame_id": "map", "points": 173, "first": [244.86700199174328, -248.1091527221519, 0.0, 2.7207489013671875], "last": [279.93495769477386, -248.1211158302402, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:20:53+0900", "kind": "status", "received": 451}
+{"time": "2026-12-17T17:20:55+0900", "kind": "status", "received": 467}
+{"time": "2026-12-17T17:20:57+0900", "kind": "status", "received": 483}
+{"time": "2026-12-17T17:20:58+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 490, "stamp": [1797495658, 421035289], "frame_id": "map", "points": 157, "first": [249.8670017008008, -248.11085842571407, 0.0, 0.2500287890434265], "last": [285.24615780410085, -248.1229276969348, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:20:59+0900", "kind": "status", "received": 499}
+{"time": "2026-12-17T17:20:59+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_object_recognition_objects: perception_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:20:59+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 2}
+{"time": "2026-12-17T17:20:59+0900", "kind": "graph_change", "path": "/autoware/perception", "level": 2}
+{"time": "2026-12-17T17:20:59+0900", "kind": "system_availability", "stop": true, "autonomous": false, "local": true, "remote": true}
+{"time": "2026-12-17T17:21:00+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": false, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:21:01+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_object_recognition_objects: perception_topic_status", "level": 1, "message": "Warn"}
+{"time": "2026-12-17T17:21:01+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 1}
+{"time": "2026-12-17T17:21:01+0900", "kind": "graph_change", "path": "/autoware/perception", "level": 1}
+{"time": "2026-12-17T17:21:01+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_object_recognition_objects: perception_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:21:01+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 0}
+{"time": "2026-12-17T17:21:01+0900", "kind": "graph_change", "path": "/autoware/perception", "level": 0}
+{"time": "2026-12-17T17:21:01+0900", "kind": "system_availability", "stop": true, "autonomous": true, "local": true, "remote": true}
+{"time": "2026-12-17T17:21:01+0900", "kind": "status", "received": 515}
+{"time": "2026-12-17T17:21:01+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:21:02+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": true, "control_enabled": true, "in_transition": true}
+{"time": "2026-12-17T17:21:02+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:21:02+0900", "kind": "diagnostic_change", "name": "service_log_checker: response_status", "level": 2, "message": "ERROR"}
+{"time": "2026-12-17T17:21:02+0900", "kind": "diagnostic_change", "name": "component_state_diagnostics: route_state", "level": 2, "message": ""}
+{"time": "2026-12-17T17:21:02+0900", "kind": "system_availability", "stop": true, "autonomous": false, "local": true, "remote": true}
+{"time": "2026-12-17T17:21:02+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 2}
+{"time": "2026-12-17T17:21:02+0900", "kind": "graph_change", "path": "/autoware/planning", "level": 2}
+{"time": "2026-12-17T17:21:02+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/routing/state", "level": 2, "message": ""}
+{"time": "2026-12-17T17:21:02+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": false, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_change", "path": "/autoware/planning/trajectory_validation", "level": 2}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/finite", "level": 3, "message": ""}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/interval", "level": 3, "message": ""}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/curvature", "level": 3, "message": ""}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/angle", "level": 3, "message": ""}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/lateral_acceleration", "level": 3, "message": ""}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/acceleration", "level": 3, "message": ""}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/deceleration", "level": 3, "message": ""}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering", "level": 3, "message": ""}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering_rate", "level": 3, "message": ""}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/velocity_deviation", "level": 3, "message": ""}
+{"time": "2026-12-17T17:21:03+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_scenario_planning_trajectory: planning_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:21:03+0900", "kind": "status", "received": 523}
+{"time": "2026-12-17T17:21:03+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 524, "stamp": [1797495663, 596212148], "frame_id": "map", "points": 163, "first": [95.86701066173237, -248.0583230378432, 0.0, 0.2500287890434265], "last": [130.00001199081663, -248.0699669130034, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:21:03+0900", "kind": "route", "start": [100.0, -248.1], "goal": [400.0, -248.2], "lane_ids": [15728, 6967]}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_change", "path": "/autoware/planning/trajectory_validation", "level": 0}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/trajectory", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/finite", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/interval", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/curvature", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/angle", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/lateral_acceleration", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/acceleration", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/deceleration", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering_rate", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/velocity_deviation", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:21:03+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_scenario_planning_trajectory: planning_topic_status", "level": 1, "message": "Warn"}
+{"time": "2026-12-17T17:21:03+0900", "kind": "diagnostic_change", "name": "component_state_diagnostics: route_state", "level": 0, "message": ""}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 1}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_change", "path": "/autoware/planning", "level": 1}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/routing/state", "level": 0, "message": ""}
+{"time": "2026-12-17T17:21:03+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/trajectory", "level": 1, "message": "Warn"}
+{"time": "2026-12-17T17:21:04+0900", "kind": "diagnostic_change", "name": "service_log_checker: response_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:21:04+0900", "kind": "system_availability", "stop": true, "autonomous": true, "local": true, "remote": true}
+{"time": "2026-12-17T17:21:04+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 0}
+{"time": "2026-12-17T17:21:04+0900", "kind": "graph_change", "path": "/autoware/planning", "level": 0}
+{"time": "2026-12-17T17:21:04+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/trajectory", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:21:04+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_scenario_planning_trajectory: planning_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:21:04+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:21:04+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": true, "control_enabled": true, "in_transition": true}
+{"time": "2026-12-17T17:21:05+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:21:05+0900", "kind": "status", "received": 540}
+{"time": "2026-12-17T17:21:07+0900", "kind": "status", "received": 556}
+{"time": "2026-12-17T17:21:08+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 565, "stamp": [1797495668, 621005296], "frame_id": "map", "points": 156, "first": [98.86701048717572, -248.05934643408366, 0.0, 0.2500287890434265], "last": [133.68599493916076, -248.07122435171667, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:21:09+0900", "kind": "status", "received": 572}
+{"time": "2026-12-17T17:21:11+0900", "kind": "status", "received": 588}
+{"time": "2026-12-17T17:21:13+0900", "kind": "status", "received": 604}
+{"time": "2026-12-17T17:21:13+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 605, "stamp": [1797495673, 621060371], "frame_id": "map", "points": 150, "first": [116.86700943983584, -248.06548681152807, 0.0, 4.022686958312988], "last": [163.40713512327264, -248.08136344351638, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:21:15+0900", "kind": "status", "received": 620}
+{"time": "2026-12-17T17:21:17+0900", "kind": "status", "received": 636}
+{"time": "2026-12-17T17:21:18+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 646, "stamp": [1797495678, 746111154], "frame_id": "map", "points": 154, "first": [137.86700821791177, -248.07265066592808, 0.0, 4.170000076293945], "last": [184.72928621620875, -248.0886372977542, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:21:19+0900", "kind": "status", "received": 652}
+{"time": "2026-12-17T17:21:21+0900", "kind": "status", "received": 668}
+{"time": "2026-12-17T17:21:23+0900", "kind": "status", "received": 684}
+{"time": "2026-12-17T17:21:23+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 687, "stamp": [1797495683, 871089220], "frame_id": "map", "points": 157, "first": [158.86700699595346, -248.07981462088236, 0.0, 4.170000076293945], "last": [206.1022940308278, -248.0959285012912, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:21:25+0900", "kind": "status", "received": 700}
+{"time": "2026-12-17T17:21:27+0900", "kind": "status", "received": 716}
+{"time": "2026-12-17T17:21:28+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 727, "stamp": [1797495688, 871123790], "frame_id": "map", "points": 155, "first": [179.86700577399515, -248.08697857584352, 0.0, 4.170000076293945], "last": [226.95342841096732, -248.10304167254264, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:21:29+0900", "kind": "status", "received": 732}
+{"time": "2026-12-17T17:21:31+0900", "kind": "status", "received": 748}
+{"time": "2026-12-17T17:21:33+0900", "kind": "status", "received": 764}
+{"time": "2026-12-17T17:21:34+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 768, "stamp": [1797495693, 996100425], "frame_id": "map", "points": 154, "first": [201.36700452294264, -248.0943131011609, 0.0, 4.170000076293945], "last": [248.32514871606207, -248.11033243685776, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:21:35+0900", "kind": "status", "received": 780}
+{"time": "2026-12-17T17:21:37+0900", "kind": "status", "received": 796}
+{"time": "2026-12-17T17:21:39+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 808, "stamp": [1797495698, 996080875], "frame_id": "map", "points": 158, "first": [221.86700333007855, -248.10130648576583, 0.0, 4.170000076293945], "last": [269.1754978460437, -248.1174453402284, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:21:39+0900", "kind": "status", "received": 812}
+{"time": "2026-12-17T17:21:41+0900", "kind": "status", "received": 828}
+{"time": "2026-12-17T17:21:43+0900", "kind": "status", "received": 844}
+{"time": "2026-12-17T17:21:44+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 848, "stamp": [1797495703, 996096372], "frame_id": "map", "points": 163, "first": [240.3670022535915, -248.10761758894589, 0.0, 3.5889811515808105], "last": [275.86258928256296, -248.1197265794979, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:21:45+0900", "kind": "status", "received": 860}
+{"time": "2026-12-17T17:21:47+0900", "kind": "status", "received": 876}
+{"time": "2026-12-17T17:21:49+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 888, "stamp": [1797495708, 996104240], "frame_id": "map", "points": 173, "first": [244.86700199174328, -248.10915272215186, 0.0, 2.7364988327026367], "last": [279.93311017804143, -248.12111519997697, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:21:49+0900", "kind": "status", "received": 892}
+{"time": "2026-12-17T17:21:51+0900", "kind": "status", "received": 908}
+{"time": "2026-12-17T17:21:53+0900", "kind": "status", "received": 924}
+{"time": "2026-12-17T17:21:54+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 929, "stamp": [1797495714, 121040105], "frame_id": "map", "points": 173, "first": [244.86700199174328, -248.10915272215186, 0.0, 2.7364988327026367], "last": [279.93311017804143, -248.12111519997697, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:21:55+0900", "kind": "status", "received": 940}
+{"time": "2026-12-17T17:21:57+0900", "kind": "status", "received": 956}
+{"time": "2026-12-17T17:21:59+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 969, "stamp": [1797495719, 121092319], "frame_id": "map", "points": 173, "first": [244.86700199174328, -248.1091527221519, 0.0, 2.7364988327026367], "last": [279.93311017804143, -248.12111519997697, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:21:59+0900", "kind": "status", "received": 972}
+{"time": "2026-12-17T17:22:01+0900", "kind": "status", "received": 988}
+{"time": "2026-12-17T17:22:03+0900", "kind": "status", "received": 1004}
+{"time": "2026-12-17T17:22:04+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1010, "stamp": [1797495724, 246049642], "frame_id": "map", "points": 162, "first": [248.86700175898932, -248.11051728500163, 0.0, 0.2500287890434265], "last": [284.55644782485876, -248.12269240876745, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:22:05+0900", "kind": "status", "received": 1020}
+{"time": "2026-12-17T17:22:05+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_object_recognition_objects: perception_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:22:05+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 2}
+{"time": "2026-12-17T17:22:05+0900", "kind": "graph_change", "path": "/autoware/perception", "level": 2}
+{"time": "2026-12-17T17:22:05+0900", "kind": "system_availability", "stop": true, "autonomous": false, "local": true, "remote": true}
+{"time": "2026-12-17T17:22:06+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": false, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:22:07+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_object_recognition_objects: perception_topic_status", "level": 1, "message": "Warn"}
+{"time": "2026-12-17T17:22:07+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 1}
+{"time": "2026-12-17T17:22:07+0900", "kind": "graph_change", "path": "/autoware/perception", "level": 1}
+{"time": "2026-12-17T17:22:07+0900", "kind": "status", "received": 1035}
+{"time": "2026-12-17T17:22:07+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_object_recognition_objects: perception_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:22:07+0900", "kind": "system_availability", "stop": true, "autonomous": true, "local": true, "remote": true}
+{"time": "2026-12-17T17:22:07+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 0}
+{"time": "2026-12-17T17:22:07+0900", "kind": "graph_change", "path": "/autoware/perception", "level": 0}
+{"time": "2026-12-17T17:22:07+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:22:08+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": true, "control_enabled": true, "in_transition": true}
+{"time": "2026-12-17T17:22:08+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:22:08+0900", "kind": "diagnostic_change", "name": "service_log_checker: response_status", "level": 2, "message": "ERROR"}
+{"time": "2026-12-17T17:22:09+0900", "kind": "diagnostic_change", "name": "component_state_diagnostics: route_state", "level": 2, "message": ""}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 2}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_change", "path": "/autoware/planning", "level": 2}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/routing/state", "level": 2, "message": ""}
+{"time": "2026-12-17T17:22:09+0900", "kind": "system_availability", "stop": true, "autonomous": false, "local": true, "remote": true}
+{"time": "2026-12-17T17:22:09+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": false, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:22:09+0900", "kind": "status", "received": 1045}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_change", "path": "/autoware/planning/trajectory_validation", "level": 2}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/finite", "level": 3, "message": ""}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/interval", "level": 3, "message": ""}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/curvature", "level": 3, "message": ""}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/angle", "level": 3, "message": ""}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/lateral_acceleration", "level": 3, "message": ""}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/acceleration", "level": 3, "message": ""}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/deceleration", "level": 3, "message": ""}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering", "level": 3, "message": ""}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering_rate", "level": 3, "message": ""}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/velocity_deviation", "level": 3, "message": ""}
+{"time": "2026-12-17T17:22:09+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_scenario_planning_trajectory: planning_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:22:09+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1046, "stamp": [1797495729, 821192502], "frame_id": "map", "points": 163, "first": [95.86701066173237, -248.0583230378432, 0.0, 0.2500287890434265], "last": [130.00001199081663, -248.0699669130034, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_change", "path": "/autoware/planning/trajectory_validation", "level": 0}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/trajectory", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/finite", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/interval", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/curvature", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/angle", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/lateral_acceleration", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/acceleration", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/deceleration", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering_rate", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/velocity_deviation", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:22:09+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_scenario_planning_trajectory: planning_topic_status", "level": 1, "message": "Warn"}
+{"time": "2026-12-17T17:22:09+0900", "kind": "route", "start": [100.0, -248.1], "goal": [400.0, -248.2], "lane_ids": [15728, 6967]}
+{"time": "2026-12-17T17:22:09+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/trajectory", "level": 1, "message": "Warn"}
+{"time": "2026-12-17T17:22:10+0900", "kind": "diagnostic_change", "name": "component_state_diagnostics: route_state", "level": 0, "message": ""}
+{"time": "2026-12-17T17:22:10+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 1}
+{"time": "2026-12-17T17:22:10+0900", "kind": "graph_change", "path": "/autoware/planning", "level": 1}
+{"time": "2026-12-17T17:22:10+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/routing/state", "level": 0, "message": ""}
+{"time": "2026-12-17T17:22:10+0900", "kind": "diagnostic_change", "name": "service_log_checker: response_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:22:10+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_scenario_planning_trajectory: planning_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:22:10+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 0}
+{"time": "2026-12-17T17:22:10+0900", "kind": "graph_change", "path": "/autoware/planning", "level": 0}
+{"time": "2026-12-17T17:22:10+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/trajectory", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:22:10+0900", "kind": "system_availability", "stop": true, "autonomous": true, "local": true, "remote": true}
+{"time": "2026-12-17T17:22:11+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:22:11+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": true, "control_enabled": true, "in_transition": true}
+{"time": "2026-12-17T17:22:11+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:22:11+0900", "kind": "status", "received": 1060}
+{"time": "2026-12-17T17:22:13+0900", "kind": "status", "received": 1076}
+{"time": "2026-12-17T17:22:14+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1087, "stamp": [1797495734, 846040964], "frame_id": "map", "points": 156, "first": [98.86701048717572, -248.05934643408366, 0.0, 0.2500287890434265], "last": [133.75619799212436, -248.0712483009529, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:22:15+0900", "kind": "status", "received": 1092}
+{"time": "2026-12-17T17:22:17+0900", "kind": "status", "received": 1108}
+{"time": "2026-12-17T17:22:19+0900", "kind": "status", "received": 1124}
+{"time": "2026-12-17T17:22:19+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1127, "stamp": [1797495739, 846111774], "frame_id": "map", "points": 151, "first": [116.86700943983584, -248.06548681152813, 0.0, 4.022298812866211], "last": [163.53673861489096, -248.08140765654642, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:22:21+0900", "kind": "status", "received": 1140}
+{"time": "2026-12-17T17:22:23+0900", "kind": "status", "received": 1156}
+{"time": "2026-12-17T17:22:24+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1168, "stamp": [1797495744, 971084356], "frame_id": "map", "points": 150, "first": [138.36700818881752, -248.072821236282, 0.0, 4.170000076293945], "last": [184.8498981735687, -248.08867844340566, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:22:25+0900", "kind": "status", "received": 1172}
+{"time": "2026-12-17T17:22:27+0900", "kind": "status", "received": 1188}
+{"time": "2026-12-17T17:22:29+0900", "kind": "status", "received": 1204}
+{"time": "2026-12-17T17:22:30+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1209, "stamp": [1797495750, 96166610], "frame_id": "map", "points": 158, "first": [158.86700699595346, -248.07981462088236, 0.0, 4.170000076293945], "last": [206.22324757604142, -248.0959697634722, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:22:31+0900", "kind": "status", "received": 1220}
+{"time": "2026-12-17T17:22:33+0900", "kind": "status", "received": 1236}
+{"time": "2026-12-17T17:22:35+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1250, "stamp": [1797495755, 221135854], "frame_id": "map", "points": 152, "first": [180.86700571580667, -248.08731971655595, 0.0, 4.170000076293945], "last": [227.59534492913852, -248.10326065641374, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:22:35+0900", "kind": "status", "received": 1252}
+{"time": "2026-12-17T17:22:37+0900", "kind": "status", "received": 1268}
+{"time": "2026-12-17T17:22:39+0900", "kind": "status", "received": 1284}
+{"time": "2026-12-17T17:22:40+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1290, "stamp": [1797495760, 221210241], "frame_id": "map", "points": 155, "first": [201.36700452294264, -248.0943131011609, 0.0, 4.170000076293945], "last": [248.44618205266607, -248.1103737262588, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:22:41+0900", "kind": "status", "received": 1300}
+{"time": "2026-12-17T17:22:43+0900", "kind": "status", "received": 1316}
+{"time": "2026-12-17T17:22:45+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1331, "stamp": [1797495765, 346114635], "frame_id": "map", "points": 154, "first": [222.86700327189007, -248.10164762647827, 0.0, 4.170000076293945], "last": [269.81747841915563, -248.1176643459512, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:22:45+0900", "kind": "status", "received": 1332}
+{"time": "2026-12-17T17:22:47+0900", "kind": "status", "received": 1348}
+{"time": "2026-12-17T17:22:49+0900", "kind": "status", "received": 1364}
+{"time": "2026-12-17T17:22:50+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1372, "stamp": [1797495770, 471074342], "frame_id": "map", "points": 167, "first": [240.86700222449724, -248.10778815930212, 0.0, 3.5119469165802], "last": [276.49116075018685, -248.11994101082865, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:22:51+0900", "kind": "status", "received": 1380}
+{"time": "2026-12-17T17:22:53+0900", "kind": "status", "received": 1396}
+{"time": "2026-12-17T17:22:55+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1412, "stamp": [1797495775, 471178770], "frame_id": "map", "points": 173, "first": [244.86700199174328, -248.10915272215186, 0.0, 2.7319252490997314], "last": [279.9411900187821, -248.12111795633976, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:22:55+0900", "kind": "status", "received": 1412}
+{"time": "2026-12-17T17:22:57+0900", "kind": "status", "received": 1428}
+{"time": "2026-12-17T17:22:59+0900", "kind": "status", "received": 1444}
+{"time": "2026-12-17T17:23:00+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1452, "stamp": [1797495780, 471192836], "frame_id": "map", "points": 173, "first": [244.86700199174328, -248.10915272215186, 0.0, 2.7319252490997314], "last": [279.9411900187821, -248.12111795633976, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:23:01+0900", "kind": "status", "received": 1460}
+{"time": "2026-12-17T17:23:03+0900", "kind": "status", "received": 1476}
+{"time": "2026-12-17T17:23:05+0900", "kind": "status", "received": 1492}
+{"time": "2026-12-17T17:23:05+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1493, "stamp": [1797495785, 596159458], "frame_id": "map", "points": 173, "first": [244.86700199174328, -248.1091527221519, 0.0, 2.7319252490997314], "last": [279.9411900187821, -248.12111795633976, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:23:07+0900", "kind": "status", "received": 1507}
+{"time": "2026-12-17T17:23:09+0900", "kind": "status", "received": 1523}
+{"time": "2026-12-17T17:23:10+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1533, "stamp": [1797495790, 721069335], "frame_id": "map", "points": 157, "first": [249.8670017008008, -248.11085842571407, 0.0, 0.2500287890434265], "last": [285.2559489683976, -248.12293103709976, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:23:11+0900", "kind": "status", "received": 1539}
+{"time": "2026-12-17T17:23:12+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_object_recognition_objects: perception_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:23:12+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 2}
+{"time": "2026-12-17T17:23:12+0900", "kind": "graph_change", "path": "/autoware/perception", "level": 2}
+{"time": "2026-12-17T17:23:12+0900", "kind": "system_availability", "stop": true, "autonomous": false, "local": true, "remote": true}
+{"time": "2026-12-17T17:23:12+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": false, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:23:13+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_object_recognition_objects: perception_topic_status", "level": 1, "message": "Warn"}
+{"time": "2026-12-17T17:23:13+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 1}
+{"time": "2026-12-17T17:23:13+0900", "kind": "graph_change", "path": "/autoware/perception", "level": 1}
+{"time": "2026-12-17T17:23:13+0900", "kind": "status", "received": 1555}
+{"time": "2026-12-17T17:23:13+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_object_recognition_objects: perception_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:23:13+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 0}
+{"time": "2026-12-17T17:23:13+0900", "kind": "graph_change", "path": "/autoware/perception", "level": 0}
+{"time": "2026-12-17T17:23:13+0900", "kind": "system_availability", "stop": true, "autonomous": true, "local": true, "remote": true}
+{"time": "2026-12-17T17:23:13+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:23:14+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": true, "control_enabled": true, "in_transition": true}
+{"time": "2026-12-17T17:23:14+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:23:14+0900", "kind": "diagnostic_change", "name": "service_log_checker: response_status", "level": 2, "message": "ERROR"}
+{"time": "2026-12-17T17:23:15+0900", "kind": "diagnostic_change", "name": "component_state_diagnostics: route_state", "level": 2, "message": ""}
+{"time": "2026-12-17T17:23:15+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 2}
+{"time": "2026-12-17T17:23:15+0900", "kind": "graph_change", "path": "/autoware/planning", "level": 2}
+{"time": "2026-12-17T17:23:15+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/routing/state", "level": 2, "message": ""}
+{"time": "2026-12-17T17:23:15+0900", "kind": "system_availability", "stop": true, "autonomous": false, "local": true, "remote": true}
+{"time": "2026-12-17T17:23:15+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": false, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:23:15+0900", "kind": "status", "received": 1565}
+{"time": "2026-12-17T17:23:15+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_scenario_planning_trajectory: planning_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:23:15+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1566, "stamp": [1797495795, 846174478], "frame_id": "map", "points": 163, "first": [95.86701066173237, -248.0583230378432, 0.0, 0.2500287890434265], "last": [130.00001199081663, -248.0699669130034, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:23:15+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/trajectory", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:23:15+0900", "kind": "route", "start": [100.0, -248.1], "goal": [400.0, -248.2], "lane_ids": [15728, 6967]}
+{"time": "2026-12-17T17:23:15+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_scenario_planning_trajectory: planning_topic_status", "level": 1, "message": "Warn"}
+{"time": "2026-12-17T17:23:15+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/trajectory", "level": 1, "message": "Warn"}
+{"time": "2026-12-17T17:23:16+0900", "kind": "diagnostic_change", "name": "component_state_diagnostics: route_state", "level": 0, "message": ""}
+{"time": "2026-12-17T17:23:16+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 1}
+{"time": "2026-12-17T17:23:16+0900", "kind": "graph_change", "path": "/autoware/planning", "level": 1}
+{"time": "2026-12-17T17:23:16+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/routing/state", "level": 0, "message": ""}
+{"time": "2026-12-17T17:23:16+0900", "kind": "diagnostic_change", "name": "service_log_checker: response_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:23:16+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_scenario_planning_trajectory: planning_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:23:17+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 0}
+{"time": "2026-12-17T17:23:17+0900", "kind": "graph_change", "path": "/autoware/planning", "level": 0}
+{"time": "2026-12-17T17:23:17+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/trajectory", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:23:17+0900", "kind": "system_availability", "stop": true, "autonomous": true, "local": true, "remote": true}
+{"time": "2026-12-17T17:23:17+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:23:17+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": true, "control_enabled": true, "in_transition": true}
+{"time": "2026-12-17T17:23:17+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:23:17+0900", "kind": "status", "received": 1580}
+{"time": "2026-12-17T17:23:19+0900", "kind": "status", "received": 1596}
+{"time": "2026-12-17T17:23:20+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1607, "stamp": [1797495800, 871103763], "frame_id": "map", "points": 158, "first": [98.86701048717572, -248.05934643408366, 0.0, 0.2500287890434265], "last": [133.87920967522362, -248.07129026546448, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:23:21+0900", "kind": "status", "received": 1612}
+{"time": "2026-12-17T17:23:23+0900", "kind": "status", "received": 1628}
+{"time": "2026-12-17T17:23:25+0900", "kind": "status", "received": 1644}
+{"time": "2026-12-17T17:23:26+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1648, "stamp": [1797495805, 996124744], "frame_id": "map", "points": 154, "first": [117.36700941074307, -248.06565737756418, 0.0, 4.043749809265137], "last": [164.32420436998223, -248.08167629319078, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.418}
+{"time": "2026-12-17T17:23:27+0900", "kind": "status", "received": 1660}
+{"time": "2026-12-17T17:23:29+0900", "kind": "status", "received": 1676}
+{"time": "2026-12-17T17:23:31+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1689, "stamp": [1797495811, 121034383], "frame_id": "map", "points": 152, "first": [138.86700815972327, -248.07299180663614, 0.0, 4.170000076293945], "last": [185.5927730791342, -248.0889318682949, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:23:31+0900", "kind": "status", "received": 1692}
+{"time": "2026-12-17T17:23:33+0900", "kind": "status", "received": 1708}
+{"time": "2026-12-17T17:23:35+0900", "kind": "status", "received": 1724}
+{"time": "2026-12-17T17:23:36+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1729, "stamp": [1797495816, 121076583], "frame_id": "map", "points": 155, "first": [159.36700696685924, -248.0799851912386, 0.0, 4.170000076293945], "last": [206.44457951679982, -248.09604526881253, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:23:37+0900", "kind": "status", "received": 1740}
+{"time": "2026-12-17T17:23:39+0900", "kind": "status", "received": 1756}
+{"time": "2026-12-17T17:23:41+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1770, "stamp": [1797495821, 246161222], "frame_id": "map", "points": 154, "first": [180.86700571580667, -248.08731971655595, 0.0, 4.170000076293945], "last": [227.81719607560626, -248.10333633887632, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:23:41+0900", "kind": "status", "received": 1772}
+{"time": "2026-12-17T17:23:43+0900", "kind": "status", "received": 1788}
+{"time": "2026-12-17T17:23:45+0900", "kind": "status", "received": 1804}
+{"time": "2026-12-17T17:23:46+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1811, "stamp": [1797495826, 371181488], "frame_id": "map", "points": 158, "first": [201.86700449384836, -248.0944836715171, 0.0, 4.170000076293945], "last": [249.18909657688454, -248.11062716466367, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:23:47+0900", "kind": "status", "received": 1820}
+{"time": "2026-12-17T17:23:49+0900", "kind": "status", "received": 1836}
+{"time": "2026-12-17T17:23:51+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1851, "stamp": [1797495831, 371096611], "frame_id": "map", "points": 156, "first": [222.86700327189007, -248.10164762647827, 0.0, 4.170000076293945], "last": [270.0392279436621, -248.1177399937464, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:23:51+0900", "kind": "status", "received": 1852}
+{"time": "2026-12-17T17:23:53+0900", "kind": "status", "received": 1868}
+{"time": "2026-12-17T17:23:55+0900", "kind": "status", "received": 1884}
+{"time": "2026-12-17T17:23:56+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1892, "stamp": [1797495836, 496211767], "frame_id": "map", "points": 168, "first": [240.86700222449724, -248.10778815930212, 0.0, 3.5008163452148438], "last": [276.5671421378403, -248.1199669311749, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:23:57+0900", "kind": "status", "received": 1900}
+{"time": "2026-12-17T17:23:59+0900", "kind": "status", "received": 1916}
+{"time": "2026-12-17T17:24:01+0900", "kind": "status", "received": 1932}
+{"time": "2026-12-17T17:24:01+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1933, "stamp": [1797495841, 621040582], "frame_id": "map", "points": 173, "first": [244.86700199174328, -248.10915272215186, 0.0, 2.7223145961761475], "last": [279.93897294017324, -248.12111720000394, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:24:03+0900", "kind": "status", "received": 1948}
+{"time": "2026-12-17T17:24:05+0900", "kind": "status", "received": 1964}
+{"time": "2026-12-17T17:24:06+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 1974, "stamp": [1797495846, 746124744], "frame_id": "map", "points": 173, "first": [244.86700199174328, -248.10915272215186, 0.0, 2.7223145961761475], "last": [279.93897294017324, -248.12111720000394, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:24:07+0900", "kind": "status", "received": 1980}
+{"time": "2026-12-17T17:24:09+0900", "kind": "status", "received": 1996}
+{"time": "2026-12-17T17:24:11+0900", "kind": "status", "received": 2012}
+{"time": "2026-12-17T17:24:11+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2015, "stamp": [1797495851, 871129274], "frame_id": "map", "points": 173, "first": [244.86700199174328, -248.1091527221519, 0.0, 2.7223145961761475], "last": [279.93897294017324, -248.12111720000394, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:24:13+0900", "kind": "status", "received": 2028}
+{"time": "2026-12-17T17:24:15+0900", "kind": "status", "received": 2044}
+{"time": "2026-12-17T17:24:17+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2056, "stamp": [1797495856, 996183872], "frame_id": "map", "points": 157, "first": [250.86700164261234, -248.11119956642654, 0.0, 1.1477895975112915], "last": [287.2554511180359, -248.12361314872732, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.309}
+{"time": "2026-12-17T17:24:17+0900", "kind": "status", "received": 2060}
+{"time": "2026-12-17T17:24:18+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_object_recognition_objects: perception_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:24:18+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 2}
+{"time": "2026-12-17T17:24:18+0900", "kind": "graph_change", "path": "/autoware/perception", "level": 2}
+{"time": "2026-12-17T17:24:18+0900", "kind": "system_availability", "stop": true, "autonomous": false, "local": true, "remote": true}
+{"time": "2026-12-17T17:24:18+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": false, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:24:19+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_object_recognition_objects: perception_topic_status", "level": 1, "message": "Warn"}
+{"time": "2026-12-17T17:24:19+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 1}
+{"time": "2026-12-17T17:24:19+0900", "kind": "graph_change", "path": "/autoware/perception", "level": 1}
+{"time": "2026-12-17T17:24:19+0900", "kind": "status", "received": 2076}
+{"time": "2026-12-17T17:24:20+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_object_recognition_objects: perception_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:24:20+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 0}
+{"time": "2026-12-17T17:24:20+0900", "kind": "graph_change", "path": "/autoware/perception", "level": 0}
+{"time": "2026-12-17T17:24:20+0900", "kind": "system_availability", "stop": true, "autonomous": true, "local": true, "remote": true}
+{"time": "2026-12-17T17:24:20+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:24:20+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": true, "control_enabled": true, "in_transition": true}
+{"time": "2026-12-17T17:24:20+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:24:20+0900", "kind": "diagnostic_change", "name": "service_log_checker: response_status", "level": 2, "message": "ERROR"}
+{"time": "2026-12-17T17:24:21+0900", "kind": "diagnostic_change", "name": "component_state_diagnostics: route_state", "level": 2, "message": ""}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 2}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_change", "path": "/autoware/planning", "level": 2}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/routing/state", "level": 2, "message": ""}
+{"time": "2026-12-17T17:24:21+0900", "kind": "system_availability", "stop": true, "autonomous": false, "local": true, "remote": true}
+{"time": "2026-12-17T17:24:21+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": false, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:24:21+0900", "kind": "status", "received": 2084}
+{"time": "2026-12-17T17:24:21+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_scenario_planning_trajectory: planning_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_change", "path": "/autoware/planning/trajectory_validation", "level": 2}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/trajectory", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/finite", "level": 3, "message": ""}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/interval", "level": 3, "message": ""}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/curvature", "level": 3, "message": ""}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/angle", "level": 3, "message": ""}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/lateral_acceleration", "level": 3, "message": ""}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/acceleration", "level": 3, "message": ""}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/deceleration", "level": 3, "message": ""}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering", "level": 3, "message": ""}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering_rate", "level": 3, "message": ""}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/velocity_deviation", "level": 3, "message": ""}
+{"time": "2026-12-17T17:24:21+0900", "kind": "route", "start": [100.0, -248.1], "goal": [400.0, -248.2], "lane_ids": [15728, 6967]}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_change", "path": "/autoware/planning/trajectory_validation", "level": 0}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/finite", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/interval", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/curvature", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/angle", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/lateral_acceleration", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/acceleration", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/deceleration", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/steering_rate", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/trajectory_validation/velocity_deviation", "level": 0, "message": "validated."}
+{"time": "2026-12-17T17:24:21+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_scenario_planning_trajectory: planning_topic_status", "level": 1, "message": "Warn"}
+{"time": "2026-12-17T17:24:21+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/trajectory", "level": 1, "message": "Warn"}
+{"time": "2026-12-17T17:24:22+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2088, "stamp": [1797495862, 71053504], "frame_id": "map", "points": 163, "first": [95.86701066173237, -248.0583230378432, 0.0, 0.2500287890434265], "last": [130.00001199081723, -248.06996691127506, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:24:22+0900", "kind": "diagnostic_change", "name": "component_state_diagnostics: route_state", "level": 0, "message": ""}
+{"time": "2026-12-17T17:24:22+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 1}
+{"time": "2026-12-17T17:24:22+0900", "kind": "graph_change", "path": "/autoware/planning", "level": 1}
+{"time": "2026-12-17T17:24:22+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/routing/state", "level": 0, "message": ""}
+{"time": "2026-12-17T17:24:22+0900", "kind": "diagnostic_change", "name": "service_log_checker: response_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:24:22+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_scenario_planning_trajectory: planning_topic_status", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:24:22+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 0}
+{"time": "2026-12-17T17:24:22+0900", "kind": "graph_change", "path": "/autoware/planning", "level": 0}
+{"time": "2026-12-17T17:24:22+0900", "kind": "graph_leaf_change", "path": "/autoware/planning/topic_rate_check/trajectory", "level": 0, "message": "OK"}
+{"time": "2026-12-17T17:24:22+0900", "kind": "system_availability", "stop": true, "autonomous": true, "local": true, "remote": true}
+{"time": "2026-12-17T17:24:23+0900", "kind": "operation_mode", "mode": 1, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:24:23+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": true, "control_enabled": true, "in_transition": true}
+{"time": "2026-12-17T17:24:23+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": true, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:24:23+0900", "kind": "status", "received": 2100}
+{"time": "2026-12-17T17:24:25+0900", "kind": "status", "received": 2116}
+{"time": "2026-12-17T17:24:27+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2129, "stamp": [1797495867, 196041584], "frame_id": "map", "points": 153, "first": [99.86701042899017, -248.05968756616386, 0.0, 0.2500287890434265], "last": [134.62270766534652, -248.07154390314778, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:24:27+0900", "kind": "status", "received": 2132}
+{"time": "2026-12-17T17:24:29+0900", "kind": "status", "received": 2148}
+{"time": "2026-12-17T17:24:31+0900", "kind": "status", "received": 2164}
+{"time": "2026-12-17T17:24:32+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2169, "stamp": [1797495872, 196112632], "frame_id": "map", "points": 155, "first": [117.86700938165029, -248.06582794359764, 0.0, 4.061058521270752], "last": [165.01983565813558, -248.08191360135783, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.418}
+{"time": "2026-12-17T17:24:33+0900", "kind": "status", "received": 2180}
+{"time": "2026-12-17T17:24:35+0900", "kind": "status", "received": 2196}
+{"time": "2026-12-17T17:24:37+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2209, "stamp": [1797495877, 196095466], "frame_id": "map", "points": 154, "first": [138.86700815972327, -248.07299180663597, 0.0, 4.170000076293945], "last": [185.7461228200913, -248.08898418213784, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:24:37+0900", "kind": "status", "received": 2212}
+{"time": "2026-12-17T17:24:39+0900", "kind": "status", "received": 2228}
+{"time": "2026-12-17T17:24:41+0900", "kind": "status", "received": 2244}
+{"time": "2026-12-17T17:24:42+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2249, "stamp": [1797495882, 196103572], "frame_id": "map", "points": 152, "first": [159.86700693776496, -248.0801557615948, 0.0, 4.170000076293945], "last": [206.59772117551424, -248.09609751167014, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:24:43+0900", "kind": "status", "received": 2260}
+{"time": "2026-12-17T17:24:45+0900", "kind": "status", "received": 2276}
+{"time": "2026-12-17T17:24:47+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2290, "stamp": [1797495887, 321085453], "frame_id": "map", "points": 156, "first": [180.86700571580667, -248.08731971655595, 0.0, 4.170000076293945], "last": [227.96987487096746, -248.10338842383237, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:24:47+0900", "kind": "status", "received": 2292}
+{"time": "2026-12-17T17:24:49+0900", "kind": "status", "received": 2308}
+{"time": "2026-12-17T17:24:51+0900", "kind": "status", "received": 2324}
+{"time": "2026-12-17T17:24:52+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2330, "stamp": [1797495892, 321083068], "frame_id": "map", "points": 154, "first": [201.86700449384836, -248.0944836715171, 0.0, 4.170000076293945], "last": [248.82040889129775, -248.1105013902766, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:24:53+0900", "kind": "status", "received": 2340}
+{"time": "2026-12-17T17:24:55+0900", "kind": "status", "received": 2356}
+{"time": "2026-12-17T17:24:57+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2371, "stamp": [1797495897, 446105957], "frame_id": "map", "points": 158, "first": [222.86700327189007, -248.10164762647827, 0.0, 4.170000076293945], "last": [270.1922337475393, -248.11779219025837, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.417}
+{"time": "2026-12-17T17:24:57+0900", "kind": "status", "received": 2372}
+{"time": "2026-12-17T17:24:59+0900", "kind": "status", "received": 2388}
+{"time": "2026-12-17T17:25:01+0900", "kind": "status", "received": 2404}
+{"time": "2026-12-17T17:25:02+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2412, "stamp": [1797495902, 571193933], "frame_id": "map", "points": 165, "first": [241.36700219540302, -248.10795872965835, 0.0, 3.432706832885742], "last": [276.68201469088734, -248.12000611888175, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:25:03+0900", "kind": "status", "received": 2420}
+{"time": "2026-12-17T17:25:05+0900", "kind": "status", "received": 2436}
+{"time": "2026-12-17T17:25:07+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2452, "stamp": [1797495907, 571126461], "frame_id": "map", "points": 173, "first": [244.86700199174328, -248.10915272215186, 0.0, 2.729656457901001], "last": [279.92863513377114, -248.12111367335712, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:25:07+0900", "kind": "status", "received": 2452}
+{"time": "2026-12-17T17:25:09+0900", "kind": "status", "received": 2468}
+{"time": "2026-12-17T17:25:11+0900", "kind": "status", "received": 2484}
+{"time": "2026-12-17T17:25:12+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2493, "stamp": [1797495912, 696111917], "frame_id": "map", "points": 173, "first": [244.86700199174328, -248.10915272215186, 0.0, 2.729656457901001], "last": [279.92863513377114, -248.12111367335712, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:25:13+0900", "kind": "status", "received": 2500}
+{"time": "2026-12-17T17:25:15+0900", "kind": "status", "received": 2516}
+{"time": "2026-12-17T17:25:17+0900", "kind": "status", "received": 2532}
+{"time": "2026-12-17T17:25:17+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2534, "stamp": [1797495917, 821039438], "frame_id": "map", "points": 173, "first": [244.86700199174328, -248.1091527221519, 0.0, 2.729656457901001], "last": [279.92863513377114, -248.12111367335712, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:25:19+0900", "kind": "status", "received": 2548}
+{"time": "2026-12-17T17:25:21+0900", "kind": "status", "received": 2564}
+{"time": "2026-12-17T17:25:22+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2574, "stamp": [1797495922, 821148872], "frame_id": "map", "points": 153, "first": [250.86700164261234, -248.11119956642654, 0.0, 1.1608734130859375], "last": [286.12903175203013, -248.1232288811999, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 0.301}
+{"time": "2026-12-17T17:25:23+0900", "kind": "status", "received": 2580}
+{"time": "2026-12-17T17:25:24+0900", "kind": "diagnostic_change", "name": "topic_state_monitor_object_recognition_objects: perception_topic_status", "level": 2, "message": "Error"}
+{"time": "2026-12-17T17:25:24+0900", "kind": "graph_change", "path": "/autoware/modes/autonomous", "level": 2}
+{"time": "2026-12-17T17:25:24+0900", "kind": "graph_change", "path": "/autoware/perception", "level": 2}
+{"time": "2026-12-17T17:25:24+0900", "kind": "system_availability", "stop": true, "autonomous": false, "local": true, "remote": true}
+{"time": "2026-12-17T17:25:24+0900", "kind": "operation_mode", "mode": 2, "autonomous_available": false, "control_enabled": true, "in_transition": false}
+{"time": "2026-12-17T17:25:25+0900", "kind": "status", "received": 2596}
+{"time": "2026-12-17T17:25:27+0900", "kind": "status", "received": 2612}
+{"time": "2026-12-17T17:25:27+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2615, "stamp": [1797495927, 946185111], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.115463825332, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:25:29+0900", "kind": "status", "received": 2628}
+{"time": "2026-12-17T17:25:31+0900", "kind": "status", "received": 2644}
+{"time": "2026-12-17T17:25:32+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2655, "stamp": [1797495932, 946164846], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.115463825332, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:25:33+0900", "kind": "status", "received": 2660}
+{"time": "2026-12-17T17:25:35+0900", "kind": "status", "received": 2676}
+{"time": "2026-12-17T17:25:37+0900", "kind": "status", "received": 2692}
+{"time": "2026-12-17T17:25:38+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2696, "stamp": [1797495938, 71135759], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.115463825332, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:25:39+0900", "kind": "status", "received": 2708}
+{"time": "2026-12-17T17:25:41+0900", "kind": "status", "received": 2724}
+{"time": "2026-12-17T17:25:43+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2736, "stamp": [1797495943, 71030616], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.115463825332, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:25:43+0900", "kind": "status", "received": 2740}
+{"time": "2026-12-17T17:25:45+0900", "kind": "status", "received": 2756}
+{"time": "2026-12-17T17:25:47+0900", "kind": "status", "received": 2772}
+{"time": "2026-12-17T17:25:48+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2776, "stamp": [1797495948, 71042299], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.115463825332, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:25:49+0900", "kind": "status", "received": 2788}
+{"time": "2026-12-17T17:25:51+0900", "kind": "status", "received": 2804}
+{"time": "2026-12-17T17:25:53+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2817, "stamp": [1797495953, 196083068], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:25:53+0900", "kind": "status", "received": 2820}
+{"time": "2026-12-17T17:25:55+0900", "kind": "status", "received": 2836}
+{"time": "2026-12-17T17:25:57+0900", "kind": "status", "received": 2852}
+{"time": "2026-12-17T17:25:58+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2857, "stamp": [1797495958, 196182250], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:25:59+0900", "kind": "status", "received": 2868}
+{"time": "2026-12-17T17:26:01+0900", "kind": "status", "received": 2884}
+{"time": "2026-12-17T17:26:03+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2898, "stamp": [1797495963, 321028709], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:26:03+0900", "kind": "status", "received": 2900}
+{"time": "2026-12-17T17:26:05+0900", "kind": "status", "received": 2916}
+{"time": "2026-12-17T17:26:07+0900", "kind": "status", "received": 2932}
+{"time": "2026-12-17T17:26:08+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2938, "stamp": [1797495968, 321047782], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:26:09+0900", "kind": "status", "received": 2948}
+{"time": "2026-12-17T17:26:11+0900", "kind": "status", "received": 2964}
+{"time": "2026-12-17T17:26:13+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 2978, "stamp": [1797495973, 321059465], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:26:13+0900", "kind": "status", "received": 2980}
+{"time": "2026-12-17T17:26:15+0900", "kind": "status", "received": 2996}
+{"time": "2026-12-17T17:26:17+0900", "kind": "status", "received": 3012}
+{"time": "2026-12-17T17:26:18+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3018, "stamp": [1797495978, 321088075], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:26:19+0900", "kind": "status", "received": 3028}
+{"time": "2026-12-17T17:26:21+0900", "kind": "status", "received": 3044}
+{"time": "2026-12-17T17:26:23+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3059, "stamp": [1797495983, 446038961], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:26:23+0900", "kind": "status", "received": 3060}
+{"time": "2026-12-17T17:26:25+0900", "kind": "status", "received": 3076}
+{"time": "2026-12-17T17:26:27+0900", "kind": "status", "received": 3092}
+{"time": "2026-12-17T17:26:28+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3100, "stamp": [1797495988, 571239471], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:26:29+0900", "kind": "status", "received": 3108}
+{"time": "2026-12-17T17:26:31+0900", "kind": "status", "received": 3124}
+{"time": "2026-12-17T17:26:33+0900", "kind": "status", "received": 3140}
+{"time": "2026-12-17T17:26:33+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3141, "stamp": [1797495993, 696094512], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:26:35+0900", "kind": "status", "received": 3156}
+{"time": "2026-12-17T17:26:37+0900", "kind": "status", "received": 3172}
+{"time": "2026-12-17T17:26:38+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3181, "stamp": [1797495998, 696158409], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:26:39+0900", "kind": "status", "received": 3188}
+{"time": "2026-12-17T17:26:41+0900", "kind": "status", "received": 3204}
+{"time": "2026-12-17T17:26:43+0900", "kind": "status", "received": 3220}
+{"time": "2026-12-17T17:26:43+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3221, "stamp": [1797496003, 696150064], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:26:45+0900", "kind": "status", "received": 3236}
+{"time": "2026-12-17T17:26:47+0900", "kind": "status", "received": 3252}
+{"time": "2026-12-17T17:26:48+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3262, "stamp": [1797496008, 821030139], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:26:49+0900", "kind": "status", "received": 3268}
+{"time": "2026-12-17T17:26:51+0900", "kind": "status", "received": 3284}
+{"time": "2026-12-17T17:26:53+0900", "kind": "status", "received": 3300}
+{"time": "2026-12-17T17:26:53+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3302, "stamp": [1797496013, 821084976], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:26:55+0900", "kind": "status", "received": 3316}
+{"time": "2026-12-17T17:26:57+0900", "kind": "status", "received": 3332}
+{"time": "2026-12-17T17:26:58+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3342, "stamp": [1797496018, 821050643], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:26:59+0900", "kind": "status", "received": 3348}
+{"time": "2026-12-17T17:27:01+0900", "kind": "status", "received": 3364}
+{"time": "2026-12-17T17:27:03+0900", "kind": "status", "received": 3380}
+{"time": "2026-12-17T17:27:03+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3382, "stamp": [1797496023, 821096420], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:27:05+0900", "kind": "status", "received": 3396}
+{"time": "2026-12-17T17:27:07+0900", "kind": "status", "received": 3412}
+{"time": "2026-12-17T17:27:08+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3423, "stamp": [1797496028, 946094036], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:27:09+0900", "kind": "status", "received": 3428}
+{"time": "2026-12-17T17:27:11+0900", "kind": "status", "received": 3444}
+{"time": "2026-12-17T17:27:13+0900", "kind": "status", "received": 3460}
+{"time": "2026-12-17T17:27:13+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3463, "stamp": [1797496033, 946333646], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:27:15+0900", "kind": "status", "received": 3476}
+{"time": "2026-12-17T17:27:17+0900", "kind": "status", "received": 3492}
+{"time": "2026-12-17T17:27:19+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3504, "stamp": [1797496039, 71103572], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:27:19+0900", "kind": "status", "received": 3508}
+{"time": "2026-12-17T17:27:21+0900", "kind": "status", "received": 3524}
+{"time": "2026-12-17T17:27:23+0900", "kind": "status", "received": 3540}
+{"time": "2026-12-17T17:27:24+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3545, "stamp": [1797496044, 196220636], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:27:25+0900", "kind": "status", "received": 3556}
+{"time": "2026-12-17T17:27:27+0900", "kind": "status", "received": 3572}
+{"time": "2026-12-17T17:27:29+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3586, "stamp": [1797496049, 321099042], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:27:29+0900", "kind": "status", "received": 3588}
+{"time": "2026-12-17T17:27:31+0900", "kind": "status", "received": 3604}
+{"time": "2026-12-17T17:27:33+0900", "kind": "status", "received": 3620}
+{"time": "2026-12-17T17:27:34+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3626, "stamp": [1797496054, 321080684], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:27:35+0900", "kind": "status", "received": 3636}
+{"time": "2026-12-17T17:27:37+0900", "kind": "status", "received": 3652}
+{"time": "2026-12-17T17:27:39+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3667, "stamp": [1797496059, 446180582], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:27:39+0900", "kind": "status", "received": 3668}
+{"time": "2026-12-17T17:27:41+0900", "kind": "status", "received": 3684}
+{"time": "2026-12-17T17:27:43+0900", "kind": "status", "received": 3700}
+{"time": "2026-12-17T17:27:44+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3708, "stamp": [1797496064, 571121215], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:27:45+0900", "kind": "status", "received": 3716}
+{"time": "2026-12-17T17:27:47+0900", "kind": "status", "received": 3732}
+{"time": "2026-12-17T17:27:49+0900", "kind": "status", "received": 3748}
+{"time": "2026-12-17T17:27:49+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3749, "stamp": [1797496069, 696112394], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:27:51+0900", "kind": "status", "received": 3763}
+{"time": "2026-12-17T17:27:53+0900", "kind": "status", "received": 3780}
+{"time": "2026-12-17T17:27:54+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3789, "stamp": [1797496074, 696080446], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:27:55+0900", "kind": "status", "received": 3796}
+{"time": "2026-12-17T17:27:57+0900", "kind": "status", "received": 3812}
+{"time": "2026-12-17T17:27:59+0900", "kind": "status", "received": 3828}
+{"time": "2026-12-17T17:27:59+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3829, "stamp": [1797496079, 696400403], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:28:01+0900", "kind": "status", "received": 3844}
+{"time": "2026-12-17T17:28:03+0900", "kind": "status", "received": 3860}
+{"time": "2026-12-17T17:28:04+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3870, "stamp": [1797496084, 821046590], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:28:05+0900", "kind": "status", "received": 3876}
+{"time": "2026-12-17T17:28:07+0900", "kind": "status", "received": 3892}
+{"time": "2026-12-17T17:28:09+0900", "kind": "status", "received": 3908}
+{"time": "2026-12-17T17:28:09+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3911, "stamp": [1797496089, 946078777], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:28:11+0900", "kind": "status", "received": 3924}
+{"time": "2026-12-17T17:28:13+0900", "kind": "status", "received": 3940}
+{"time": "2026-12-17T17:28:15+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3952, "stamp": [1797496095, 71148157], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:28:15+0900", "kind": "status", "received": 3956}
+{"time": "2026-12-17T17:28:17+0900", "kind": "status", "received": 3972}
+{"time": "2026-12-17T17:28:19+0900", "kind": "status", "received": 3988}
+{"time": "2026-12-17T17:28:20+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 3993, "stamp": [1797496100, 196084737], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:28:21+0900", "kind": "status", "received": 4004}
+{"time": "2026-12-17T17:28:23+0900", "kind": "status", "received": 4020}
+{"time": "2026-12-17T17:28:25+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 4033, "stamp": [1797496105, 196102857], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:28:25+0900", "kind": "status", "received": 4036}
+{"time": "2026-12-17T17:28:27+0900", "kind": "status", "received": 4052}
+{"time": "2026-12-17T17:28:29+0900", "kind": "status", "received": 4068}
+{"time": "2026-12-17T17:28:30+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 4074, "stamp": [1797496110, 321030139], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:28:31+0900", "kind": "status", "received": 4084}
+{"time": "2026-12-17T17:28:33+0900", "kind": "status", "received": 4100}
+{"time": "2026-12-17T17:28:35+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 4114, "stamp": [1797496115, 321072816], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:28:35+0900", "kind": "status", "received": 4116}
+{"time": "2026-12-17T17:28:37+0900", "kind": "status", "received": 4132}
+{"time": "2026-12-17T17:28:39+0900", "kind": "status", "received": 4148}
+{"time": "2026-12-17T17:28:40+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 4155, "stamp": [1797496120, 446096658], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:28:41+0900", "kind": "status", "received": 4164}
+{"time": "2026-12-17T17:28:43+0900", "kind": "status", "received": 4180}
+{"time": "2026-12-17T17:28:45+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 4195, "stamp": [1797496125, 446152448], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:28:45+0900", "kind": "status", "received": 4196}
+{"time": "2026-12-17T17:28:47+0900", "kind": "status", "received": 4212}
+{"time": "2026-12-17T17:28:49+0900", "kind": "status", "received": 4228}
+{"time": "2026-12-17T17:28:50+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 4236, "stamp": [1797496130, 571089267], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:28:51+0900", "kind": "status", "received": 4244}
+{"time": "2026-12-17T17:28:53+0900", "kind": "status", "received": 4260}
+{"time": "2026-12-17T17:28:55+0900", "kind": "status", "received": 4276}
+{"time": "2026-12-17T17:28:55+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 4277, "stamp": [1797496135, 696113586], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:28:57+0900", "kind": "status", "received": 4292}
+{"time": "2026-12-17T17:28:59+0900", "kind": "status", "received": 4308}
+{"time": "2026-12-17T17:29:00+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 4318, "stamp": [1797496140, 821016788], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}
+{"time": "2026-12-17T17:29:01+0900", "kind": "status", "received": 4324}
+{"time": "2026-12-17T17:29:03+0900", "kind": "status", "received": 4340}
+{"time": "2026-12-17T17:29:05+0900", "kind": "status", "received": 4356}
+{"time": "2026-12-17T17:29:05+0900", "kind": "sample", "topic": "/planning/scenario_planning/trajectory", "count": 4358, "stamp": [1797496145, 821031570], "frame_id": "map", "points": 171, "first": [263.36700091525614, -248.11546382533203, 0.0, 0.2500287890434265], "last": [298.36073811426576, -248.12740161446547, 0.0, 0.0], "invalid_fields": [], "max_gap_m": 1.0}

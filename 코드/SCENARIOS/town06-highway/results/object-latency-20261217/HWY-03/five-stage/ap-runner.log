@@ -1,0 +1,14 @@
+Starting the map and stack once for HWY-03.
+Map ready; starting HWY-03 runs.
+[HWY-03] run 1/1 -> /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/코드/SCENARIOS/town06-highway/results/object-latency-20261217/HWY-03/five-stage/ap-results/HWY-03/run-01
+stopped=0 remaining=0
+initial pose: x=100.0, y=-248.1
+/api/operation_mode/change_to_stop: The mode is the same as the current.
+/api/routing/clear_route: 
+/api/routing/set_route_points: 
+/tmp/HWY-03-trajectory.json
+{"odometry_samples": 2201, "trajectory_messages": 439, "max_actual_speed_kph": 0.0, "max_trajectory_speed_kph": 27.405, "displacement_m": 0.0, "travel_distance_m": 0.0, "last_speed_kph": 0.0, "max_x": 100.0, "first_xy": [100.0, -248.1], "last_xy": [100.0, -248.1]}
+stopped=1 remaining=0
+{"scenario": "HWY-03", "goal_error_m": 300.0, "intermediate_stops": [], "stopped_then_restarted": false, "input_events": [{"event": "inputs_started", "scenario": "HWY-03", "count": 5, "stamp_sec": 1797468824, "stamp_nsec": 24424186, "mono_ns": 32050152529702}]}
+Results: /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/코드/SCENARIOS/town06-highway/results/object-latency-20261217/HWY-03/five-stage/ap-results/HWY-03/run-01
+Batch results: /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/코드/SCENARIOS/town06-highway/results/object-latency-20261217/HWY-03/five-stage/ap-results/HWY-03

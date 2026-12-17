@@ -1,0 +1,16 @@
+{
+  "scenario": "HWY-03",
+  "target": "native",
+  "published": 5,
+  "expected_messages": 5,
+  "stage_count": {
+    "native_recv": 5,
+    "native_use": 5
+  },
+  "stage_mean_ms": {
+    "native_recv": 0.529,
+    "native_use": 70.386
+  },
+  "missing": [],
+  "method": "Each stage is matched by header stamp and first object ID; delay starts immediately before this stack's publish() call."
+}

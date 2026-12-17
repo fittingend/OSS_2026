@@ -1,0 +1,345 @@
+2026-12-17T05:45:29.746444721Z Starting with user: sujin >> UID 1000, GID: 1000
+2026-12-17T05:45:30.484644111Z [INFO] [launch]: All log files can be found below /home/sujin/.ros/log/2026-12-17-14-45-30-483624-ad9ad27a0f52-1442724
+2026-12-17T05:45:30.484663382Z [INFO] [launch]: Default logging verbosity is set to INFO
+2026-12-17T05:45:32.147419940Z [INFO] [component_container_mt-1]: process started with pid [1443488]
+2026-12-17T05:45:32.147821332Z [INFO] [robot_state_publisher-2]: process started with pid [1443490]
+2026-12-17T05:45:32.147958833Z [INFO] [autoware_duplicated_node_checker_node-3]: process started with pid [1443492]
+2026-12-17T05:45:32.148078699Z [INFO] [processing_time_checker_node-4]: process started with pid [1443494]
+2026-12-17T05:45:32.148178091Z [INFO] [service_log_checker_node-5]: process started with pid [1443496]
+2026-12-17T05:45:32.148332278Z [INFO] [component_container-6]: process started with pid [1443498]
+2026-12-17T05:45:32.148415974Z [INFO] [autoware_topic_state_monitor_node-7]: process started with pid [1443500]
+2026-12-17T05:45:32.148505528Z [INFO] [autoware_topic_state_monitor_node-8]: process started with pid [1443502]
+2026-12-17T05:45:32.148599988Z [INFO] [autoware_topic_state_monitor_node-9]: process started with pid [1443504]
+2026-12-17T05:45:32.148685488Z [INFO] [autoware_topic_state_monitor_node-10]: process started with pid [1443506]
+2026-12-17T05:45:32.148776289Z [INFO] [autoware_topic_state_monitor_node-11]: process started with pid [1443508]
+2026-12-17T05:45:32.148867977Z [INFO] [autoware_topic_state_monitor_node-12]: process started with pid [1443510]
+2026-12-17T05:45:32.149037105Z [INFO] [autoware_topic_state_monitor_node-13]: process started with pid [1443512]
+2026-12-17T05:45:32.149364603Z [INFO] [autoware_topic_state_monitor_node-14]: process started with pid [1443514]
+2026-12-17T05:45:32.149464367Z [INFO] [autoware_topic_state_monitor_node-15]: process started with pid [1443516]
+2026-12-17T05:45:32.149551732Z [INFO] [autoware_topic_state_monitor_node-16]: process started with pid [1443518]
+2026-12-17T05:45:32.149631301Z [INFO] [autoware_topic_state_monitor_node-17]: process started with pid [1443522]
+2026-12-17T05:45:32.149713965Z [INFO] [component_container-18]: process started with pid [1443525]
+2026-12-17T05:45:32.149794505Z [INFO] [component_container-19]: process started with pid [1443620]
+2026-12-17T05:45:32.150274801Z [INFO] [autoware_diagnostic_graph_aggregator_node-20]: process started with pid [1443692]
+2026-12-17T05:45:32.150519707Z [INFO] [component_state_diagnostics-21]: process started with pid [1443713]
+2026-12-17T05:45:32.150637256Z [INFO] [autoware_hazard_status_converter_node-22]: process started with pid [1443728]
+2026-12-17T05:45:32.150767444Z [INFO] [autoware_mrm_handler_node-23]: process started with pid [1443741]
+2026-12-17T05:45:32.150874268Z [INFO] [autoware_dummy_diag_publisher_node-24]: process started with pid [1443744]
+2026-12-17T05:45:32.150958255Z [INFO] [component_container_mt-25]: process started with pid [1443747]
+2026-12-17T05:45:32.151053106Z [INFO] [component_container_mt-26]: process started with pid [1443768]
+2026-12-17T05:45:32.151177921Z [INFO] [control_evaluator-27]: process started with pid [1443778]
+2026-12-17T05:45:32.151266282Z [INFO] [component_container_mt-28]: process started with pid [1443781]
+2026-12-17T05:45:32.151362929Z [INFO] [web_server.py-29]: process started with pid [1443785]
+2026-12-17T05:45:32.151461906Z [INFO] [initial_pose_adaptor_node-30]: process started with pid [1443787]
+2026-12-17T05:45:32.151553524Z [INFO] [routing_adaptor_node-31]: process started with pid [1443809]
+2026-12-17T05:45:32.151642676Z [INFO] [component_container_mt-32]: process started with pid [1443837]
+2026-12-17T05:45:32.151740172Z [INFO] [autoware_vehicle_door_simulator_node-33]: process started with pid [1443859]
+2026-12-17T05:45:32.151829893Z [INFO] [autoware_simple_planning_simulator_node-34]: process started with pid [1443865]
+2026-12-17T05:45:32.160769667Z [robot_state_publisher-2] [INFO] [1797486332.056904749] [robot_state_publisher]: got segment base_link
+2026-12-17T05:45:32.160951119Z [robot_state_publisher-2] [INFO] [1797486332.057005764] [robot_state_publisher]: got segment camera0/camera_link
+2026-12-17T05:45:32.161861052Z [robot_state_publisher-2] [INFO] [1797486332.057015962] [robot_state_publisher]: got segment camera0/camera_optical_link
+2026-12-17T05:45:32.161878916Z [robot_state_publisher-2] [INFO] [1797486332.057021950] [robot_state_publisher]: got segment camera1/camera_link
+2026-12-17T05:45:32.161882319Z [robot_state_publisher-2] [INFO] [1797486332.057027169] [robot_state_publisher]: got segment camera1/camera_optical_link
+2026-12-17T05:45:32.161884687Z [robot_state_publisher-2] [INFO] [1797486332.057032505] [robot_state_publisher]: got segment camera2/camera_link
+2026-12-17T05:45:32.161886669Z [robot_state_publisher-2] [INFO] [1797486332.057037871] [robot_state_publisher]: got segment camera2/camera_optical_link
+2026-12-17T05:45:32.161888597Z [robot_state_publisher-2] [INFO] [1797486332.057043273] [robot_state_publisher]: got segment camera3/camera_link
+2026-12-17T05:45:32.161890480Z [robot_state_publisher-2] [INFO] [1797486332.057048221] [robot_state_publisher]: got segment camera3/camera_optical_link
+2026-12-17T05:45:32.161892476Z [robot_state_publisher-2] [INFO] [1797486332.057053347] [robot_state_publisher]: got segment camera4/camera_link
+2026-12-17T05:45:32.161894393Z [robot_state_publisher-2] [INFO] [1797486332.057058230] [robot_state_publisher]: got segment camera4/camera_optical_link
+2026-12-17T05:45:32.161895921Z [robot_state_publisher-2] [INFO] [1797486332.057063182] [robot_state_publisher]: got segment camera5/camera_link
+2026-12-17T05:45:32.161897580Z [robot_state_publisher-2] [INFO] [1797486332.057068309] [robot_state_publisher]: got segment camera5/camera_optical_link
+2026-12-17T05:45:32.161899245Z [robot_state_publisher-2] [INFO] [1797486332.057073293] [robot_state_publisher]: got segment gnss_link
+2026-12-17T05:45:32.161901123Z [robot_state_publisher-2] [INFO] [1797486332.057078370] [robot_state_publisher]: got segment sensor_kit_base_link
+2026-12-17T05:45:32.161911207Z [robot_state_publisher-2] [INFO] [1797486332.057083563] [robot_state_publisher]: got segment tamagawa/imu_link
+2026-12-17T05:45:32.161913416Z [robot_state_publisher-2] [INFO] [1797486332.057088576] [robot_state_publisher]: got segment traffic_light_left_camera/camera_link
+2026-12-17T05:45:32.161915555Z [robot_state_publisher-2] [INFO] [1797486332.057093958] [robot_state_publisher]: got segment traffic_light_left_camera/camera_optical_link
+2026-12-17T05:45:32.161917679Z [robot_state_publisher-2] [INFO] [1797486332.057099742] [robot_state_publisher]: got segment traffic_light_right_camera/camera_link
+2026-12-17T05:45:32.161920898Z [robot_state_publisher-2] [INFO] [1797486332.057105285] [robot_state_publisher]: got segment traffic_light_right_camera/camera_optical_link
+2026-12-17T05:45:32.161923133Z [robot_state_publisher-2] [INFO] [1797486332.057110522] [robot_state_publisher]: got segment velodyne_left
+2026-12-17T05:45:32.164738773Z [robot_state_publisher-2] [INFO] [1797486332.057115885] [robot_state_publisher]: got segment velodyne_left_base_link
+2026-12-17T05:45:32.164901931Z [robot_state_publisher-2] [INFO] [1797486332.057121099] [robot_state_publisher]: got segment velodyne_rear
+2026-12-17T05:45:32.166752040Z [robot_state_publisher-2] [INFO] [1797486332.057126340] [robot_state_publisher]: got segment velodyne_rear_base_link
+2026-12-17T05:45:32.166801662Z [robot_state_publisher-2] [INFO] [1797486332.057131474] [robot_state_publisher]: got segment velodyne_right
+2026-12-17T05:45:32.170575471Z [robot_state_publisher-2] [INFO] [1797486332.057136567] [robot_state_publisher]: got segment velodyne_right_base_link
+2026-12-17T05:45:32.170805092Z [robot_state_publisher-2] [INFO] [1797486332.057141312] [robot_state_publisher]: got segment velodyne_top
+2026-12-17T05:45:32.175636295Z [robot_state_publisher-2] [INFO] [1797486332.057146528] [robot_state_publisher]: got segment velodyne_top_base_link
+2026-12-17T05:45:32.188291794Z [component_container-6] [INFO] [1797486332.124617675] [system.component_state_monitor.container]: Load Library: /opt/autoware/lib/libautoware_component_state_monitor.so
+2026-12-17T05:45:32.194859421Z [component_container-6] [INFO] [1797486332.136247883] [system.component_state_monitor.container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::component_state_monitor::StateMonitor>
+2026-12-17T05:45:32.195752782Z [component_container-6] [INFO] [1797486332.136287854] [system.component_state_monitor.container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::component_state_monitor::StateMonitor>
+2026-12-17T05:45:32.207123051Z [autoware_topic_state_monitor_node-8] [INFO] [1797486332.140602036] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:32.211518783Z [autoware_topic_state_monitor_node-13] [INFO] [1797486332.142443856] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:32.213634485Z [autoware_topic_state_monitor_node-14] [INFO] [1797486332.142351523] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:32.217143218Z [autoware_topic_state_monitor_node-15] [INFO] [1797486332.146784016] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:32.220040308Z [autoware_topic_state_monitor_node-17] [INFO] [1797486332.148470267] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:32.224750358Z [autoware_simple_planning_simulator_node-34] [INFO] [1797486332.154729636] [simulation.simple_planning_simulator]: waiting initialization...
+2026-12-17T05:45:32.227487774Z [autoware_topic_state_monitor_node-7] [INFO] [1797486332.155835133] [system.topic_state_monitor_vector_map]: /map/vector_map has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:32.233249687Z [autoware_topic_state_monitor_node-12] [INFO] [1797486332.162333419] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:32.239507641Z [autoware_topic_state_monitor_node-10] [INFO] [1797486332.174085430] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:32.240016625Z [autoware_topic_state_monitor_node-9] [INFO] [1797486332.181978342] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:32.246127856Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/system/component_state_monitor/component' in container '/system/component_state_monitor/container'
+2026-12-17T05:45:32.246984438Z [autoware_topic_state_monitor_node-16] [INFO] [1797486332.202396165] [system.topic_state_monitor_system_emergency_control_cmd]: /system/emergency/control_cmd has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:32.247517941Z [component_container-18] [INFO] [1797486332.225085984] [system.mrm_comfortable_stop_operator.mrm_comfortable_stop_operator_container]: Load Library: /opt/autoware/lib/libautoware_mrm_comfortable_stop_operator_component.so
+2026-12-17T05:45:32.247989977Z [component_container-18] [INFO] [1797486332.239623221] [system.mrm_comfortable_stop_operator.mrm_comfortable_stop_operator_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::mrm_comfortable_stop_operator::MrmComfortableStopOperator>
+2026-12-17T05:45:32.248056058Z [component_container-18] [INFO] [1797486332.239674907] [system.mrm_comfortable_stop_operator.mrm_comfortable_stop_operator_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::mrm_comfortable_stop_operator::MrmComfortableStopOperator>
+2026-12-17T05:45:32.248572990Z [autoware_mrm_handler_node-23] [INFO] [1797486332.247375014] [system.mrm_handler]: waiting for operation_mode_availability msg...
+2026-12-17T05:45:32.262165437Z [autoware_topic_state_monitor_node-11] [INFO] [1797486332.258745926] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:32.271656046Z [component_container_mt-1] [INFO] [1797486332.264709871] [pointcloud_container_control]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+2026-12-17T05:45:32.275911207Z [component_container_mt-1] [INFO] [1797486332.270912309] [pointcloud_container_control]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+2026-12-17T05:45:32.276065047Z [component_container_mt-1] [INFO] [1797486332.270952775] [pointcloud_container_control]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+2026-12-17T05:45:32.327596548Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/pointcloud_container/glog_component_control' in container '/pointcloud_container_control'
+2026-12-17T05:45:32.328537800Z [web_server.py-29]  * Running on http://localhost:8888/ (Press CTRL+C to quit)
+2026-12-17T05:45:32.348778725Z [autoware_mrm_handler_node-23] [INFO] [1797486332.347386519] [system.mrm_handler]: waiting for mrm comfortable stop to become available...
+2026-12-17T05:45:32.352052198Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/system/mrm_comfortable_stop_operator' in container '/system/mrm_comfortable_stop_operator/mrm_comfortable_stop_operator_container'
+2026-12-17T05:45:32.418047389Z [component_container_mt-25] [INFO] [1797486332.415594826] [control.control_container]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+2026-12-17T05:45:32.428751788Z [component_container_mt-25] [INFO] [1797486332.420615206] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+2026-12-17T05:45:32.428895461Z [component_container_mt-25] [INFO] [1797486332.420750806] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+2026-12-17T05:45:32.470455879Z [component_container_mt-26] [INFO] [1797486332.451643757] [control.control_check_container]: Load Library: /opt/autoware/lib/libautoware_lane_departure_checker.so
+2026-12-17T05:45:32.473151395Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/glog_control_container_component' in container '/control/control_container'
+2026-12-17T05:45:32.475522554Z [component_container-19] [INFO] [1797486332.453255563] [system.mrm_emergency_stop_operator.mrm_emergency_stop_operator_container]: Load Library: /opt/autoware/lib/libautoware_mrm_emergency_stop_operator_component.so
+2026-12-17T05:45:32.477673580Z [component_container-19] [INFO] [1797486332.456409768] [system.mrm_emergency_stop_operator.mrm_emergency_stop_operator_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::mrm_emergency_stop_operator::MrmEmergencyStopOperator>
+2026-12-17T05:45:32.477690853Z [component_container-19] [INFO] [1797486332.456466549] [system.mrm_emergency_stop_operator.mrm_emergency_stop_operator_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::mrm_emergency_stop_operator::MrmEmergencyStopOperator>
+2026-12-17T05:45:32.477692591Z [component_container_mt-25] [INFO] [1797486332.465186199] [control.control_container]: Load Library: /opt/autoware/lib/libautoware_external_cmd_converter.so
+2026-12-17T05:45:32.477693682Z [component_container_mt-25] [INFO] [1797486332.470349400] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::external_cmd_converter::ExternalCmdConverterNode>
+2026-12-17T05:45:32.477694784Z [component_container_mt-25] [INFO] [1797486332.470392560] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::external_cmd_converter::ExternalCmdConverterNode>
+2026-12-17T05:45:32.482471620Z [component_container_mt-26] [INFO] [1797486332.480527362] [control.control_check_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::lane_departure_checker::LaneDepartureCheckerNode>
+2026-12-17T05:45:32.482972274Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/system/mrm_emergency_stop_operator' in container '/system/mrm_emergency_stop_operator/mrm_emergency_stop_operator_container'
+2026-12-17T05:45:32.483095418Z [component_container_mt-26] [INFO] [1797486332.480597424] [control.control_check_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::lane_departure_checker::LaneDepartureCheckerNode>
+2026-12-17T05:45:32.498886850Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/external_cmd_converter' in container '/control/control_container'
+2026-12-17T05:45:32.499850418Z [component_container_mt-25] [INFO] [1797486332.497762966] [control.control_container]: Load Library: /opt/autoware/lib/libautoware_external_cmd_selector_node.so
+2026-12-17T05:45:32.502495003Z [component_container_mt-25] [INFO] [1797486332.501843800] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::external_cmd_selector::ExternalCmdSelector>
+2026-12-17T05:45:32.503121647Z [component_container_mt-25] [INFO] [1797486332.501879221] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::external_cmd_selector::ExternalCmdSelector>
+2026-12-17T05:45:32.525457608Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/autoware_state' in container '/adapi/container'
+2026-12-17T05:45:32.530195508Z [component_container_mt-26] [INFO] [1797486332.528291784] [control.control_check_container]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+2026-12-17T05:45:32.530358921Z [component_container_mt-26] [INFO] [1797486332.528894220] [control.control_check_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+2026-12-17T05:45:32.531254081Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/trajectory_follower/lane_departure_checker_node' in container '/control/control_check_container'
+2026-12-17T05:45:32.531441592Z [component_container_mt-26] [INFO] [1797486332.528920328] [control.control_check_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+2026-12-17T05:45:32.537599540Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/external_cmd_selector' in container '/control/control_container'
+2026-12-17T05:45:32.538832041Z [component_container_mt-25] [INFO] [1797486332.536860076] [control.control_container]: Load Library: /opt/autoware/lib/libcontroller_node.so
+2026-12-17T05:45:32.545560073Z [component_container_mt-26] [INFO] [1797486332.544608721] [control.control_check_container]: Load Library: /opt/autoware/lib/libautoware_collision_detector.so
+2026-12-17T05:45:32.549628801Z [component_container_mt-25] [INFO] [1797486332.546479276] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::motion::control::trajectory_follower_node::Controller>
+2026-12-17T05:45:32.549827649Z [component_container_mt-25] [INFO] [1797486332.546521704] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::motion::control::trajectory_follower_node::Controller>
+2026-12-17T05:45:32.550455353Z [component_container_mt-26] [INFO] [1797486332.549878093] [control.control_check_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::collision_detector::CollisionDetectorNode>
+2026-12-17T05:45:32.550486355Z [component_container_mt-26] [INFO] [1797486332.549922996] [control.control_check_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::collision_detector::CollisionDetectorNode>
+2026-12-17T05:45:32.551724660Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/glog_control_check_container_component' in container '/control/control_check_container'
+2026-12-17T05:45:32.558247769Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/diagnostics' in container '/adapi/container'
+2026-12-17T05:45:32.564834821Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/autoware_api/external/rtc_controller/node' in container '/autoware_api/external/rtc_controller/container'
+2026-12-17T05:45:32.589034874Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/fail_safe' in container '/adapi/container'
+2026-12-17T05:45:32.591525614Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/collision_detector' in container '/control/control_check_container'
+2026-12-17T05:45:32.591949447Z [component_container_mt-26] [INFO] [1797486332.590109997] [control.control_check_container]: Load Library: /opt/autoware/lib/libautoware_control_validator_component.so
+2026-12-17T05:45:32.593019258Z [component_container_mt-26] [INFO] [1797486332.592303518] [control.control_check_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::control_validator::ControlValidator>
+2026-12-17T05:45:32.593737263Z [component_container_mt-26] [INFO] [1797486332.592348939] [control.control_check_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::control_validator::ControlValidator>
+2026-12-17T05:45:32.609567126Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/heartbeat' in container '/adapi/container'
+2026-12-17T05:45:32.631617199Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/trajectory_follower/controller_node_exe' in container '/control/control_container'
+2026-12-17T05:45:32.631833462Z [component_container_mt-25] [INFO] [1797486332.630687329] [control.control_container]: Load Library: /opt/autoware/lib/libautoware_shift_decider_node.so
+2026-12-17T05:45:32.632626374Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/interface' in container '/adapi/container'
+2026-12-17T05:45:32.634776014Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/control_validator' in container '/control/control_check_container'
+2026-12-17T05:45:32.636076471Z [component_container_mt-26] [INFO] [1797486332.632270128] [control.control_check_container]: Load Library: /opt/autoware/lib/libautoware_autonomous_emergency_braking_node.so
+2026-12-17T05:45:32.638121554Z [component_container_mt-25] [INFO] [1797486332.632310145] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::shift_decider::ShiftDecider>
+2026-12-17T05:45:32.638174063Z [component_container_mt-25] [INFO] [1797486332.632343305] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::shift_decider::ShiftDecider>
+2026-12-17T05:45:32.642208757Z [component_container_mt-26] [INFO] [1797486332.641630095] [control.trajectory_follower.lane_departure_checker_node]: waiting for current_twist msg...
+2026-12-17T05:45:32.648823153Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/autoware_shift_decider' in container '/control/control_container'
+2026-12-17T05:45:32.652783739Z [component_container_mt-25] [INFO] [1797486332.651737153] [control.control_container]: Load Library: /opt/autoware/lib/libvehicle_cmd_gate_node.so
+2026-12-17T05:45:32.658019050Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/localization' in container '/adapi/container'
+2026-12-17T05:45:32.659767979Z [component_container_mt-25] [INFO] [1797486332.658205644] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::vehicle_cmd_gate::VehicleCmdGate>
+2026-12-17T05:45:32.660227497Z [component_container_mt-25] [INFO] [1797486332.658249422] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::vehicle_cmd_gate::VehicleCmdGate>
+2026-12-17T05:45:32.660328450Z [component_container_mt-25] [INFO] [1797486332.659189765] [control.trajectory_follower.controller_node_exe]: Waiting for acceleration data
+2026-12-17T05:45:32.660397438Z [component_container_mt-25] [INFO] [1797486332.659253968] [control.trajectory_follower.controller_node_exe]: Control is skipped since input data is not ready.
+2026-12-17T05:45:32.683562831Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/motion' in container '/adapi/container'
+2026-12-17T05:45:32.691062263Z [component_container_mt-26] [INFO] [1797486332.689980304] [control.collision_detector]: waiting for current odometry...
+2026-12-17T05:45:32.708748259Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/operation_mode' in container '/adapi/container'
+2026-12-17T05:45:32.719372429Z [component_container_mt-26] [INFO] [1797486332.718196203] [control.control_check_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::motion::control::autonomous_emergency_braking::AEB>
+2026-12-17T05:45:32.719394878Z [component_container_mt-26] [INFO] [1797486332.718243334] [control.control_check_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::motion::control::autonomous_emergency_braking::AEB>
+2026-12-17T05:45:32.733405505Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/perception' in container '/adapi/container'
+2026-12-17T05:45:32.738542169Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/vehicle_cmd_gate' in container '/control/control_container'
+2026-12-17T05:45:32.741606987Z [component_container_mt-25] [INFO] [1797486332.741108653] [control.control_container]: Load Library: /opt/autoware/lib/libautoware_operation_mode_transition_manager_node.so
+2026-12-17T05:45:32.745803402Z [component_container_mt-25] [INFO] [1797486332.745243458] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::operation_mode_transition_manager::OperationModeTransitionManager>
+2026-12-17T05:45:32.745959908Z [component_container_mt-25] [INFO] [1797486332.745286831] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::operation_mode_transition_manager::OperationModeTransitionManager>
+2026-12-17T05:45:32.775710938Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/autonomous_emergency_braking' in container '/control/control_check_container'
+2026-12-17T05:45:32.785692804Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/autoware_operation_mode_transition_manager' in container '/control/control_container'
+2026-12-17T05:45:32.786018994Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/planning' in container '/adapi/container'
+2026-12-17T05:45:32.809251175Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/routing' in container '/adapi/container'
+2026-12-17T05:45:32.825455036Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/vehicle' in container '/adapi/container'
+2026-12-17T05:45:32.839068101Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/vehicle_info' in container '/adapi/container'
+2026-12-17T05:45:32.854047515Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/vehicle_door' in container '/adapi/container'
+2026-12-17T05:45:35.242008365Z [autoware_topic_state_monitor_node-8] [INFO] [1797486335.240595682] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:35.243225133Z [autoware_topic_state_monitor_node-14] [INFO] [1797486335.242066307] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:35.243972334Z [autoware_topic_state_monitor_node-13] [INFO] [1797486335.242171293] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:35.244997897Z [autoware_topic_state_monitor_node-15] [INFO] [1797486335.244466580] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:35.248881219Z [autoware_topic_state_monitor_node-17] [INFO] [1797486335.248009069] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:35.262218788Z [autoware_topic_state_monitor_node-12] [INFO] [1797486335.261646986] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:35.272339754Z [autoware_topic_state_monitor_node-10] [INFO] [1797486335.271555345] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:35.282529415Z [autoware_topic_state_monitor_node-9] [INFO] [1797486335.281716120] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:35.358580011Z [autoware_topic_state_monitor_node-11] [INFO] [1797486335.357548496] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:37.169399351Z [autoware_simple_planning_simulator_node-34] [INFO] [1797486337.169142049] [simulation.simple_planning_simulator]: waiting initialization...
+2026-12-17T05:45:37.669631778Z [component_container_mt-25] [INFO] [1797486337.669136241] [control.trajectory_follower.controller_node_exe]: Waiting for acceleration data
+2026-12-17T05:45:37.670261588Z [component_container_mt-25] [INFO] [1797486337.669211315] [control.trajectory_follower.controller_node_exe]: Control is skipped since input data is not ready.
+2026-12-17T05:45:37.691113320Z [component_container_mt-26] [INFO] [1797486337.690061521] [control.collision_detector]: waiting for current odometry...
+2026-12-17T05:45:37.729039169Z [component_container_mt-26] [INFO] [1797486337.727927983] [control.trajectory_follower.lane_departure_checker_node]: waiting for current_twist msg...
+2026-12-17T05:45:37.872876676Z [component_container_mt-26] [INFO] [1797486337.872070907] [control.autonomous_emergency_braking]: [AEB] waiting for ego velocity
+2026-12-17T05:45:38.248444941Z [autoware_topic_state_monitor_node-17] [INFO] [1797486338.248016049] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:38.341642527Z [autoware_topic_state_monitor_node-8] [INFO] [1797486338.340589509] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:38.342736444Z [autoware_topic_state_monitor_node-14] [INFO] [1797486338.342018154] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:38.343646024Z [autoware_topic_state_monitor_node-13] [INFO] [1797486338.342208631] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:38.345279806Z [autoware_topic_state_monitor_node-15] [INFO] [1797486338.344460527] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:38.358619675Z [autoware_topic_state_monitor_node-11] [INFO] [1797486338.357619735] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:38.362569079Z [autoware_topic_state_monitor_node-12] [INFO] [1797486338.361684867] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:38.372128430Z [autoware_topic_state_monitor_node-10] [INFO] [1797486338.371527999] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:38.382511852Z [autoware_topic_state_monitor_node-9] [INFO] [1797486338.381677216] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:41.348621334Z [autoware_topic_state_monitor_node-17] [INFO] [1797486341.347975579] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:41.373311570Z [autoware_topic_state_monitor_node-10] [INFO] [1797486341.371528798] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:41.441209713Z [autoware_topic_state_monitor_node-8] [INFO] [1797486341.440554523] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:41.443556132Z [autoware_topic_state_monitor_node-14] [INFO] [1797486341.441980492] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:41.443577431Z [autoware_topic_state_monitor_node-13] [INFO] [1797486341.442168516] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:41.445088653Z [autoware_topic_state_monitor_node-15] [INFO] [1797486341.444435462] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:41.457993138Z [autoware_topic_state_monitor_node-11] [INFO] [1797486341.457524299] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:41.461961692Z [autoware_topic_state_monitor_node-12] [INFO] [1797486341.461624984] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:41.482406962Z [autoware_topic_state_monitor_node-9] [INFO] [1797486341.481633117] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:42.169664331Z [autoware_simple_planning_simulator_node-34] [INFO] [1797486342.169174790] [simulation.simple_planning_simulator]: waiting initialization...
+2026-12-17T05:45:42.679630820Z [component_container_mt-25] [INFO] [1797486342.679230932] [control.trajectory_follower.controller_node_exe]: Waiting for acceleration data
+2026-12-17T05:45:42.681209612Z [component_container_mt-25] [INFO] [1797486342.679304543] [control.trajectory_follower.controller_node_exe]: Control is skipped since input data is not ready.
+2026-12-17T05:45:42.791617821Z [component_container_mt-26] [INFO] [1797486342.790194968] [control.collision_detector]: waiting for current odometry...
+2026-12-17T05:45:42.829040807Z [component_container_mt-26] [INFO] [1797486342.828003455] [control.trajectory_follower.lane_departure_checker_node]: waiting for current_twist msg...
+2026-12-17T05:45:42.872489787Z [component_container_mt-26] [INFO] [1797486342.872076437] [control.autonomous_emergency_braking]: [AEB] waiting for ego velocity
+2026-12-17T05:45:43.606172502Z [service_log_checker_node-5] [ERROR] [1797486343.605409698] [system.service_log_checker]: /planning/mission_planning/route_selector/main/clear_route: status code 60001 'The mission planner is not ready.' (/adapi/node/routing)
+2026-12-17T05:45:43.606863586Z [service_log_checker_node-5] [ERROR] [1797486343.605747071] [system.service_log_checker]: /api/routing/clear_route: status code 60001 'The mission planner is not ready.' (/adapi/node/routing)
+2026-12-17T05:45:43.623166348Z [service_log_checker_node-5] [ERROR] [1797486343.622131222] [system.service_log_checker]: /api/routing/set_route_points: status code 1 'The route is already set.' (/adapi/node/routing)
+2026-12-17T05:45:43.627933868Z [component_container_mt-26] [INFO] [1797486343.627642668] [control.trajectory_follower.lane_departure_checker_node]: waiting for route msg...
+2026-12-17T05:45:44.372957713Z [autoware_topic_state_monitor_node-10] [INFO] [1797486344.371674967] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:44.442875832Z [autoware_topic_state_monitor_node-13] [INFO] [1797486344.442226313] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:44.458365028Z [autoware_topic_state_monitor_node-11] [INFO] [1797486344.457547656] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+2026-12-17T05:45:44.462520955Z [autoware_topic_state_monitor_node-12] [INFO] [1797486344.461689368] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+2026-12-17T05:46:18.282206472Z [autoware_topic_state_monitor_node-9] [WARN] [1797486378.281707994] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+2026-12-17T05:46:18.347777203Z [autoware_mrm_handler_node-23] [INFO] [1797486378.347374147] [system.mrm_handler]: MRM State changed: NORMAL -> MRM_OPERATING
+2026-12-17T05:46:18.347815663Z [autoware_mrm_handler_node-23] [WARN] [1797486378.347424756] [system.mrm_handler]: MRM behavior is None. Do nothing.
+2026-12-17T05:46:18.348216083Z [autoware_mrm_handler_node-23] [WARN] [1797486378.347608055] [system.mrm_handler]: EMERGENCY_STOP is operated.
+2026-12-17T05:46:18.351620938Z [component_container_mt-25] [WARN] [1797486378.351286473] [control.vehicle_cmd_gate]: Emergency!
+2026-12-17T05:46:18.431760283Z [component_container_mt-25] [INFO] [1797486378.431420558] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:18.531642970Z [component_container_mt-25] [INFO] [1797486378.531359763] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:18.631710819Z [component_container_mt-25] [INFO] [1797486378.631413294] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:18.731892400Z [component_container_mt-25] [INFO] [1797486378.731585198] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:18.831720504Z [component_container_mt-25] [INFO] [1797486378.831385203] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:18.931840456Z [component_container_mt-25] [INFO] [1797486378.931445342] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:19.032010626Z [component_container_mt-25] [INFO] [1797486379.031612926] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:19.132516588Z [component_container_mt-25] [INFO] [1797486379.131776763] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:19.232116114Z [component_container_mt-25] [INFO] [1797486379.231605763] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:19.332481656Z [component_container_mt-25] [INFO] [1797486379.331683782] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:19.374260172Z [component_container_mt-25] [WARN] [1797486379.373743947] [control.vehicle_cmd_gate]: Emergency!
+2026-12-17T05:46:19.432066563Z [component_container_mt-25] [INFO] [1797486379.431615152] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:19.531795937Z [component_container_mt-25] [INFO] [1797486379.531385792] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:19.631912853Z [component_container_mt-25] [INFO] [1797486379.631489826] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:19.732215687Z [component_container_mt-25] [INFO] [1797486379.731627154] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:19.831840596Z [component_container_mt-25] [INFO] [1797486379.831392666] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:19.931713085Z [component_container_mt-25] [INFO] [1797486379.931412250] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:20.031661950Z [component_container_mt-25] [INFO] [1797486380.031360497] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:20.131704972Z [component_container_mt-25] [INFO] [1797486380.131376302] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:20.231946885Z [component_container_mt-25] [INFO] [1797486380.231418312] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:20.331876212Z [component_container_mt-25] [INFO] [1797486380.331417457] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:20.380663693Z [component_container_mt-25] [WARN] [1797486380.380303948] [control.vehicle_cmd_gate]: Emergency!
+2026-12-17T05:46:20.431807640Z [component_container_mt-25] [INFO] [1797486380.431428611] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:20.532603110Z [component_container_mt-25] [INFO] [1797486380.531883149] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:20.632420794Z [component_container_mt-25] [INFO] [1797486380.631842102] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:20.731746703Z [component_container_mt-25] [INFO] [1797486380.731435742] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:20.831822860Z [component_container_mt-25] [INFO] [1797486380.831428490] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:20.932209315Z [component_container_mt-25] [INFO] [1797486380.931630432] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:21.031939341Z [component_container_mt-25] [INFO] [1797486381.031438376] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:21.131822454Z [component_container_mt-25] [INFO] [1797486381.131404385] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:21.147766077Z [autoware_mrm_handler_node-23] [INFO] [1797486381.147414027] [system.mrm_handler]: MRM State changed: MRM_OPERATING -> MRM_SUCCEEDED
+2026-12-17T05:46:21.231676033Z [component_container_mt-25] [INFO] [1797486381.231391505] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:21.331733824Z [component_container_mt-25] [INFO] [1797486381.331401167] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:21.380956081Z [component_container_mt-25] [WARN] [1797486381.380587428] [control.vehicle_cmd_gate]: Emergency!
+2026-12-17T05:46:21.382188100Z [autoware_topic_state_monitor_node-9] [WARN] [1797486381.381716637] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+2026-12-17T05:46:21.431827263Z [component_container_mt-25] [INFO] [1797486381.431439943] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:21.532142575Z [component_container_mt-25] [INFO] [1797486381.531607255] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:21.632236997Z [component_container_mt-25] [INFO] [1797486381.631624369] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:21.731896563Z [component_container_mt-25] [INFO] [1797486381.731446005] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:21.832208619Z [component_container_mt-25] [INFO] [1797486381.831685333] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:21.932226405Z [component_container_mt-25] [INFO] [1797486381.931583911] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:22.031796822Z [component_container_mt-25] [INFO] [1797486382.031389580] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:22.131620888Z [component_container_mt-25] [INFO] [1797486382.131232526] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:22.231747780Z [component_container_mt-25] [INFO] [1797486382.231427227] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:22.331744776Z [component_container_mt-25] [INFO] [1797486382.331362694] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:22.401738539Z [component_container_mt-25] [WARN] [1797486382.401341878] [control.vehicle_cmd_gate]: Emergency!
+2026-12-17T05:46:22.431542237Z [component_container_mt-25] [INFO] [1797486382.431251197] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:22.531687258Z [component_container_mt-25] [INFO] [1797486382.531398863] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:22.631954825Z [component_container_mt-25] [INFO] [1797486382.631500853] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:22.732073632Z [component_container_mt-25] [INFO] [1797486382.731339817] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:22.831680305Z [component_container_mt-25] [INFO] [1797486382.831320668] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:22.931753572Z [component_container_mt-25] [INFO] [1797486382.931440292] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:23.031717648Z [component_container_mt-25] [INFO] [1797486383.031401288] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:23.131933017Z [component_container_mt-25] [INFO] [1797486383.131521600] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:23.231872918Z [component_container_mt-25] [INFO] [1797486383.231489704] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:23.331795137Z [component_container_mt-25] [INFO] [1797486383.331362022] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:23.414166245Z [component_container_mt-25] [WARN] [1797486383.413629123] [control.vehicle_cmd_gate]: Emergency!
+2026-12-17T05:46:23.431593116Z [component_container_mt-25] [INFO] [1797486383.431303129] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:23.532128064Z [component_container_mt-25] [INFO] [1797486383.531754219] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:23.632210467Z [component_container_mt-25] [INFO] [1797486383.631619206] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:23.731916119Z [component_container_mt-25] [INFO] [1797486383.731419775] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:23.831768755Z [component_container_mt-25] [INFO] [1797486383.831431583] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:23.931588032Z [component_container_mt-25] [INFO] [1797486383.931292855] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:24.031640370Z [component_container_mt-25] [INFO] [1797486384.031336065] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:24.131710692Z [component_container_mt-25] [INFO] [1797486384.131412907] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:24.231866713Z [component_container_mt-25] [INFO] [1797486384.231397960] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:24.332186344Z [component_container_mt-25] [INFO] [1797486384.331563909] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:24.432343709Z [component_container_mt-25] [INFO] [1797486384.431670123] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:24.443483092Z [component_container_mt-25] [WARN] [1797486384.442432904] [control.vehicle_cmd_gate]: Emergency!
+2026-12-17T05:46:24.482100330Z [autoware_topic_state_monitor_node-9] [WARN] [1797486384.481692827] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+2026-12-17T05:46:24.531632835Z [component_container_mt-25] [INFO] [1797486384.531326780] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:24.632465309Z [component_container_mt-25] [INFO] [1797486384.631614184] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:24.731755130Z [component_container_mt-25] [INFO] [1797486384.731424285] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:24.831838668Z [component_container_mt-25] [INFO] [1797486384.831437905] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:24.931862822Z [component_container_mt-25] [INFO] [1797486384.931426691] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:25.032045696Z [component_container_mt-25] [INFO] [1797486385.031494544] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:25.131834825Z [component_container_mt-25] [INFO] [1797486385.131449369] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:25.231884005Z [component_container_mt-25] [INFO] [1797486385.231446359] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:25.331833486Z [component_container_mt-25] [INFO] [1797486385.331450946] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:25.432133070Z [component_container_mt-25] [INFO] [1797486385.431606004] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:25.447517871Z [component_container_mt-25] [WARN] [1797486385.446990021] [control.vehicle_cmd_gate]: Emergency!
+2026-12-17T05:46:25.531828046Z [component_container_mt-25] [INFO] [1797486385.531383435] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:25.631753912Z [component_container_mt-25] [INFO] [1797486385.631408549] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:25.731769882Z [component_container_mt-25] [INFO] [1797486385.731395137] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:25.832211238Z [component_container_mt-25] [INFO] [1797486385.831571309] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:25.931924309Z [component_container_mt-25] [INFO] [1797486385.931483340] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:26.031753341Z [component_container_mt-25] [INFO] [1797486386.031353854] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:26.131920567Z [component_container_mt-25] [INFO] [1797486386.131527459] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:26.231844758Z [component_container_mt-25] [INFO] [1797486386.231449132] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:26.331791269Z [component_container_mt-25] [INFO] [1797486386.331411895] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:26.431802372Z [component_container_mt-25] [INFO] [1797486386.431426848] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:26.447610685Z [component_container_mt-25] [WARN] [1797486386.447113064] [control.vehicle_cmd_gate]: Emergency!
+2026-12-17T05:46:26.531884704Z [component_container_mt-25] [INFO] [1797486386.531490507] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:26.631658580Z [component_container_mt-25] [INFO] [1797486386.631347478] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:26.731814532Z [component_container_mt-25] [INFO] [1797486386.731448552] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:26.832072047Z [component_container_mt-25] [INFO] [1797486386.831458981] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:26.931864268Z [component_container_mt-25] [INFO] [1797486386.931419357] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:27.031938901Z [component_container_mt-25] [INFO] [1797486387.031418747] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:27.131731108Z [component_container_mt-25] [INFO] [1797486387.131419271] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:27.231817999Z [component_container_mt-25] [INFO] [1797486387.231373209] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:27.331886301Z [component_container_mt-25] [INFO] [1797486387.331474974] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:27.431859640Z [component_container_mt-25] [INFO] [1797486387.431507418] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:27.473988508Z [component_container_mt-25] [WARN] [1797486387.473053327] [control.vehicle_cmd_gate]: Emergency!
+2026-12-17T05:46:27.531724133Z [component_container_mt-25] [INFO] [1797486387.531409423] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:27.582100397Z [autoware_topic_state_monitor_node-9] [WARN] [1797486387.581669250] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+2026-12-17T05:46:27.632037790Z [component_container_mt-25] [INFO] [1797486387.631596398] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:27.731756827Z [component_container_mt-25] [INFO] [1797486387.731427210] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:27.795616736Z [component_container_mt-26] [ERROR] [1797486387.795002665] [control.collision_detector]: Failed to get transform from object frame to base_link
+2026-12-17T05:46:27.831619979Z [component_container_mt-25] [INFO] [1797486387.831322621] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:27.931807774Z [component_container_mt-25] [INFO] [1797486387.931502115] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:28.031682166Z [component_container_mt-25] [INFO] [1797486388.031378834] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:28.131602225Z [component_container_mt-25] [INFO] [1797486388.131291883] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:28.232095974Z [component_container_mt-25] [INFO] [1797486388.231528366] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:28.301662941Z [component_container_mt-26] [ERROR] [1797486388.301373486] [control.collision_detector]: Failed to get transform from object frame to base_link
+2026-12-17T05:46:28.331827957Z [component_container_mt-25] [INFO] [1797486388.331462612] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:28.431844265Z [component_container_mt-25] [INFO] [1797486388.431466618] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:28.480648132Z [component_container_mt-25] [WARN] [1797486388.480291147] [control.vehicle_cmd_gate]: Emergency!
+2026-12-17T05:46:28.531650646Z [component_container_mt-25] [INFO] [1797486388.531368700] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:28.631789588Z [component_container_mt-25] [INFO] [1797486388.631420233] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:28.731923996Z [component_container_mt-25] [INFO] [1797486388.731393238] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:28.807337373Z [component_container_mt-26] [ERROR] [1797486388.806761949] [control.collision_detector]: Failed to get transform from object frame to base_link
+2026-12-17T05:46:28.831641771Z [component_container_mt-25] [INFO] [1797486388.831356384] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:28.931705689Z [component_container_mt-25] [INFO] [1797486388.931413758] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:29.031600133Z [component_container_mt-25] [INFO] [1797486389.031288564] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:29.132386012Z [component_container_mt-25] [INFO] [1797486389.131512348] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:29.232253079Z [component_container_mt-25] [INFO] [1797486389.231611888] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:29.312870188Z [component_container_mt-26] [ERROR] [1797486389.312490735] [control.collision_detector]: Failed to get transform from object frame to base_link
+2026-12-17T05:46:29.331761800Z [component_container_mt-25] [INFO] [1797486389.331420935] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:29.431908918Z [component_container_mt-25] [INFO] [1797486389.431463157] [control.vehicle_cmd_gate]: The operation mode is changed, but the TurnIndicatorsCommand is not received yet:
+2026-12-17T05:46:29.482741340Z [component_container_mt-25] [WARN] [1797486389.481851727] [control.vehicle_cmd_gate]: Emergency!

@@ -1,0 +1,12 @@
+Perception image: ghcr.io/oss-test-group/adsw-perception:latest
+Control image: ghcr.io/oss-test-group/adsw-control:latest
+RViz started after Lanelet2 map visualization loaded.
+Log windows disabled; follow logs with: tail -F /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/코드/SCENARIOS/town06-highway/results/object-latency-20261217/HWY-03/five-stage/ap-results/HWY-03/stack-logs/*.log
+Perception and control share decision-ap-net and ROS_DOMAIN_ID=42 with the bridge.
+RViz in Perception container: true.
+Planning simulation mode: 1 (set PLANNING_AA_SIMULATION=0 for real signals).
+Logs: /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/코드/SCENARIOS/town06-highway/results/object-latency-20261217/HWY-03/five-stage/ap-results/HWY-03/stack-logs
+Trajectory publisher and sample report: /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/코드/SCENARIOS/town06-highway/results/object-latency-20261217/HWY-03/five-stage/ap-results/HWY-03/stack-logs/trajectory-diagnostic.log
+AA validator diagnostic adapter: /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/코드/SCENARIOS/town06-highway/results/object-latency-20261217/HWY-03/five-stage/ap-results/HWY-03/stack-logs/validator-diagnostic-bridge.log
+Goal pose visualizer: /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/코드/SCENARIOS/town06-highway/results/object-latency-20261217/HWY-03/five-stage/ap-results/HWY-03/stack-logs/goal-pose-visualizer.log
+Logs saved in: /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/코드/SCENARIOS/town06-highway/results/object-latency-20261217/HWY-03/five-stage/ap-results/HWY-03/stack-logs

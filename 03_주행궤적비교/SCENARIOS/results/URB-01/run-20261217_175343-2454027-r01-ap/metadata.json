@@ -1,0 +1,10 @@
+{
+  "scenario": "URB-01",
+  "target": "ap",
+  "family": "urban",
+  "image": "decision-ap-integrated:scenario-8hz",
+  "duration_s": 70,
+  "drive_start_mono_ns": 60851871740004,
+  "setup_exit_code": 0,
+  "trajectory_topic": "/planning/scenario_planning/trajectory"
+}

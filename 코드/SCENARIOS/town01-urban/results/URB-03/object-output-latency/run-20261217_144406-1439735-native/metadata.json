@@ -1,0 +1,1 @@
+{"scenario":"URB-03","target":"native","native_module":"obstacle_cruise_planner","rate_hz":10,"trigger_x":195,"active_s":20,"clear_s":5}

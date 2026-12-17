@@ -1,0 +1,19 @@
+{
+  "scenario": "HWY-03",
+  "published": 5,
+  "native_module": "obstacle_cruise_planner",
+  "stage_mean_ms": {
+    "native_recv": 0.486,
+    "native_use": 82.566,
+    "ap_bridge_recv": 0.402,
+    "ap_recv": 0.884,
+    "ap_use": 16.45
+  },
+  "stage_count": {
+    "native_recv": 5,
+    "native_use": 5,
+    "ap_bridge_recv": 5,
+    "ap_recv": 5,
+    "ap_use": 5
+  }
+}

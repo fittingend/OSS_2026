@@ -1,0 +1,17 @@
+
+HWY-03 / NATIVE
+  10 Hz active inputs                 200
+  Trigger ego x (m)                   230.429
+  Trigger ego speed (m/s)             4.17
+  Object-linked internal outputs      200
+  Unique inputs used                  200
+  First internal output (ms)          95.134
+  Internal output mean (ms)           87.319
+  Internal output p95 (ms)            94.368
+  Internal output max (ms)            97.694
+  Final ROS trajectories              654
+  Baseline hazard coverage            45
+  Baseline hazard speed (m/s)         4.17
+  First observed slowdown (ms)        101.463
+  First full stop near hazard (ms)    101.463
+  Run: /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/02_객체인지출력시점비교/SCENARIOS/town06-highway/results/HWY-03/object-output-latency/run-20261217_161506-1763546-r02-native

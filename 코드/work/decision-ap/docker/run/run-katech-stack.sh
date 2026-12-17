@@ -88,6 +88,10 @@ if [[ -n "${KATECH_COMMON_PARAM_PATH:-}" && ! -f "${KATECH_COMMON_PARAM_PATH}" ]
   echo "Planning common config missing: ${KATECH_COMMON_PARAM_PATH}" >&2
   exit 1
 fi
+if [[ -n "${KATECH_PERCEPTION_COMPONENT_OVERLAY:-}" && ! -f "${KATECH_PERCEPTION_COMPONENT_OVERLAY}" ]]; then
+  echo "Perception component overlay missing: ${KATECH_PERCEPTION_COMPONENT_OVERLAY}" >&2
+  exit 1
+fi
 if [[ "${network_mode}" == host && "${rviz_mode}" == true ]]; then
   echo "Host network mode runs RViz on the external PC; set KATECH_RVIZ=false." >&2
   exit 1
@@ -351,7 +355,13 @@ rviz_launch_mode="${rviz_mode}"
 if [[ "${rviz_mode}" == true && "${rviz_after_map}" == true ]]; then
   rviz_launch_mode=false
 fi
-docker run -d --name "${perception_name}" "${common_args[@]}" \
+perception_args=("${common_args[@]}")
+if [[ -n "${KATECH_PERCEPTION_COMPONENT_OVERLAY:-}" ]]; then
+  perception_args+=(
+    -v "${KATECH_PERCEPTION_COMPONENT_OVERLAY}:/opt/autoware/share/obigo_launch/launch/components/perception_simulator_component.launch.xml:ro"
+  )
+fi
+docker run -d --name "${perception_name}" "${perception_args[@]}" \
   "${perception_image}" bash -lc \
   "ros2 launch obigo_launch sample_adsw_perception_run.launch.xml map_path:=/autoware_map vehicle_model:=sample_vehicle sensor_model:=sample_sensor_kit rviz:=${rviz_launch_mode} ${rviz_config_arg[*]}" >/dev/null
 sleep "${KATECH_START_DELAY:-10}"

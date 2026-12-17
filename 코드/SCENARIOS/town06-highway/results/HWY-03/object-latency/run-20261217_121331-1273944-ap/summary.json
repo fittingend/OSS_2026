@@ -1,0 +1,18 @@
+{
+  "scenario": "HWY-03",
+  "target": "ap",
+  "published": 5,
+  "expected_messages": 5,
+  "stage_count": {
+    "ap_bridge_recv": 5,
+    "ap_recv": 5,
+    "ap_use": 5
+  },
+  "stage_mean_ms": {
+    "ap_bridge_recv": 0.449,
+    "ap_recv": 0.901,
+    "ap_use": 19.819
+  },
+  "missing": [],
+  "method": "Each stage is matched by header stamp and first object ID; delay starts immediately before this stack's publish() call."
+}

@@ -1,17 +1,23 @@
 #!/usr/bin/env python3
 """Summarize actual stop and restart events from urban simulator odometry."""
 
+import argparse
 import csv
 import json
 import math
-import sys
 from pathlib import Path
 
 
 def main():
-    scenario = sys.argv[1]
-    folder = Path(sys.argv[2])
-    config = json.loads(Path(__file__).with_name("scenarios.json").read_text())[scenario]
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("scenario")
+    parser.add_argument("folder", type=Path)
+    parser.add_argument("--config", type=Path,
+                        default=Path(__file__).with_name("scenarios.json"))
+    args = parser.parse_args()
+    scenario = args.scenario
+    folder = args.folder
+    config = json.loads(args.config.read_text())[scenario]
     with (folder / "drive.csv").open(newline="") as stream:
         rows = [{key: float(value) for key, value in row.items()}
                 for row in csv.DictReader(stream)]
@@ -23,7 +29,7 @@ def main():
             event = json.loads(line)
         except json.JSONDecodeError:
             continue
-        if isinstance(event, dict) and "event" in event:
+        if isinstance(event, dict) and "event" in event and event["event"] != "object_publish":
             events.append(event)
 
     first_moving = next((i for i, row in enumerate(rows)
@@ -49,6 +55,15 @@ def main():
                               "duration_s": round(elapsed, 3),
                               "resumed": resumed})
             active = None
+    if active is not None:
+        elapsed = (rows[-1]["mono_ns"] - rows[active]["mono_ns"]) / 1e9
+        if elapsed >= 0.4:
+            stopped_row = rows[active]
+            stops.append({"x": round(stopped_row["x"], 3),
+                          "y": round(stopped_row["y"], 3),
+                          "time_s": round((stopped_row["mono_ns"] - rows[0]["mono_ns"]) / 1e9, 3),
+                          "duration_s": round(elapsed, 3),
+                          "resumed": False})
     result = {
         "scenario": scenario,
         "goal_error_m": round(math.dist((rows[-1]["x"], rows[-1]["y"]), config["goal"]), 3),

@@ -32,7 +32,7 @@ if ((${SCENARIO_RUN_INDEX:-1} > 1)); then
   reset_arg=" --reset"
 fi
 out="${RUN_RESULT_DIR:-${URBAN_RESULTS_DIR:-${scenario_dir}/results}/${scenario}}"
-scenario_prepare_output "${map_dir}" "${out}"
+scenario_prepare_output "${out}"
 scenario_stage_base_tools "${repo_dir}" "${control}" urban_
 scenario_jobs=(
   /tmp/urban_publish_inputs.py "${SCENARIO_REMOTE_VISUALIZE}"
@@ -52,17 +52,23 @@ docker cp "${scenario_dir}/comparison/record_drive.py" "${control}:/tmp/urban_re
 docker cp "${spec}" "${control}:/tmp/urban_scenarios.json"
 docker exec "${control}" rm -f \
   "/tmp/${scenario}-drive.csv" "/tmp/${scenario}-drive.json" \
-  "/tmp/${scenario}-trajectory-stamps.csv" \
+  "/tmp/${scenario}-trajectory-stamps.csv" "/tmp/${scenario}-trajectory-points.csv" \
   "/tmp/${scenario}-trajectory.json" "/tmp/${scenario}-inputs.log" \
   "/tmp/${scenario}-monitor.log" "/tmp/${scenario}-frames.jsonl" \
-  "/tmp/${scenario}-recorder.log" "/tmp/${scenario}-visualize.log"
+  "/tmp/${scenario}-visualize.log"
+docker exec "${control}" rm -f "/tmp/${scenario}-objects-start"
+object_args=""
+if [[ "${SCENARIO_OBJECT_COUNT:-}" == 5 ]]; then
+  object_args="--object-count 5 --object-interval 3 --start-file /tmp/${scenario}-objects-start"
+fi
 
-docker exec -d "${control}" bash -lc \
-  "source /opt/ros/humble/setup.bash && source /opt/autoware/setup.bash && python3 /tmp/urban_publish_inputs.py ${scenario} --config /tmp/urban_scenarios.json --hold > /tmp/${scenario}-inputs.log 2>&1"
+docker exec -d -e "SCENARIO_OBJECT_TOPIC=${SCENARIO_OBJECT_TOPIC:-/perception/object_recognition/objects}" \
+  -e "SCENARIO_MIRROR_DOMAIN=${SCENARIO_MIRROR_DOMAIN:-}" "${control}" bash -lc \
+  "source /opt/ros/humble/setup.bash && source /opt/autoware/setup.bash && python3 /tmp/urban_publish_inputs.py ${scenario} --config /tmp/urban_scenarios.json --hold ${object_args} > /tmp/${scenario}-inputs.log 2>&1"
 docker exec -d "${control}" bash -lc \
   "source /opt/ros/humble/setup.bash && source /opt/autoware/setup.bash && python3 ${SCENARIO_REMOTE_VISUALIZE} --marker-topic /urban/ego_markers --namespace urban_ego --status-topic /urban/effective_max_velocity --status-max-mps 4.17 > /tmp/${scenario}-visualize.log 2>&1"
 docker exec -d "${control}" bash -lc \
-  "source /opt/ros/humble/setup.bash && source /opt/autoware/setup.bash && python3 /tmp/urban_record_drive.py /tmp/${scenario}-frames.jsonl --duration $((duration + 20)) > /tmp/${scenario}-recorder.log 2>&1"
+  "source /opt/ros/humble/setup.bash && source /opt/autoware/setup.bash && python3 /tmp/urban_record_drive.py /tmp/${scenario}-frames.jsonl --duration $((duration + 20))"
 sleep 2
 if docker exec "${control}" bash -lc "grep -q 'Traceback' /tmp/${scenario}-inputs.log"; then
   docker cp "${control}:/tmp/${scenario}-inputs.log" "${out}/inputs.log"
@@ -71,10 +77,30 @@ if docker exec "${control}" bash -lc "grep -q 'Traceback' /tmp/${scenario}-input
 fi
 
 docker exec -d "${control}" bash -lc \
-  "source /opt/ros/humble/setup.bash && source /opt/autoware/setup.bash && python3 ${SCENARIO_REMOTE_MONITOR} --duration ${duration} --csv /tmp/${scenario}-drive.csv --json /tmp/${scenario}-drive.json --trajectory-csv /tmp/${scenario}-trajectory-stamps.csv > /tmp/${scenario}-monitor.log 2>&1"
+  "source /opt/ros/humble/setup.bash && source /opt/autoware/setup.bash && python3 ${SCENARIO_REMOTE_MONITOR} --duration ${duration} --csv /tmp/${scenario}-drive.csv --json /tmp/${scenario}-drive.json --trajectory-csv /tmp/${scenario}-trajectory-stamps.csv --trajectory-points-csv /tmp/${scenario}-trajectory-points.csv > /tmp/${scenario}-monitor.log 2>&1"
 sleep 1
+engage_arg=--engage
+[[ "${SCENARIO_SKIP_ENGAGE:-0}" == 1 ]] && engage_arg=""
 docker exec "${control}" bash -lc \
-  "source /opt/ros/humble/setup.bash && source /opt/autoware/setup.bash && python3 ${SCENARIO_REMOTE_START} --start-x ${start_x} --start-y ${start_y} --goal-x ${goal_x} --goal-y ${goal_y} --yaw-deg ${start_yaw} --goal-yaw-deg ${goal_yaw} --preview-seconds ${URBAN_START_PREVIEW_SECONDS:-5} --engage-timeouts 90 --engage${reset_arg}"
+  "source /opt/ros/humble/setup.bash && source /opt/autoware/setup.bash && python3 ${SCENARIO_REMOTE_START} --start-x ${start_x} --start-y ${start_y} --goal-x ${goal_x} --goal-y ${goal_y} --yaw-deg ${start_yaw} --goal-yaw-deg ${goal_yaw} --preview-seconds ${URBAN_START_PREVIEW_SECONDS:-5} --engage-timeouts 90 ${engage_arg}${reset_arg}"
+if [[ -n "${NATIVE_START_FILE:-}" ]]; then
+  touch "${NATIVE_START_FILE}"
+  for ((attempt=0; attempt<90; attempt++)); do
+    [[ -f "${NATIVE_READY_FILE:?}" ]] && break
+    sleep 1
+  done
+  [[ -f "${NATIVE_READY_FILE}" ]] || { echo "Native Decision did not become ready" >&2; exit 1; }
+fi
+[[ "${SCENARIO_OBJECT_COUNT:-}" == 5 ]] && sleep 5
+docker exec "${control}" touch "/tmp/${scenario}-objects-start"
+if [[ "${SCENARIO_OBJECT_COUNT:-}" == 5 ]]; then
+  for ((attempt=0; attempt<45; attempt++)); do
+    published="$(docker exec "${control}" bash -lc "grep -c object_publish /tmp/${scenario}-inputs.log 2>/dev/null || true")"
+    [[ "${published}" == 5 ]] && break
+    sleep 1
+  done
+  [[ "${published}" == 5 ]] || { docker cp "${control}:/tmp/${scenario}-inputs.log" "${out}/inputs.log"; echo "Expected 5 object publications, got ${published}" >&2; exit 1; }
+fi
 docker exec "${control}" bash -lc \
   "source /opt/ros/humble/setup.bash && source /opt/autoware/setup.bash && python3 ${SCENARIO_REMOTE_CAPTURE} /tmp/${scenario}-trajectory.json --timeout 20"
 
@@ -91,7 +117,6 @@ if ! docker exec "${control}" test -s "/tmp/${scenario}-drive.json"; then
 fi
 docker exec "${control}" python3 /tmp/stop_scenario_jobs.py /tmp/urban_record_drive.py
 scenario_copy_results "${control}" "${scenario}" "${out}" \
-  trajectory.json drive.csv drive.json trajectory-stamps.csv inputs.log frames.jsonl
-docker cp "${control}:/tmp/${scenario}-recorder.log" "${out}/recorder.log"
+  trajectory.json drive.csv drive.json trajectory-stamps.csv trajectory-points.csv inputs.log frames.jsonl
 python3 "${scenario_dir}/analyze_drive.py" "${scenario}" "${out}"
 echo "Results: ${out}"

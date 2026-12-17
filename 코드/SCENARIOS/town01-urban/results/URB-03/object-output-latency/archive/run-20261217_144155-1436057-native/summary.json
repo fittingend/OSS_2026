@@ -1,0 +1,17 @@
+{
+  "scenario": "URB-03",
+  "target": "native",
+  "active_inputs": 200,
+  "internal_outputs": 200,
+  "unique_inputs_used": 200,
+  "first_internal_output_ms": 79.693,
+  "internal_output_mean_ms": 72.588,
+  "internal_output_p95_ms": 79.812,
+  "internal_output_max_ms": 87.686,
+  "final_trajectory_messages": 381,
+  "baseline_hazard_coverage": 19,
+  "baseline_moving_at_hazard": true,
+  "first_observed_stop_response_ms": 5071.889,
+  "response_verified": true,
+  "method": "Internal outputs are keyed by consumed object stamp and ID. Final ROS response uses a moving baseline and a later <=0.2 m/s interior point within 6 m of the hazard; it is an observed effect, not per-frame provenance."
+}

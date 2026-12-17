@@ -56,3 +56,5 @@ URB-03에서 보행자 객체가 든 입력 메시지의 이론상 수는 `22초
 - 시험 실행: [run_scenario.sh](run_scenario.sh)
 
 패키지 루트 `OSS_입회평가/코드`에서 예를 들면 `./SCENARIOS/town01-urban/run_scenario.sh URB-03 5`로 5회 실행한다. RViz 실행 및 결과 파일 위치는 [README](../../README.md)의 실행 절을 따른다.
+
+시나리오 스택에서는 Perception 이미지의 객체 추적·예측 및 빈 객체 발행기를 제외한다. `/perception/object_recognition/objects`는 Town01 주입기만 발행한다.

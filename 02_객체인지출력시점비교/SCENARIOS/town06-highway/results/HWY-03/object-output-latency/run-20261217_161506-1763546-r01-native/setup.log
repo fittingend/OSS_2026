@@ -1,0 +1,7 @@
+/api/operation_mode/change_to_stop: The mode is the same as the current.
+/api/routing/clear_route: The mission planner is not ready.
+initial pose: x=100.0, y=-248.1
+/api/operation_mode/change_to_stop: The mode is the same as the current.
+/api/routing/clear_route: The mission planner is not ready.
+/api/routing/set_route_points: 
+/api/operation_mode/change_to_autonomous: 
