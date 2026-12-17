@@ -1,0 +1,7 @@
+/api/operation_mode/change_to_stop: 
+/api/routing/clear_route: 
+initial pose: x=300.0, y=-137.2
+/api/operation_mode/change_to_stop: The mode is the same as the current.
+/api/routing/clear_route: 
+/api/routing/set_route_points: 
+/api/operation_mode/change_to_autonomous: 
