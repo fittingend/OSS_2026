@@ -3,6 +3,7 @@ set -euo pipefail
 
 project_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 code_dir="${project_dir}/../코드"
+source "${project_dir}/arm64_env.sh"
 scenario="${1:?usage: run_scenario.sh URB-01|URB-02|URB-03|HWY-01|HWY-02|HWY-03 [repeat_count] [duration_s]}"
 case "${scenario}" in
   URB-01|URB-02|URB-03)

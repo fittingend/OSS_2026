@@ -1,0 +1,10 @@
+{
+  "scenario": "HWY-01",
+  "target": "ap",
+  "family": "highway",
+  "image": "decision-ap-integrated:local-aarch64",
+  "duration_s": 100,
+  "drive_start_mono_ns": 24428749071279,
+  "setup_exit_code": 0,
+  "trajectory_topic": "/planning/scenario_planning/trajectory"
+}

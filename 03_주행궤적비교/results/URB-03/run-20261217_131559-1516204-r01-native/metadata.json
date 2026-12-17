@@ -1,0 +1,10 @@
+{
+  "scenario": "URB-03",
+  "target": "native",
+  "family": "urban",
+  "image": "junohb/autoware-partition:sample-adsw-decision-arm64",
+  "duration_s": 70,
+  "drive_start_mono_ns": 23229670305367,
+  "setup_exit_code": 0,
+  "trajectory_topic": "/planning/scenario_planning/trajectory"
+}

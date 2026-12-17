@@ -1,0 +1,10 @@
+[planning_validator_node-10] [ERROR] [1797513512.629602667] [planning.planning_validator]: Caution! Invalid Trajectory published.
+[planning_validator_node-10] [WARN] [1797513512.629911748] [planning.planning_validator]: planning trajectory is too far from ego in longitudinal direction!!
+[component_container_mt-2] [INFO] [1797513512.630062389] [route_handler]: getMainLanelets: lanelet_sequence = [ids: 17026 ]
+[component_container_mt-2] [INFO] [1797513512.632740882] [planning.mission_planning.mission_planner]: initial pose - x: 185.000000, y: -1.940000, z: 0.000000
+[component_container_mt-2] [INFO] [1797513512.632814363] [planning.mission_planning.mission_planner]: initial orientation - qx: 0.000000, qy: 0.000000, qz: 0.000000, qw: 1.000000
+[component_container_mt-2] [INFO] [1797513512.632836883] [planning.mission_planning.mission_planner]: goal pose - x: 290.000000, y: -1.950000, z: 0.000000
+[component_container_mt-2] [INFO] [1797513512.632853563] [planning.mission_planning.mission_planner]: goal orientation - qx: 0.000000, qy: 0.000000, qz: 0.000000, qw: 1.000000
+[component_container_mt-7] [INFO] [1797513512.705793402] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner]: New uuid route is received. Resetting modules.
+[component_container_mt-7] [INFO] [1797513512.706064684] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner.start_planner]: freespace planner callback finished
+[component_container_mt-7] [INFO] [1797513512.706410925] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner.goal_planner]: lane parking and freespace parking callbacks finished

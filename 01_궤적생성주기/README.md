@@ -1,18 +1,24 @@
 ## 계획 궤적 생성 주기 시나리오 실행·집계
 
-이 폴더에서 URB-01~03과 HWY-01~03을 실행하고 결과를 `results/<시나리오>/`에 저장한다. 지도, 스택, 입력 주입기 등 공통 실행 코드는 `../코드/`를 사용한다. Docker, X11/RViz, 평가용 이미지가 준비되어 있어야 한다.
+이 폴더에서 URB-01~03과 HWY-01~03을 실행하고 결과를 `results/<시나리오>/`에 저장한다. 지도, 스택, 입력 주입기 등 공통 실행 코드는 `../코드/`를 사용한다. ARM64 보드에서 Docker와 X11/RViz를 사용한다. 화면 없이 실행하려면 첫 번째 터미널에서 스택 시작 전에 `export KATECH_RVIZ=false`를 설정한다.
+
+`arm64_env.sh`에서 공통 런처의 `ARCH=aarch64`(Docker 플랫폼 `linux/arm64`)와 Decision-AP 이미지를 지정한다.
+
+- Decision-AP는 보드에서 빌드한 `decision-ap-integrated:local-aarch64`를 사용한다. 다시 빌드한 뒤에는 스택을 종료하고 다시 시작한다.
+- Perception과 Control은 기본적으로 `ghcr.io/oss-test-group/adsw-perception:latest`와 `ghcr.io/oss-test-group/adsw-control:latest`를 사용한다. 공통 런처가 로컬에 없는 기본 이미지만 GHCR에서 받는다. 다른 로컬 ARM64 이미지를 쓰려면 `KATECH_PERCEPTION_IMAGE`, `KATECH_CONTROL_IMAGE`에 해당 태그를 지정한다.
+- 아래 8Hz는 평가 목표다. 로컬 빌드의 실제 주기는 실행 후 집계 표에서 확인한다.
 
 Town01과 Town06은 서로 다른 지도·스택을 사용한다. **첫 번째 터미널**에서 Town01 스택을 시작하고 지도가 준비될 때까지 기다린다. 이 터미널은 시나리오 실행 중 열어 둔다. 스택 로그는 이 폴더의 `logs/town01-map/stack-logs/`에 저장된다.
 
 ```bash
-cd /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/01_궤적생성주기
+cd "$HOME/Desktop/OSS_입회시험_2026/01_궤적생성주기"
 ./run_stack.sh URB
 ```
 
 **두 번째 터미널**에서 URB-01~03을 순서대로 실행한다. 기본 반복 횟수는 시나리오당 5회다. 세 시나리오는 첫 번째 터미널의 Town01 지도·스택을 재사용한다. 끝나면 집계 표를 출력하고 그래프를 갱신한다.
 
 ```bash
-cd /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/01_궤적생성주기
+cd "$HOME/Desktop/OSS_입회시험_2026/01_궤적생성주기"
 ./run_all.sh URB 5
 ```
 

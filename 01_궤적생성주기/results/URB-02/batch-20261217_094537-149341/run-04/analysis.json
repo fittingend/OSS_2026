@@ -1,0 +1,14 @@
+{
+  "scenario": "URB-02",
+  "goal_error_m": 0.075,
+  "intermediate_stops": [],
+  "stopped_then_restarted": false,
+  "input_events": [
+    {
+      "event": "inputs_started",
+      "scenario": "URB-02",
+      "mono_ns": 10839627894258,
+      "signal_group_id": 29981
+    }
+  ]
+}

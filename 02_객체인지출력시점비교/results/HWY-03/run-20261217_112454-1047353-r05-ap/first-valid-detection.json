@@ -1,0 +1,16 @@
+{
+  "scenario": "HWY-03",
+  "target": "ap",
+  "verified": true,
+  "first_input_stamp_sec": 1797507049,
+  "first_input_stamp_nsec": 207946459,
+  "first_input_id0": 191,
+  "first_input_publish_mono_ns": 16915594386526,
+  "trajectory_recv_mono_ns": 16915664927398,
+  "trajectory_stamp_sec": 1797507049,
+  "trajectory_stamp_nsec": 239011764,
+  "hazard_distance_m": 0.09,
+  "hazard_speed_mps": 0.0,
+  "baseline_speed_mps": 4.17,
+  "delay_ms": 70.541
+}

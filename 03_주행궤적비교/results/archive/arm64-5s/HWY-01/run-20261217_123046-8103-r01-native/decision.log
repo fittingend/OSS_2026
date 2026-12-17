@@ -1,0 +1,17 @@
+[autoware_scenario_selector_node-4] [INFO] [1797510649.641660023] [planning.scenario_planning.scenario_selector]: Waiting for route.
+[planning_evaluator-11] [WARN] [1797510649.697844545] [route_handler]: setMap() for invalid version map: 
+[component_container_mt-2] [ERROR] [1797510650.590977109] [route_handler]: Failed to find a proper route!
+[component_container_mt-2]  - start checkpoint: (80, -237.6,0)
+[component_container_mt-2]  - goal checkpoint: (625, -152.53,0)
+[component_container_mt-2]  - start lane id: 15707
+[component_container_mt-2]  - goal lane id: 6904
+[component_container_mt-2] 
+[component_container_mt-2] [INFO] [1797510650.591369871] [route_handler]: getMainLanelets: lanelet_sequence = [ids: 15834 6464 8040 9396 15428 15303 6869 14857 6904 ]
+[component_container_mt-2] [INFO] [1797510650.594301846] [planning.mission_planning.mission_planner]: initial pose - x: 80.000000, y: -237.600000, z: 0.000000
+[component_container_mt-2] [INFO] [1797510650.594383726] [planning.mission_planning.mission_planner]: initial orientation - qx: 0.000000, qy: 0.000000, qz: 0.000000, qw: 1.000000
+[component_container_mt-2] [INFO] [1797510650.594420687] [planning.mission_planning.mission_planner]: goal pose - x: 625.000000, y: -152.530000, z: 0.000000
+[component_container_mt-2] [INFO] [1797510650.594450527] [planning.mission_planning.mission_planner]: goal orientation - qx: 0.000000, qy: 0.000000, qz: 0.000000, qw: 1.000000
+[component_container_mt-7] [WARN] [1797510650.750325829] [route_handler]: setMap() for invalid version map: 
+[component_container_mt-7] [INFO] [1797510650.789282745] [planning.scenario_planning.lane_driving.behavior_planning.behavior_velocity_planner]: Waiting for pointcloud data
+[component_container_mt-7] [WARN] [1797510650.828093020] [route_handler]: setMap() for invalid version map: 
+[component_container_mt-8] [WARN] [1797510653.218527703] [route_handler]: setMap() for invalid version map: 

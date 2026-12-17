@@ -1,1 +1,0 @@
-{"scenario":"HWY-03","target":"native","native_module":"obstacle_cruise_planner","image":"decision-latency:output-20261217","rate_hz":10,"trigger_x":230,"active_s":20,"clear_s":5,"batch_id":"20261217_161506-1763546","trial":5}

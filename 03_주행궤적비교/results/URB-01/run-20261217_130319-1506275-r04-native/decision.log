@@ -1,0 +1,8 @@
+[component_container_mt-2] [INFO] [1797512829.804944762] [route_handler]: getMainLanelets: lanelet_sequence = [ids: 17026 26622 16384 ]
+[component_container_mt-2] [INFO] [1797512829.809264583] [planning.mission_planning.mission_planner]: initial pose - x: 250.000000, y: -1.960000, z: 0.000000
+[component_container_mt-2] [INFO] [1797512829.809345144] [planning.mission_planning.mission_planner]: initial orientation - qx: 0.000000, qy: 0.000000, qz: 0.000000, qw: 1.000000
+[component_container_mt-2] [INFO] [1797512829.809375024] [planning.mission_planning.mission_planner]: goal pose - x: 375.000000, y: -1.980000, z: 0.000000
+[component_container_mt-2] [INFO] [1797512829.809400024] [planning.mission_planning.mission_planner]: goal orientation - qx: 0.000000, qy: 0.000000, qz: 0.000000, qw: 1.000000
+[component_container_mt-7] [INFO] [1797512829.905741179] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner]: New uuid route is received. Resetting modules.
+[component_container_mt-7] [INFO] [1797512829.906158461] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner.start_planner]: freespace planner callback finished
+[component_container_mt-7] [INFO] [1797512829.906583383] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner.goal_planner]: lane parking and freespace parking callbacks finished

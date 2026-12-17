@@ -1,0 +1,21 @@
+{
+  "scenario": "HWY-03",
+  "target": "ap",
+  "active_inputs": 200,
+  "trigger_ego_x": 230.717,
+  "trigger_ego_speed_mps": 4.17,
+  "internal_outputs": 0,
+  "unique_inputs_used": 0,
+  "first_internal_output_ms": null,
+  "internal_output_mean_ms": null,
+  "internal_output_p95_ms": null,
+  "internal_output_max_ms": null,
+  "final_trajectory_messages": 500,
+  "baseline_hazard_coverage": 36,
+  "baseline_moving_at_hazard": true,
+  "baseline_hazard_speed_mps": 4.17,
+  "first_observed_slowdown_ms": 128.331,
+  "first_observed_stop_response_ms": 128.331,
+  "response_verified": true,
+  "method": "First active input publish() start to first final ROS trajectory received with an interior point within 6 m of the hazard at <=0.2 m/s; moving baseline required. The trajectory has no per-input provenance."
+}

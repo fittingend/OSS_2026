@@ -1,0 +1,1247 @@
+[INFO] [1797510437.112524130] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797510437.610959970] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797510438.037185154] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510438.037650276] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 시작
+[INFO] [1797510438.037727677] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510438.038082279] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510438.038093319] [servicecreator.ap]: [POINTCLOUD] 송신 시작
+[INFO] [1797510438.038380720] [servicecreator.ap]: [OBJECTS] 송신 시작
+[INFO] [1797510438.114258436] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797510438.137294076] [servicecreator.ap]: [METHOD clear_route] 응답 success=0 code=60001 message='The mission planner is not ready.'
+[INFO] [1797510438.137574798] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510438.137593158] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510438.137928440] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+2026/12/17 12:27:10.131535  202965167 004 ECU1 OTC- OTAC log info V 4 [[OTAClient] Registration request published: client= autosar_ota_client , retry_ms= 8000]
+[OTAClient] Registration request published: client=autosar_ota_client, retry_ms=16000
+[INFO] [1797510438.159116910] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.159574713] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.159578193] [servicecreator.ap]: [KINEMATIC_STATE] 송신 시작
+[INFO] [1797510438.159958475] [servicecreator.ap]: [ACCEL] 송신 시작
+[INFO] [1797510438.183970800] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.184379602] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.208896250] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.209321212] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.234019621] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.234411383] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.237815801] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510438.238241403] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510438.238634565] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510438.258942591] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.259395593] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.270663692] [servicecreator.ap]: [METHOD clear_route] 응답 success=1 code=0 message=''
+[INFO] [1797510438.283774041] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.284123722] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.308749531] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.309141093] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.333988503] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.334338904] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.336789397] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510438.337197319] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510438.337535721] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510438.358889352] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.359382795] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.383768922] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.384162484] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.408734773] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.409127935] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.433908984] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.434269946] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.437822524] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510438.438288327] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510438.438671489] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510438.458827874] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.459276836] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.483735484] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.484159486] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.508798375] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.509236937] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.533878825] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.534254507] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.536742240] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510438.537218883] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510438.537600325] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510438.558787115] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.559244918] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.583751726] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.584148768] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.608824816] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.609240379] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.612202754] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797510438.633858227] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.634274149] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.637681407] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510438.638172330] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510438.638648972] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510438.642988635] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510438.659017238] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.659417360] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.683731887] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.684122009] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.708851898] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.709263740] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.733822349] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.734231151] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.736757644] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510438.737224406] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510438.737581728] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510438.742795675] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510438.758927560] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.759348202] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.783761449] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.784220452] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.808774940] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.809191302] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.833840190] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.834208832] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.837748891] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510438.838205653] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510438.838580215] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510438.842758677] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510438.858942361] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.859333203] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.883777331] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.884128413] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.908909462] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.909274704] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.933938113] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.934238434] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.936776847] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510438.937206170] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510438.937568772] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510438.942900999] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510438.958897723] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.959358445] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510438.983748893] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510438
+[INFO] [1797510438.984173775] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510438
+[INFO] [1797510439.008822743] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.009206025] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.033784594] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.034181396] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.037609214] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510439.038053856] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.038429618] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510439.042778281] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.058920685] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.059308247] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.083773534] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.084187177] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.108780665] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.109118747] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.113475729] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797510439.128714529] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=202676 name=''
+[INFO] [1797510439.133811875] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.134260318] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.136843651] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510439.137278614] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.137644535] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+PLAA_MAP received bytes=202676 duplicate=1 static_duplicate=1
+[INFO] [1797510439.142768322] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.158801726] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.159244128] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.183784336] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.184227099] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.208830507] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.209140708] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.233819637] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.234190959] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.237579377] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510439.238012019] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.238344941] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510439.242723644] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.258773807] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.259210290] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.277957788] [servicecreator.ap]: [METHOD set_waypoint_route] 응답 success=1 code=0 message=''
+[INFO] [1797510439.283893819] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.284303741] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.292992266] [servicecreator.ap]: [ROUTE] 경로 본문 수신: segments=3
+[INFO] [1797510439.308752988] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.309103950] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=sent frame=1 wall_s=1797510439.317875 odom_s=1797510439.283455 odom_age_ms=34.4 prep_ms=0.0 route_ms=27.1 final_ms=1.5 conversion_ms=2.9 send_ms=1.1 total_ms=33.3 smoother_ms=0.5 qp_first_ms=0.0 qp_retry_ms=0.0 qp_first_iter=0 qp_iter=0 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.318249238] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.000 sec=1797510439 nanosec=283455133
+[INFO] [1797510439.333898199] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.334307762] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.337020216] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510439.337444018] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.337777700] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510439.342863166] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=2 wall_s=1797510439.342907 odom_s=1797510439.308390 odom_age_ms=34.5 prep_ms=0.0 route_ms=21.5 final_ms=3.2 conversion_ms=0.1 send_ms=0.0 total_ms=24.9 smoother_ms=2.4 qp_first_ms=2.0 qp_retry_ms=0.0 qp_first_iter=16 qp_iter=16 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.358890650] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.359364412] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=skipped frame=3 wall_s=1797510439.364210 odom_s=1797510439.333442 odom_age_ms=30.8 prep_ms=0.0 route_ms=17.8 final_ms=3.3 conversion_ms=0.1 send_ms=0.0 total_ms=21.2 smoother_ms=2.4 qp_first_ms=2.1 qp_retry_ms=0.0 qp_first_iter=16 qp_iter=16 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.383857220] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.384271662] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=skipped frame=4 wall_s=1797510439.385092 odom_s=1797510439.358469 odom_age_ms=26.6 prep_ms=0.0 route_ms=17.4 final_ms=3.3 conversion_ms=0.1 send_ms=0.0 total_ms=20.8 smoother_ms=2.4 qp_first_ms=2.0 qp_retry_ms=0.0 qp_first_iter=16 qp_iter=16 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+PLAA_TIMING result=skipped frame=5 wall_s=1797510439.405892 odom_s=1797510439.383455 odom_age_ms=22.4 prep_ms=0.0 route_ms=17.3 final_ms=3.3 conversion_ms=0.1 send_ms=0.0 total_ms=20.7 smoother_ms=2.3 qp_first_ms=2.0 qp_retry_ms=0.0 qp_first_iter=16 qp_iter=16 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.408800230] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.409202192] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.433870961] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.434253763] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=sent frame=6 wall_s=1797510439.435731 odom_s=1797510439.408456 odom_age_ms=27.3 prep_ms=0.0 route_ms=19.2 final_ms=2.5 conversion_ms=3.0 send_ms=0.8 total_ms=26.3 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.436078413] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510439 nanosec=408455610
+[INFO] [1797510439.437853222] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510439.438290424] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.438630546] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510439.442798168] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=7 wall_s=1797510439.456757 odom_s=1797510439.433479 odom_age_ms=23.3 prep_ms=0.0 route_ms=18.6 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=21.0 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.458807411] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.459366254] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=skipped frame=8 wall_s=1797510439.481326 odom_s=1797510439.458429 odom_age_ms=22.9 prep_ms=0.0 route_ms=19.5 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=22.0 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.483868862] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.484277864] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=skipped frame=9 wall_s=1797510439.506496 odom_s=1797510439.483474 odom_age_ms=23.0 prep_ms=0.0 route_ms=19.2 final_ms=2.6 conversion_ms=0.1 send_ms=0.0 total_ms=22.1 smoother_ms=1.6 qp_first_ms=1.2 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.508916353] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.509356475] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.533799362] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.534154244] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=skipped frame=10 wall_s=1797510439.534298 odom_s=1797510439.508504 odom_age_ms=25.8 prep_ms=0.0 route_ms=18.9 final_ms=2.4 conversion_ms=2.7 send_ms=0.0 total_ms=24.7 smoother_ms=1.4 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.536836098] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510439.537241340] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.537602582] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510439.543000010] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.558897093] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.559303175] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=sent frame=11 wall_s=1797510439.565186 odom_s=1797510439.533418 odom_age_ms=31.8 prep_ms=0.0 route_ms=26.9 final_ms=2.4 conversion_ms=0.1 send_ms=1.1 total_ms=30.6 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.565562568] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510439 nanosec=533418416
+[INFO] [1797510439.583829823] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.584260146] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=skipped frame=12 wall_s=1797510439.584952 odom_s=1797510439.558452 odom_age_ms=26.5 prep_ms=0.0 route_ms=17.2 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=19.7 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+PLAA_TIMING result=skipped frame=13 wall_s=1797510439.605804 odom_s=1797510439.583436 odom_age_ms=22.4 prep_ms=0.0 route_ms=18.4 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=20.8 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.608842714] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.609097395] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.610822444] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797510439.633902685] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.634240246] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=skipped frame=14 wall_s=1797510439.634485 odom_s=1797510439.608424 odom_age_ms=26.1 prep_ms=0.0 route_ms=22.6 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=25.0 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.637786745] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510439.638259587] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.638692670] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510439.642754851] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=15 wall_s=1797510439.657816 odom_s=1797510439.633471 odom_age_ms=24.3 prep_ms=0.0 route_ms=17.8 final_ms=2.2 conversion_ms=2.7 send_ms=0.0 total_ms=23.3 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.658943415] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.659319417] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=sent frame=16 wall_s=1797510439.682592 odom_s=1797510439.658445 odom_age_ms=24.1 prep_ms=0.0 route_ms=19.6 final_ms=2.3 conversion_ms=0.1 send_ms=1.0 total_ms=23.0 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.683013621] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510439 nanosec=658444643
+[INFO] [1797510439.683814585] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.684150507] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.685703075] [servicecreator.ap]: [OPERATION_MODE] 송신 값 mode=2 in_transition=1
+PLAA_TIMING result=skipped frame=17 wall_s=1797510439.706230 odom_s=1797510439.683410 odom_age_ms=22.8 prep_ms=0.0 route_ms=19.3 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=21.8 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.708769595] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.709133957] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=skipped frame=18 wall_s=1797510439.731527 odom_s=1797510439.708409 odom_age_ms=23.1 prep_ms=0.0 route_ms=19.8 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=22.1 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.733906366] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.734319849] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.736745661] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510439.737212664] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.737540705] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510439.742743852] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.758874337] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.759325099] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=skipped frame=19 wall_s=1797510439.759534 odom_s=1797510439.733507 odom_age_ms=26.0 prep_ms=0.0 route_ms=19.0 final_ms=2.5 conversion_ms=2.9 send_ms=0.0 total_ms=25.0 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+PLAA_TIMING result=skipped frame=20 wall_s=1797510439.780738 odom_s=1797510439.758446 odom_age_ms=22.3 prep_ms=0.0 route_ms=18.4 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=20.9 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.783807347] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.784313509] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.784758952] [servicecreator.ap]: [OPERATION_MODE] 송신 값 mode=2 in_transition=0
+PLAA_TIMING result=sent frame=21 wall_s=1797510439.807690 odom_s=1797510439.783443 odom_age_ms=24.2 prep_ms=0.0 route_ms=19.6 final_ms=2.5 conversion_ms=0.1 send_ms=1.0 total_ms=23.2 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.807950553] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510439 nanosec=783443450
+[INFO] [1797510439.808888238] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.809272280] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=skipped frame=22 wall_s=1797510439.830428 odom_s=1797510439.808480 odom_age_ms=21.9 prep_ms=0.0 route_ms=18.4 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=20.9 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.833842848] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.834274690] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.837726068] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510439.838191150] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.838590393] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510439.842804655] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=23 wall_s=1797510439.856921 odom_s=1797510439.833441 odom_age_ms=23.5 prep_ms=0.0 route_ms=20.0 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=22.4 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.858890578] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.859342461] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=skipped frame=24 wall_s=1797510439.883445 odom_s=1797510439.858453 odom_age_ms=25.0 prep_ms=0.0 route_ms=18.5 final_ms=2.2 conversion_ms=2.7 send_ms=0.0 total_ms=24.0 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.883875469] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.884305631] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=skipped frame=25 wall_s=1797510439.905588 odom_s=1797510439.883457 odom_age_ms=22.1 prep_ms=0.0 route_ms=18.7 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=21.1 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.908836159] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.909215041] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=sent frame=26 wall_s=1797510439.933785 odom_s=1797510439.908442 odom_age_ms=25.3 prep_ms=0.0 route_ms=20.4 final_ms=2.7 conversion_ms=0.1 send_ms=1.1 total_ms=24.4 smoother_ms=1.6 qp_first_ms=1.2 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.933915850] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.934161291] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510439 nanosec=908441781
+[INFO] [1797510439.935042336] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+[INFO] [1797510439.936762985] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510439.937262747] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.937619469] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510439.942773776] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510439.958873380] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.959345503] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=skipped frame=27 wall_s=1797510439.960284 odom_s=1797510439.933507 odom_age_ms=26.8 prep_ms=0.0 route_ms=23.2 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=25.6 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+PLAA_TIMING result=skipped frame=28 wall_s=1797510439.983443 odom_s=1797510439.958463 odom_age_ms=25.0 prep_ms=0.0 route_ms=17.7 final_ms=2.2 conversion_ms=2.6 send_ms=0.0 total_ms=23.1 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510439.983793510] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510439
+[INFO] [1797510439.984186392] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510439
+PLAA_TIMING result=skipped frame=29 wall_s=1797510440.006381 odom_s=1797510439.983423 odom_age_ms=23.0 prep_ms=0.0 route_ms=19.6 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=22.0 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.008801761] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.009187483] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=30 wall_s=1797510440.031149 odom_s=1797510440.008433 odom_age_ms=22.7 prep_ms=0.0 route_ms=19.4 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=21.8 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.033818051] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.034276733] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.037759472] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510440.038197674] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510440.038575156] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510440.042753218] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=sent frame=31 wall_s=1797510440.057407 odom_s=1797510440.033444 odom_age_ms=24.0 prep_ms=0.0 route_ms=19.0 final_ms=2.6 conversion_ms=0.1 send_ms=1.1 total_ms=22.9 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.057760136] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510440 nanosec=33443927
+[INFO] [1797510440.058812501] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.059268024] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=32 wall_s=1797510440.081103 odom_s=1797510440.058444 odom_age_ms=22.7 prep_ms=0.0 route_ms=19.3 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=21.7 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.083778272] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.084276914] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.108804522] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.109237405] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=33 wall_s=1797510440.110925 odom_s=1797510440.083439 odom_age_ms=27.5 prep_ms=0.0 route_ms=20.7 final_ms=2.5 conversion_ms=2.8 send_ms=0.0 total_ms=26.5 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.112953664] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+PLAA_TIMING result=skipped frame=34 wall_s=1797510440.131475 odom_s=1797510440.108457 odom_age_ms=23.0 prep_ms=0.0 route_ms=17.8 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=20.5 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.133853133] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.134184335] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.136770788] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510440.137224351] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510440.137635873] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510440.142797540] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=35 wall_s=1797510440.156147 odom_s=1797510440.133446 odom_age_ms=22.7 prep_ms=0.0 route_ms=18.9 final_ms=2.5 conversion_ms=0.1 send_ms=0.0 total_ms=21.7 smoother_ms=1.6 qp_first_ms=1.2 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.158787943] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.159306066] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.183799314] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.184262116] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.184679478] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510440 nanosec=158410549
+PLAA_TIMING result=sent frame=36 wall_s=1797510440.184844 odom_s=1797510440.158411 odom_age_ms=26.4 prep_ms=0.0 route_ms=21.4 final_ms=2.2 conversion_ms=0.1 send_ms=1.0 total_ms=25.4 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.208795404] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.209228486] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=37 wall_s=1797510440.212443 odom_s=1797510440.183438 odom_age_ms=29.0 prep_ms=0.0 route_ms=25.1 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=27.5 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.233899535] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.234273817] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.237700115] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510440.238138917] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=38 wall_s=1797510440.238513 odom_s=1797510440.208436 odom_age_ms=30.1 prep_ms=0.0 route_ms=17.6 final_ms=4.4 conversion_ms=3.3 send_ms=0.0 total_ms=26.0 smoother_ms=2.6 qp_first_ms=2.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.238565479] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510440.242881382] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510440.258910705] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.259289547] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=39 wall_s=1797510440.261407 odom_s=1797510440.233471 odom_age_ms=27.9 prep_ms=0.0 route_ms=20.2 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=22.8 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+PLAA_TIMING result=skipped frame=40 wall_s=1797510440.281476 odom_s=1797510440.258455 odom_age_ms=23.0 prep_ms=0.0 route_ms=17.7 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=20.0 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.283864476] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.284247878] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.294251050] [servicecreator.ap]: [ROUTE] 경로 본문 수신: segments=3
+PLAA_TIMING result=sent frame=41 wall_s=1797510440.307619 odom_s=1797510440.283462 odom_age_ms=24.2 prep_ms=0.0 route_ms=19.6 final_ms=2.3 conversion_ms=0.1 send_ms=1.0 total_ms=23.1 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.307971561] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510440 nanosec=283462285
+[INFO] [1797510440.308831726] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.309216768] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=42 wall_s=1797510440.333075 odom_s=1797510440.308452 odom_age_ms=24.6 prep_ms=0.0 route_ms=17.9 final_ms=2.4 conversion_ms=2.8 send_ms=0.0 total_ms=23.7 smoother_ms=1.4 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.333829856] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.334173338] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.336728671] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510440.337209154] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510440.337567596] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510440.342809943] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=43 wall_s=1797510440.356284 odom_s=1797510440.333429 odom_age_ms=22.9 prep_ms=0.0 route_ms=18.9 final_ms=2.7 conversion_ms=0.1 send_ms=0.0 total_ms=21.8 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.358825587] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.359282349] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=44 wall_s=1797510440.381838 odom_s=1797510440.358442 odom_age_ms=23.4 prep_ms=0.0 route_ms=20.0 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=22.3 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.383766077] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.384130199] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=45 wall_s=1797510440.405314 odom_s=1797510440.383416 odom_age_ms=21.9 prep_ms=0.0 route_ms=18.3 final_ms=2.5 conversion_ms=0.1 send_ms=0.0 total_ms=20.9 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.408820928] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.409256810] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=sent frame=46 wall_s=1797510440.430545 odom_s=1797510440.408451 odom_age_ms=22.1 prep_ms=0.0 route_ms=17.7 final_ms=2.2 conversion_ms=0.1 send_ms=1.1 total_ms=21.1 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.430928163] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510440 nanosec=408450841
+[INFO] [1797510440.433798418] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.434189580] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.437705358] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510440.438175961] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510440.438692163] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510440.442741865] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510440.458784228] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.459361151] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=47 wall_s=1797510440.459500 odom_s=1797510440.433422 odom_age_ms=26.1 prep_ms=0.0 route_ms=19.7 final_ms=2.2 conversion_ms=2.7 send_ms=0.0 total_ms=25.1 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+PLAA_TIMING result=skipped frame=48 wall_s=1797510440.480907 odom_s=1797510440.458447 odom_age_ms=22.5 prep_ms=0.0 route_ms=18.4 final_ms=2.5 conversion_ms=0.1 send_ms=0.0 total_ms=21.1 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.483777359] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.484192761] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=49 wall_s=1797510440.506615 odom_s=1797510440.483404 odom_age_ms=23.2 prep_ms=0.0 route_ms=20.0 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=22.3 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.508777569] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.509146531] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=50 wall_s=1797510440.530923 odom_s=1797510440.508405 odom_age_ms=22.5 prep_ms=0.0 route_ms=19.2 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=21.5 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.533870780] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.534268822] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.536823235] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510440.537268118] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510440.537648560] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510440.542797987] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510440.558779150] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.559259312] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=sent frame=51 wall_s=1797510440.560618 odom_s=1797510440.533470 odom_age_ms=27.1 prep_ms=0.0 route_ms=20.0 final_ms=2.2 conversion_ms=2.5 send_ms=0.8 total_ms=26.1 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.560959561] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510440 nanosec=533469676
+PLAA_TIMING result=skipped frame=52 wall_s=1797510440.581560 odom_s=1797510440.558434 odom_age_ms=23.1 prep_ms=0.0 route_ms=18.4 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=20.9 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.583847521] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.584210563] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=53 wall_s=1797510440.606240 odom_s=1797510440.583443 odom_age_ms=22.8 prep_ms=0.0 route_ms=19.4 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=21.8 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.608809291] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.611128263] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.611228024] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+PLAA_TIMING result=skipped frame=54 wall_s=1797510440.631837 odom_s=1797510440.608413 odom_age_ms=23.4 prep_ms=0.0 route_ms=19.2 final_ms=3.0 conversion_ms=0.1 send_ms=0.0 total_ms=22.4 smoother_ms=1.8 qp_first_ms=1.2 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.633848342] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.634245984] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.637742922] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510440.638187124] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510440.638526606] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510440.642757788] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=55 wall_s=1797510440.656912 odom_s=1797510440.633461 odom_age_ms=23.5 prep_ms=0.0 route_ms=19.7 final_ms=2.6 conversion_ms=0.1 send_ms=0.0 total_ms=22.5 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.658763992] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.659284154] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=sent frame=56 wall_s=1797510440.683807 odom_s=1797510440.658410 odom_age_ms=25.4 prep_ms=0.0 route_ms=18.1 final_ms=2.2 conversion_ms=2.7 send_ms=0.9 total_ms=24.5 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.683843162] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.684199484] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.684221804] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510440 nanosec=658409833
+PLAA_TIMING result=skipped frame=57 wall_s=1797510440.706364 odom_s=1797510440.683419 odom_age_ms=22.9 prep_ms=0.0 route_ms=19.2 final_ms=2.5 conversion_ms=0.1 send_ms=0.0 total_ms=22.0 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.708801413] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.709092414] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=58 wall_s=1797510440.731876 odom_s=1797510440.708405 odom_age_ms=23.5 prep_ms=0.0 route_ms=20.1 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=22.5 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.733872184] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.734199345] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.736792959] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510440.737259481] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510440.737590963] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510440.742765590] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=59 wall_s=1797510440.755521 odom_s=1797510440.733453 odom_age_ms=22.1 prep_ms=0.0 route_ms=18.5 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=21.0 smoother_ms=1.4 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.758796154] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.759279756] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.783939485] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.784193246] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=60 wall_s=1797510440.784717 odom_s=1797510440.758447 odom_age_ms=26.3 prep_ms=0.0 route_ms=20.0 final_ms=2.2 conversion_ms=2.7 send_ms=0.0 total_ms=25.4 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+PLAA_TIMING result=sent frame=61 wall_s=1797510440.807189 odom_s=1797510440.783401 odom_age_ms=23.8 prep_ms=0.0 route_ms=18.7 final_ms=2.2 conversion_ms=0.1 send_ms=1.0 total_ms=22.1 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.807525408] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510440 nanosec=783400535
+[INFO] [1797510440.808732454] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.809137936] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.833824105] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.834217987] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=62 wall_s=1797510440.836720 odom_s=1797510440.808369 odom_age_ms=28.4 prep_ms=0.0 route_ms=25.0 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=27.4 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.837750645] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510440.838159288] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510440.838509449] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510440.842768952] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=63 wall_s=1797510440.856587 odom_s=1797510440.833450 odom_age_ms=23.1 prep_ms=0.0 route_ms=17.4 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=19.8 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.858746075] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.859209717] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.883792726] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.884119607] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=64 wall_s=1797510440.888073 odom_s=1797510440.858414 odom_age_ms=29.7 prep_ms=0.0 route_ms=26.3 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=28.7 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.908827376] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.909149058] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+PLAA_TIMING result=skipped frame=65 wall_s=1797510440.910820 odom_s=1797510440.883415 odom_age_ms=27.4 prep_ms=0.0 route_ms=17.2 final_ms=2.2 conversion_ms=2.7 send_ms=0.0 total_ms=22.7 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+PLAA_TIMING result=sent frame=66 wall_s=1797510440.932685 odom_s=1797510440.908417 odom_age_ms=24.3 prep_ms=0.0 route_ms=18.2 final_ms=2.4 conversion_ms=0.1 send_ms=0.9 total_ms=21.8 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.933140943] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510440 nanosec=908416509
+[INFO] [1797510440.933954587] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.934239309] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.000 sec=1797510440
+[INFO] [1797510440.936766322] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510440.937216604] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510440.937577086] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510440.942877954] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=67 wall_s=1797510440.955595 odom_s=1797510440.933455 odom_age_ms=22.1 prep_ms=0.0 route_ms=18.4 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=21.1 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.000 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.958789917] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.959274519] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.040 sec=1797510440
+PLAA_TIMING result=skipped frame=68 wall_s=1797510440.981822 odom_s=1797510440.958429 odom_age_ms=23.4 prep_ms=0.0 route_ms=20.2 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=22.5 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.001 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510440.984549291] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510440
+[INFO] [1797510440.984611612] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.084 sec=1797510440
+[INFO] [1797510441.009283580] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510441
+[INFO] [1797510441.009333741] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.132 sec=1797510441
+PLAA_TIMING result=skipped frame=69 wall_s=1797510441.010474 odom_s=1797510440.983417 odom_age_ms=27.1 prep_ms=0.0 route_ms=19.8 final_ms=2.2 conversion_ms=2.9 send_ms=0.0 total_ms=25.4 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.002 ego_x=250.000 ego_y=-1.960
+PLAA_TIMING result=skipped frame=70 wall_s=1797510441.031688 odom_s=1797510441.008350 odom_age_ms=23.3 prep_ms=0.0 route_ms=18.3 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=20.9 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.005 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510441.034831234] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.000, -1.960) sec=1797510441
+[INFO] [1797510441.034912674] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.183 sec=1797510441
+[INFO] [1797510441.037801329] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510441.038247532] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510441.038610493] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510441.042777795] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=sent frame=71 wall_s=1797510441.058352 odom_s=1797510441.033460 odom_age_ms=24.9 prep_ms=0.0 route_ms=19.5 final_ms=2.2 conversion_ms=0.1 send_ms=1.0 total_ms=22.9 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.009 ego_x=250.000 ego_y=-1.960
+[INFO] [1797510441.058691558] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510441 nanosec=33459663
+[INFO] [1797510441.059453442] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.001, -1.960) sec=1797510441
+[INFO] [1797510441.059524723] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.227 sec=1797510441
+PLAA_TIMING result=skipped frame=72 wall_s=1797510441.080256 odom_s=1797510441.058462 odom_age_ms=21.8 prep_ms=0.0 route_ms=17.6 final_ms=2.5 conversion_ms=0.1 send_ms=0.0 total_ms=20.2 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.014 ego_x=250.001 ego_y=-1.960
+[INFO] [1797510441.083858369] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.001, -1.960) sec=1797510441
+[INFO] [1797510441.084243012] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.261 sec=1797510441
+[INFO] [1797510441.108845460] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.002, -1.960) sec=1797510441
+[INFO] [1797510441.109207382] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.290 sec=1797510441
+PLAA_TIMING result=skipped frame=73 wall_s=1797510441.110459 odom_s=1797510441.083460 odom_age_ms=27.0 prep_ms=0.0 route_ms=20.4 final_ms=2.2 conversion_ms=2.9 send_ms=0.0 total_ms=26.1 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.020 ego_x=250.001 ego_y=-1.960
+[INFO] [1797510441.111369393] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+PLAA_TIMING result=skipped frame=74 wall_s=1797510441.131402 odom_s=1797510441.108439 odom_age_ms=23.0 prep_ms=0.0 route_ms=18.3 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=20.9 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.027 ego_x=250.002 ego_y=-1.960
+[INFO] [1797510441.133836630] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.002, -1.960) sec=1797510441
+[INFO] [1797510441.134194432] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.315 sec=1797510441
+[INFO] [1797510441.136794086] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510441.137290248] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510441.137652770] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510441.142821077] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=75 wall_s=1797510441.155831 odom_s=1797510441.133447 odom_age_ms=22.4 prep_ms=0.0 route_ms=19.0 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=21.3 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.035 ego_x=250.002 ego_y=-1.960
+[INFO] [1797510441.158803241] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.003, -1.960) sec=1797510441
+[INFO] [1797510441.159253763] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.336 sec=1797510441
+PLAA_TIMING result=sent frame=76 wall_s=1797510441.182611 odom_s=1797510441.158445 odom_age_ms=24.2 prep_ms=0.0 route_ms=19.5 final_ms=2.5 conversion_ms=0.1 send_ms=1.1 total_ms=23.3 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.043 ego_x=250.003 ego_y=-1.960
+[INFO] [1797510441.183040567] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510441 nanosec=158445119
+[INFO] [1797510441.183901491] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.004, -1.960) sec=1797510441
+[INFO] [1797510441.184201253] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.355 sec=1797510441
+PLAA_TIMING result=skipped frame=77 wall_s=1797510441.205504 odom_s=1797510441.183438 odom_age_ms=22.1 prep_ms=0.0 route_ms=18.5 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=21.0 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.051 ego_x=250.004 ego_y=-1.960
+[INFO] [1797510441.208802901] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.006, -1.960) sec=1797510441
+[INFO] [1797510441.209236264] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.370 sec=1797510441
+[INFO] [1797510441.233833632] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.008, -1.960) sec=1797510441
+[INFO] [1797510441.234190034] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.383 sec=1797510441
+PLAA_TIMING result=skipped frame=78 wall_s=1797510441.234994 odom_s=1797510441.208416 odom_age_ms=26.6 prep_ms=0.0 route_ms=19.8 final_ms=2.4 conversion_ms=2.7 send_ms=0.0 total_ms=25.6 smoother_ms=1.5 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.060 ego_x=250.006 ego_y=-1.960
+[INFO] [1797510441.237787053] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510441.238342095] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510441.238688017] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510441.242814359] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=79 wall_s=1797510441.256710 odom_s=1797510441.233452 odom_age_ms=23.3 prep_ms=0.0 route_ms=19.0 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=21.4 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.070 ego_x=250.008 ego_y=-1.960
+[INFO] [1797510441.258911963] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.009, -1.960) sec=1797510441
+[INFO] [1797510441.259357405] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.394 sec=1797510441
+PLAA_TIMING result=skipped frame=80 wall_s=1797510441.280851 odom_s=1797510441.258531 odom_age_ms=22.3 prep_ms=0.0 route_ms=19.0 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=21.4 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.080 ego_x=250.009 ego_y=-1.960
+[INFO] [1797510441.283793493] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.011, -1.960) sec=1797510441
+[INFO] [1797510441.284283375] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.403 sec=1797510441
+[INFO] [1797510441.295542114] [servicecreator.ap]: [ROUTE] 경로 본문 수신: segments=3
+PLAA_TIMING result=sent frame=81 wall_s=1797510441.307821 odom_s=1797510441.283449 odom_age_ms=24.4 prep_ms=0.0 route_ms=20.0 final_ms=2.2 conversion_ms=0.1 send_ms=1.1 total_ms=23.4 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.090 ego_x=250.011 ego_y=-1.960
+[INFO] [1797510441.308154620] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510441 nanosec=283449172
+[INFO] [1797510441.308925584] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.014, -1.960) sec=1797510441
+[INFO] [1797510441.309264226] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.411 sec=1797510441
+[INFO] [1797510441.333853394] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.016, -1.960) sec=1797510441
+[INFO] [1797510441.334263196] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.417 sec=1797510441
+PLAA_TIMING result=skipped frame=82 wall_s=1797510441.334424 odom_s=1797510441.308470 odom_age_ms=26.0 prep_ms=0.0 route_ms=19.3 final_ms=2.2 conversion_ms=2.8 send_ms=0.0 total_ms=24.9 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.100 ego_x=250.014 ego_y=-1.960
+[INFO] [1797510441.336794529] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510441.337258332] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510441.337600813] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510441.342801480] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=83 wall_s=1797510441.355604 odom_s=1797510441.333461 odom_age_ms=22.1 prep_ms=0.0 route_ms=18.2 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=20.9 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.110 ego_x=250.016 ego_y=-1.960
+[INFO] [1797510441.358797764] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.019, -1.960) sec=1797510441
+[INFO] [1797510441.359361687] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.422 sec=1797510441
+PLAA_TIMING result=skipped frame=84 wall_s=1797510441.381475 odom_s=1797510441.358443 odom_age_ms=23.0 prep_ms=0.0 route_ms=19.1 final_ms=2.8 conversion_ms=0.1 send_ms=0.0 total_ms=22.1 smoother_ms=1.7 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.121 ego_x=250.019 ego_y=-1.960
+[INFO] [1797510441.383766734] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.022, -1.960) sec=1797510441
+[INFO] [1797510441.384122456] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.427 sec=1797510441
+PLAA_TIMING result=skipped frame=85 wall_s=1797510441.406051 odom_s=1797510441.383416 odom_age_ms=22.6 prep_ms=0.0 route_ms=19.1 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=21.7 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.131 ego_x=250.022 ego_y=-1.960
+[INFO] [1797510441.408723024] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.026, -1.960) sec=1797510441
+[INFO] [1797510441.409070066] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.430 sec=1797510441
+PLAA_TIMING result=sent frame=86 wall_s=1797510441.430379 odom_s=1797510441.408392 odom_age_ms=22.0 prep_ms=0.0 route_ms=17.8 final_ms=2.1 conversion_ms=0.1 send_ms=1.0 total_ms=21.1 smoother_ms=1.2 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.142 ego_x=250.026 ego_y=-1.960
+[INFO] [1797510441.430824380] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510441 nanosec=408392190
+[INFO] [1797510441.433889276] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.030, -1.960) sec=1797510441
+[INFO] [1797510441.434352278] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.435 sec=1797510441
+[INFO] [1797510441.437835296] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510441.438309059] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510441.438704141] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510441.442799362] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510441.458806726] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.034, -1.960) sec=1797510441
+[INFO] [1797510441.459265928] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.439 sec=1797510441
+PLAA_TIMING result=skipped frame=87 wall_s=1797510441.466420 odom_s=1797510441.433469 odom_age_ms=33.0 prep_ms=0.0 route_ms=23.6 final_ms=4.3 conversion_ms=3.2 send_ms=0.0 total_ms=31.9 smoother_ms=2.4 qp_first_ms=1.8 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.153 ego_x=250.030 ego_y=-1.960
+[INFO] [1797510441.483863776] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.038, -1.960) sec=1797510441
+[INFO] [1797510441.484254298] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.443 sec=1797510441
+PLAA_TIMING result=skipped frame=88 wall_s=1797510441.491791 odom_s=1797510441.458441 odom_age_ms=33.3 prep_ms=0.0 route_ms=22.9 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=25.3 smoother_ms=1.3 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.164 ego_x=250.034 ego_y=-1.960
+[INFO] [1797510441.508799827] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.042, -1.960) sec=1797510441
+[INFO] [1797510441.509225589] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.446 sec=1797510441
+PLAA_TIMING result=skipped frame=89 wall_s=1797510441.511514 odom_s=1797510441.483458 odom_age_ms=28.1 prep_ms=0.0 route_ms=17.3 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=19.7 smoother_ms=1.3 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.175 ego_x=250.038 ego_y=-1.960
+PLAA_TIMING result=skipped frame=90 wall_s=1797510441.531276 odom_s=1797510441.508438 odom_age_ms=22.8 prep_ms=0.0 route_ms=17.3 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=19.7 smoother_ms=1.3 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.186 ego_x=250.042 ego_y=-1.960
+[INFO] [1797510441.533814997] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.047, -1.960) sec=1797510441
+[INFO] [1797510441.534204199] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.449 sec=1797510441
+[INFO] [1797510441.536783173] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510441.537269415] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510441.537609737] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510441.542795244] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=sent frame=91 wall_s=1797510441.558569 odom_s=1797510441.533443 odom_age_ms=25.1 prep_ms=0.0 route_ms=20.7 final_ms=2.2 conversion_ms=0.1 send_ms=1.0 total_ms=24.1 smoother_ms=1.2 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.197 ego_x=250.047 ego_y=-1.960
+[INFO] [1797510441.558781767] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.052, -1.960) sec=1797510441
+[INFO] [1797510441.558977088] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=172 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510441 nanosec=533443450
+[INFO] [1797510441.559782373] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.452 sec=1797510441
+[INFO] [1797510441.583790778] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.057, -1.960) sec=1797510441
+[INFO] [1797510441.584222660] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.460 sec=1797510441
+PLAA_TIMING result=skipped frame=92 wall_s=1797510441.587158 odom_s=1797510441.558428 odom_age_ms=28.7 prep_ms=0.0 route_ms=21.2 final_ms=2.2 conversion_ms=3.8 send_ms=0.0 total_ms=27.8 smoother_ms=1.2 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.208 ego_x=250.052 ego_y=-1.960
+[INFO] [1797510441.608819908] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.063, -1.960) sec=1797510441
+[INFO] [1797510441.609223550] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.470 sec=1797510441
+[INFO] [1797510441.610139155] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+PLAA_TIMING result=skipped frame=93 wall_s=1797510441.613053 odom_s=1797510441.583423 odom_age_ms=29.6 prep_ms=0.0 route_ms=23.3 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=25.8 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.220 ego_x=250.057 ego_y=-1.960
+PLAA_TIMING result=skipped frame=94 wall_s=1797510441.633659 odom_s=1797510441.608447 odom_age_ms=25.2 prep_ms=0.0 route_ms=18.2 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=20.5 smoother_ms=1.2 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.231 ego_x=250.063 ego_y=-1.960
+[INFO] [1797510441.633770639] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.069, -1.960) sec=1797510441
+[INFO] [1797510441.634115040] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.481 sec=1797510441
+[INFO] [1797510441.637856220] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510441.638320302] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510441.638730024] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510441.642790046] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=95 wall_s=1797510441.655622 odom_s=1797510441.633433 odom_age_ms=22.2 prep_ms=0.0 route_ms=18.8 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=21.3 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.243 ego_x=250.069 ego_y=-1.960
+[INFO] [1797510441.658832409] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.075, -1.960) sec=1797510441
+[INFO] [1797510441.659262052] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.494 sec=1797510441
+[INFO] [1797510441.683797620] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.082, -1.960) sec=1797510441
+[INFO] [1797510441.684238702] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.503 sec=1797510441
+PLAA_TIMING result=sent frame=96 wall_s=1797510441.685385 odom_s=1797510441.658452 odom_age_ms=26.9 prep_ms=0.0 route_ms=19.5 final_ms=2.2 conversion_ms=2.7 send_ms=0.9 total_ms=26.0 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.255 ego_x=250.075 ego_y=-1.960
+[INFO] [1797510441.685822270] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=172 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510441 nanosec=658451795
+PLAA_TIMING result=skipped frame=97 wall_s=1797510441.707569 odom_s=1797510441.683444 odom_age_ms=24.1 prep_ms=0.0 route_ms=19.6 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=22.1 smoother_ms=1.4 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=11 qp_iter=11 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.268 ego_x=250.082 ego_y=-1.960
+[INFO] [1797510441.708738550] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.089, -1.960) sec=1797510441
+[INFO] [1797510441.709091392] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.513 sec=1797510441
+PLAA_TIMING result=skipped frame=98 wall_s=1797510441.730596 odom_s=1797510441.708398 odom_age_ms=22.2 prep_ms=0.0 route_ms=18.9 final_ms=2.1 conversion_ms=0.1 send_ms=0.0 total_ms=21.3 smoother_ms=1.2 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.280 ego_x=250.089 ego_y=-1.960
+[INFO] [1797510441.733748960] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.096, -1.960) sec=1797510441
+[INFO] [1797510441.734136722] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.527 sec=1797510441
+[INFO] [1797510441.736759296] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510441.737247978] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510441.737597580] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510441.742824968] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=99 wall_s=1797510441.756940 odom_s=1797510441.733414 odom_age_ms=23.5 prep_ms=0.0 route_ms=20.1 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=22.6 smoother_ms=1.3 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.293 ego_x=250.096 ego_y=-1.960
+[INFO] [1797510441.758722450] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.103, -1.960) sec=1797510441
+[INFO] [1797510441.759141613] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.543 sec=1797510441
+PLAA_TIMING result=skipped frame=100 wall_s=1797510441.781016 odom_s=1797510441.758412 odom_age_ms=22.6 prep_ms=0.0 route_ms=19.4 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=21.8 smoother_ms=1.3 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.307 ego_x=250.103 ego_y=-1.960
+[INFO] [1797510441.783787861] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.111, -1.960) sec=1797510441
+[INFO] [1797510441.784217823] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.558 sec=1797510441
+[INFO] [1797510441.808793632] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.119, -1.960) sec=1797510441
+[INFO] [1797510441.809211314] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.571 sec=1797510441
+PLAA_TIMING result=sent frame=101 wall_s=1797510441.814245 odom_s=1797510441.783445 odom_age_ms=30.8 prep_ms=0.0 route_ms=23.4 final_ms=2.2 conversion_ms=2.9 send_ms=0.9 total_ms=30.0 smoother_ms=1.2 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.321 ego_x=250.111 ego_y=-1.960
+[INFO] [1797510441.814656782] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=172 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510441 nanosec=783445119
+[INFO] [1797510441.833889923] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.128, -1.960) sec=1797510441
+[INFO] [1797510441.834251445] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.581 sec=1797510441
+PLAA_TIMING result=skipped frame=102 wall_s=1797510441.836197 odom_s=1797510441.808434 odom_age_ms=27.8 prep_ms=0.0 route_ms=19.4 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=21.9 smoother_ms=1.3 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.335 ego_x=250.119 ego_y=-1.960
+[INFO] [1797510441.837743583] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510441.838205745] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510441.838547627] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510441.842770569] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=103 wall_s=1797510441.856315 odom_s=1797510441.833504 odom_age_ms=22.8 prep_ms=0.0 route_ms=17.6 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=20.1 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=11 qp_iter=11 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.349 ego_x=250.128 ego_y=-1.960
+[INFO] [1797510441.858829853] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.137, -1.960) sec=1797510441
+[INFO] [1797510441.859265855] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.593 sec=1797510441
+PLAA_TIMING result=skipped frame=104 wall_s=1797510441.881896 odom_s=1797510441.858440 odom_age_ms=23.5 prep_ms=0.0 route_ms=20.0 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=22.4 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=11 qp_iter=11 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.364 ego_x=250.137 ego_y=-1.960
+[INFO] [1797510441.883770463] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.146, -1.960) sec=1797510441
+[INFO] [1797510441.884244345] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.609 sec=1797510441
+PLAA_TIMING result=skipped frame=105 wall_s=1797510441.906582 odom_s=1797510441.883433 odom_age_ms=23.1 prep_ms=0.0 route_ms=19.3 final_ms=2.7 conversion_ms=0.1 send_ms=0.0 total_ms=22.2 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=11 qp_iter=11 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.379 ego_x=250.146 ego_y=-1.960
+[INFO] [1797510441.908796553] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.156, -1.960) sec=1797510441
+[INFO] [1797510441.909108275] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.625 sec=1797510441
+[INFO] [1797510441.933815604] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.166, -1.960) sec=1797510441
+[INFO] [1797510441.934237566] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.638 sec=1797510441
+PLAA_TIMING result=sent frame=106 wall_s=1797510441.935588 odom_s=1797510441.908429 odom_age_ms=27.2 prep_ms=0.0 route_ms=19.3 final_ms=2.4 conversion_ms=2.9 send_ms=1.0 total_ms=26.2 smoother_ms=1.4 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.394 ego_x=250.156 ego_y=-1.960
+[INFO] [1797510441.935923495] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=173 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510441 nanosec=908428668
+[INFO] [1797510441.936787899] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510441.937328582] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510441.937701184] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510441.942789851] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=107 wall_s=1797510441.957714 odom_s=1797510441.933443 odom_age_ms=24.3 prep_ms=0.0 route_ms=19.3 final_ms=2.6 conversion_ms=0.1 send_ms=0.0 total_ms=22.1 smoother_ms=1.5 qp_first_ms=1.2 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.410 ego_x=250.166 ego_y=-1.960
+[INFO] [1797510441.958792014] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.176, -1.960) sec=1797510441
+[INFO] [1797510441.959219297] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.652 sec=1797510441
+PLAA_TIMING result=skipped frame=108 wall_s=1797510441.980671 odom_s=1797510441.958441 odom_age_ms=22.2 prep_ms=0.0 route_ms=18.7 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=21.3 smoother_ms=1.4 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.426 ego_x=250.176 ego_y=-1.960
+[INFO] [1797510441.983752265] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.187, -1.960) sec=1797510441
+[INFO] [1797510441.984184187] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.663 sec=1797510441
+[INFO] [1797510442.008783795] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.198, -1.960) sec=1797510442
+[INFO] [1797510442.009190797] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.674 sec=1797510442
+PLAA_TIMING result=skipped frame=109 wall_s=1797510442.009504 odom_s=1797510441.983408 odom_age_ms=26.1 prep_ms=0.0 route_ms=22.2 final_ms=2.7 conversion_ms=0.1 send_ms=0.0 total_ms=25.1 smoother_ms=1.6 qp_first_ms=1.2 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.443 ego_x=250.187 ego_y=-1.960
+PLAA_TIMING result=skipped frame=110 wall_s=1797510442.029743 odom_s=1797510442.008428 odom_age_ms=21.3 prep_ms=0.0 route_ms=17.7 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=20.2 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=11 qp_iter=11 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.459 ego_x=250.198 ego_y=-1.960
+[INFO] [1797510442.033784286] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.210, -1.960) sec=1797510442
+[INFO] [1797510442.034154687] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.690 sec=1797510442
+[INFO] [1797510442.037893187] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510442.038369029] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510442.038695951] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510442.042732852] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510442.058822656] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.222, -1.960) sec=1797510442
+[INFO] [1797510442.059300619] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.703 sec=1797510442
+PLAA_TIMING result=sent frame=111 wall_s=1797510442.065416 odom_s=1797510442.033429 odom_age_ms=32.0 prep_ms=0.0 route_ms=24.2 final_ms=2.4 conversion_ms=2.8 send_ms=0.9 total_ms=30.9 smoother_ms=1.4 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=13 qp_iter=13 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.476 ego_x=250.210 ego_y=-1.960
+[INFO] [1797510442.065764652] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=173 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510442 nanosec=33428668
+[INFO] [1797510442.083846227] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.235, -1.960) sec=1797510442
+[INFO] [1797510442.084220549] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.716 sec=1797510442
+PLAA_TIMING result=skipped frame=112 wall_s=1797510442.087570 odom_s=1797510442.058442 odom_age_ms=29.1 prep_ms=0.0 route_ms=19.3 final_ms=2.6 conversion_ms=0.1 send_ms=0.0 total_ms=22.1 smoother_ms=1.5 qp_first_ms=1.2 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.494 ego_x=250.222 ego_y=-1.960
+PLAA_TIMING result=skipped frame=113 wall_s=1797510442.108260 odom_s=1797510442.083435 odom_age_ms=24.8 prep_ms=0.0 route_ms=18.0 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=20.6 smoother_ms=1.5 qp_first_ms=1.2 qp_retry_ms=0.0 qp_first_iter=14 qp_iter=14 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.512 ego_x=250.235 ego_y=-1.960
+[INFO] [1797510442.108912278] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.248, -1.960) sec=1797510442
+[INFO] [1797510442.109399760] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.729 sec=1797510442
+[INFO] [1797510442.111018249] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+PLAA_TIMING result=skipped frame=114 wall_s=1797510442.131037 odom_s=1797510442.108526 odom_age_ms=22.5 prep_ms=0.0 route_ms=18.4 final_ms=2.9 conversion_ms=0.1 send_ms=0.0 total_ms=21.5 smoother_ms=1.8 qp_first_ms=1.5 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.530 ego_x=250.248 ego_y=-1.960
+[INFO] [1797510442.133773247] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.261, -1.960) sec=1797510442
+[INFO] [1797510442.134158889] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.739 sec=1797510442
+[INFO] [1797510442.136753143] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510442.137234785] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510442.137634227] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510442.142775894] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510442.158935099] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.275, -1.960) sec=1797510442
+PLAA_TIMING result=skipped frame=115 wall_s=1797510442.159253 odom_s=1797510442.133450 odom_age_ms=25.8 prep_ms=0.0 route_ms=18.4 final_ms=3.0 conversion_ms=2.9 send_ms=0.0 total_ms=24.9 smoother_ms=1.9 qp_first_ms=1.5 qp_retry_ms=0.0 qp_first_iter=16 qp_iter=16 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.548 ego_x=250.261 ego_y=-1.960
+[INFO] [1797510442.159410981] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.750 sec=1797510442
+PLAA_TIMING result=sent frame=116 wall_s=1797510442.183102 odom_s=1797510442.158468 odom_age_ms=24.6 prep_ms=0.0 route_ms=19.5 final_ms=2.8 conversion_ms=0.1 send_ms=1.1 total_ms=23.5 smoother_ms=1.7 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=15 qp_iter=15 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.567 ego_x=250.275 ego_y=-1.960
+[INFO] [1797510442.183497827] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=174 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510442 nanosec=158467531
+[INFO] [1797510442.184345591] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.290, -1.960) sec=1797510442
+[INFO] [1797510442.184425432] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.764 sec=1797510442
+PLAA_TIMING result=skipped frame=117 wall_s=1797510442.206581 odom_s=1797510442.183451 odom_age_ms=23.1 prep_ms=0.0 route_ms=18.4 final_ms=3.1 conversion_ms=0.1 send_ms=0.0 total_ms=21.6 smoother_ms=2.1 qp_first_ms=1.7 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.586 ego_x=250.290 ego_y=-1.960
+[INFO] [1797510442.208878039] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.305, -1.960) sec=1797510442
+[INFO] [1797510442.209257641] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.776 sec=1797510442
+PLAA_TIMING result=skipped frame=118 wall_s=1797510442.232939 odom_s=1797510442.208465 odom_age_ms=24.5 prep_ms=0.0 route_ms=20.0 final_ms=3.2 conversion_ms=0.1 send_ms=0.0 total_ms=23.4 smoother_ms=2.3 qp_first_ms=1.9 qp_retry_ms=0.0 qp_first_iter=25 qp_iter=25 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.605 ego_x=250.305 ego_y=-1.960
+[INFO] [1797510442.233828089] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.320, -1.960) sec=1797510442
+[INFO] [1797510442.234203011] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.789 sec=1797510442
+[INFO] [1797510442.237751430] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510442.238294513] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510442.238582714] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510442.242790496] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=119 wall_s=1797510442.255935 odom_s=1797510442.233441 odom_age_ms=22.5 prep_ms=0.0 route_ms=18.2 final_ms=3.1 conversion_ms=0.1 send_ms=0.0 total_ms=21.6 smoother_ms=2.1 qp_first_ms=1.8 qp_retry_ms=0.0 qp_first_iter=20 qp_iter=20 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.624 ego_x=250.320 ego_y=-1.960
+[INFO] [1797510442.258805820] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.336, -1.960) sec=1797510442
+[INFO] [1797510442.259165581] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.801 sec=1797510442
+[INFO] [1797510442.283818190] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.352, -1.960) sec=1797510442
+[INFO] [1797510442.284199432] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.810 sec=1797510442
+PLAA_TIMING result=skipped frame=120 wall_s=1797510442.287133 odom_s=1797510442.258413 odom_age_ms=28.7 prep_ms=0.0 route_ms=21.0 final_ms=3.3 conversion_ms=2.8 send_ms=0.0 total_ms=27.7 smoother_ms=2.2 qp_first_ms=1.7 qp_retry_ms=0.0 qp_first_iter=22 qp_iter=22 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.644 ego_x=250.336 ego_y=-1.960
+[INFO] [1797510442.296675657] [servicecreator.ap]: [ROUTE] 경로 본문 수신: segments=3
+[INFO] [1797510442.308822641] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.369, -1.960) sec=1797510442
+[INFO] [1797510442.309309883] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.820 sec=1797510442
+PLAA_TIMING result=sent frame=121 wall_s=1797510442.313297 odom_s=1797510442.283430 odom_age_ms=29.9 prep_ms=0.0 route_ms=21.2 final_ms=3.7 conversion_ms=0.1 send_ms=1.0 total_ms=26.1 smoother_ms=2.4 qp_first_ms=1.9 qp_retry_ms=0.0 qp_first_iter=22 qp_iter=22 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.664 ego_x=250.352 ego_y=-1.960
+[INFO] [1797510442.313654426] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=175 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510442 nanosec=283430099
+[INFO] [1797510442.333747371] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.386, -1.960) sec=1797510442
+[INFO] [1797510442.334069532] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.823 sec=1797510442
+PLAA_TIMING result=skipped frame=122 wall_s=1797510442.336620 odom_s=1797510442.308440 odom_age_ms=28.2 prep_ms=0.0 route_ms=19.9 final_ms=3.1 conversion_ms=0.1 send_ms=0.0 total_ms=23.2 smoother_ms=2.1 qp_first_ms=1.8 qp_retry_ms=0.0 qp_first_iter=22 qp_iter=22 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.685 ego_x=250.369 ego_y=-1.960
+[INFO] [1797510442.336753186] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510442.337214149] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510442.337569231] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510442.342769898] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=123 wall_s=1797510442.357943 odom_s=1797510442.333434 odom_age_ms=24.5 prep_ms=0.0 route_ms=18.0 final_ms=3.1 conversion_ms=0.1 send_ms=0.0 total_ms=21.3 smoother_ms=2.1 qp_first_ms=1.8 qp_retry_ms=0.0 qp_first_iter=24 qp_iter=24 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.705 ego_x=250.386 ego_y=-1.960
+[INFO] [1797510442.358976022] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.404, -1.960) sec=1797510442
+[INFO] [1797510442.359412864] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.827 sec=1797510442
+[INFO] [1797510442.383773272] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.423, -1.960) sec=1797510442
+[INFO] [1797510442.384152914] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.832 sec=1797510442
+PLAA_TIMING result=skipped frame=124 wall_s=1797510442.384973 odom_s=1797510442.358515 odom_age_ms=26.5 prep_ms=0.0 route_ms=18.7 final_ms=3.1 conversion_ms=2.8 send_ms=0.0 total_ms=25.4 smoother_ms=2.1 qp_first_ms=1.7 qp_retry_ms=0.0 qp_first_iter=23 qp_iter=23 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.726 ego_x=250.404 ego_y=-1.960
+PLAA_TIMING result=skipped frame=125 wall_s=1797510442.407641 odom_s=1797510442.383425 odom_age_ms=24.2 prep_ms=0.0 route_ms=18.9 final_ms=3.3 conversion_ms=0.1 send_ms=0.0 total_ms=22.4 smoother_ms=2.2 qp_first_ms=1.9 qp_retry_ms=0.0 qp_first_iter=23 qp_iter=23 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.747 ego_x=250.423 ego_y=-1.960
+[INFO] [1797510442.408805042] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.442, -1.960) sec=1797510442
+[INFO] [1797510442.409246844] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.837 sec=1797510442
+PLAA_TIMING result=sent frame=126 wall_s=1797510442.433025 odom_s=1797510442.408442 odom_age_ms=24.6 prep_ms=0.0 route_ms=19.2 final_ms=3.2 conversion_ms=0.1 send_ms=1.1 total_ms=23.6 smoother_ms=2.1 qp_first_ms=1.8 qp_retry_ms=0.0 qp_first_iter=22 qp_iter=22 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.768 ego_x=250.442 ego_y=-1.960
+[INFO] [1797510442.433379330] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=175 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510442 nanosec=408441781
+[INFO] [1797510442.434201655] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.461, -1.960) sec=1797510442
+[INFO] [1797510442.434261415] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.841 sec=1797510442
+[INFO] [1797510442.437882154] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510442.438353716] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510442.438723478] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510442.442769339] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=127 wall_s=1797510442.457044 odom_s=1797510442.433466 odom_age_ms=23.6 prep_ms=0.0 route_ms=18.6 final_ms=3.4 conversion_ms=0.1 send_ms=0.0 total_ms=22.3 smoother_ms=2.4 qp_first_ms=2.0 qp_retry_ms=0.0 qp_first_iter=23 qp_iter=23 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.789 ego_x=250.461 ego_y=-1.960
+[INFO] [1797510442.458814943] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.481, -1.960) sec=1797510442
+[INFO] [1797510442.459275225] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.815 sec=1797510442
+PLAA_TIMING result=skipped frame=128 wall_s=1797510442.482611 odom_s=1797510442.458426 odom_age_ms=24.2 prep_ms=0.0 route_ms=19.9 final_ms=3.1 conversion_ms=0.1 send_ms=0.0 total_ms=23.2 smoother_ms=2.1 qp_first_ms=1.7 qp_retry_ms=0.0 qp_first_iter=25 qp_iter=25 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.809 ego_x=250.481 ego_y=-1.960
+[INFO] [1797510442.483781193] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.501, -1.960) sec=1797510442
+[INFO] [1797510442.484196356] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.791 sec=1797510442
+[INFO] [1797510442.508868284] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.523, -1.960) sec=1797510442
+[INFO] [1797510442.509279206] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.773 sec=1797510442
+PLAA_TIMING result=skipped frame=129 wall_s=1797510442.509620 odom_s=1797510442.483429 odom_age_ms=26.2 prep_ms=0.0 route_ms=18.5 final_ms=3.3 conversion_ms=2.9 send_ms=0.0 total_ms=25.3 smoother_ms=2.2 qp_first_ms=1.9 qp_retry_ms=0.0 qp_first_iter=23 qp_iter=23 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.829 ego_x=250.501 ego_y=-1.960
+PLAA_TIMING result=skipped frame=130 wall_s=1797510442.532417 odom_s=1797510442.508474 odom_age_ms=23.9 prep_ms=0.0 route_ms=19.3 final_ms=3.1 conversion_ms=0.1 send_ms=0.0 total_ms=22.5 smoother_ms=2.0 qp_first_ms=1.7 qp_retry_ms=0.0 qp_first_iter=23 qp_iter=23 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.849 ego_x=250.523 ego_y=-1.960
+[INFO] [1797510442.533790854] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.544, -1.960) sec=1797510442
+[INFO] [1797510442.534168416] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.758 sec=1797510442
+[INFO] [1797510442.536760790] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510442.537215032] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510442.537544354] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510442.542811221] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=sent frame=131 wall_s=1797510442.556699 odom_s=1797510442.533433 odom_age_ms=23.3 prep_ms=0.0 route_ms=17.9 final_ms=3.3 conversion_ms=0.1 send_ms=1.0 total_ms=22.3 smoother_ms=2.3 qp_first_ms=1.9 qp_retry_ms=0.0 qp_first_iter=24 qp_iter=24 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.868 ego_x=250.544 ego_y=-1.960
+[INFO] [1797510442.558527063] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=176 first=(245.043, -1.949, 0.000) v=0.250 sec=1797510442 nanosec=533433437
+[INFO] [1797510442.558891425] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.566, -1.960) sec=1797510442
+[INFO] [1797510442.559840550] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.760 sec=1797510442
+PLAA_TIMING result=skipped frame=132 wall_s=1797510442.581876 odom_s=1797510442.558437 odom_age_ms=23.4 prep_ms=0.0 route_ms=19.0 final_ms=3.0 conversion_ms=0.1 send_ms=0.0 total_ms=22.2 smoother_ms=2.0 qp_first_ms=1.6 qp_retry_ms=0.0 qp_first_iter=23 qp_iter=23 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.887 ego_x=250.566 ego_y=-1.960
+[INFO] [1797510442.583778595] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.588, -1.960) sec=1797510442
+[INFO] [1797510442.584179397] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.762 sec=1797510442
+[INFO] [1797510442.608843526] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.611, -1.960) sec=1797510442
+[INFO] [1797510442.609278368] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.777 sec=1797510442
+PLAA_TIMING result=skipped frame=133 wall_s=1797510442.610059 odom_s=1797510442.583433 odom_age_ms=26.6 prep_ms=0.0 route_ms=19.3 final_ms=3.0 conversion_ms=2.8 send_ms=0.0 total_ms=25.7 smoother_ms=2.1 qp_first_ms=1.8 qp_retry_ms=0.0 qp_first_iter=25 qp_iter=25 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.906 ego_x=250.588 ego_y=-1.960
+[INFO] [1797510442.611151938] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+PLAA_TIMING result=skipped frame=134 wall_s=1797510442.633834 odom_s=1797510442.608453 odom_age_ms=25.4 prep_ms=0.0 route_ms=20.0 final_ms=3.3 conversion_ms=0.1 send_ms=0.0 total_ms=23.5 smoother_ms=2.1 qp_first_ms=1.6 qp_retry_ms=0.0 qp_first_iter=24 qp_iter=24 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.925 ego_x=250.611 ego_y=-1.960
+[INFO] [1797510442.633856976] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.635, -1.960) sec=1797510442
+[INFO] [1797510442.634325699] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.793 sec=1797510442
+[INFO] [1797510442.637796637] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510442.638286479] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510442.638603041] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510442.642811863] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=135 wall_s=1797510442.657929 odom_s=1797510442.633480 odom_age_ms=24.4 prep_ms=0.0 route_ms=20.2 final_ms=3.1 conversion_ms=0.1 send_ms=0.0 total_ms=23.5 smoother_ms=2.0 qp_first_ms=1.7 qp_retry_ms=0.0 qp_first_iter=24 qp_iter=24 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.945 ego_x=250.635 ego_y=-1.960
+[INFO] [1797510442.658740266] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.658, -1.960) sec=1797510442
+[INFO] [1797510442.659177428] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.807 sec=1797510442
+PLAA_TIMING result=sent frame=136 wall_s=1797510442.682656 odom_s=1797510442.658420 odom_age_ms=24.2 prep_ms=0.0 route_ms=19.0 final_ms=3.1 conversion_ms=0.1 send_ms=1.0 total_ms=23.2 smoother_ms=2.0 qp_first_ms=1.7 qp_retry_ms=0.0 qp_first_iter=26 qp_iter=26 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.965 ego_x=250.658 ego_y=-1.960
+[INFO] [1797510442.683053673] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=173 first=(245.543, -1.949, 0.000) v=0.250 sec=1797510442 nanosec=658420324
+[INFO] [1797510442.683823477] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.683, -1.960) sec=1797510442
+[INFO] [1797510442.684090998] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.817 sec=1797510442
+PLAA_TIMING result=skipped frame=137 wall_s=1797510442.707274 odom_s=1797510442.683401 odom_age_ms=23.9 prep_ms=0.0 route_ms=19.8 final_ms=2.9 conversion_ms=0.1 send_ms=0.0 total_ms=22.9 smoother_ms=2.0 qp_first_ms=1.7 qp_retry_ms=0.0 qp_first_iter=25 qp_iter=25 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=0.985 ego_x=250.683 ego_y=-1.960
+[INFO] [1797510442.708766367] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.708, -1.960) sec=1797510442
+[INFO] [1797510442.709167209] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.826 sec=1797510442
+[INFO] [1797510442.733855418] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.733, -1.960) sec=1797510442
+[INFO] [1797510442.734166020] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.833 sec=1797510442
+PLAA_TIMING result=skipped frame=138 wall_s=1797510442.735338 odom_s=1797510442.708426 odom_age_ms=26.9 prep_ms=0.0 route_ms=19.4 final_ms=3.1 conversion_ms=2.8 send_ms=0.0 total_ms=26.0 smoother_ms=2.0 qp_first_ms=1.7 qp_retry_ms=0.0 qp_first_iter=21 qp_iter=21 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.006 ego_x=250.708 ego_y=-1.960
+[INFO] [1797510442.736767953] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510442.737316916] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510442.737615078] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510442.742777025] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=139 wall_s=1797510442.757369 odom_s=1797510442.733436 odom_age_ms=23.9 prep_ms=0.0 route_ms=18.9 final_ms=3.0 conversion_ms=0.1 send_ms=0.0 total_ms=22.0 smoother_ms=1.9 qp_first_ms=1.6 qp_retry_ms=0.0 qp_first_iter=22 qp_iter=22 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.027 ego_x=250.733 ego_y=-1.960
+[INFO] [1797510442.758797228] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.759, -1.960) sec=1797510442
+[INFO] [1797510442.759237590] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.839 sec=1797510442
+[INFO] [1797510442.783759718] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.785, -1.960) sec=1797510442
+[INFO] [1797510442.784141160] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.847 sec=1797510442
+PLAA_TIMING result=skipped frame=140 wall_s=1797510442.784172 odom_s=1797510442.758422 odom_age_ms=25.7 prep_ms=0.0 route_ms=21.6 final_ms=2.9 conversion_ms=0.1 send_ms=0.0 total_ms=24.7 smoother_ms=1.9 qp_first_ms=1.6 qp_retry_ms=0.0 qp_first_iter=25 qp_iter=25 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.047 ego_x=250.759 ego_y=-1.960
+PLAA_TIMING result=sent frame=141 wall_s=1797510442.805970 odom_s=1797510442.783409 odom_age_ms=22.6 prep_ms=0.0 route_ms=17.7 final_ms=2.8 conversion_ms=0.1 send_ms=1.0 total_ms=21.6 smoother_ms=1.8 qp_first_ms=1.5 qp_retry_ms=0.0 qp_first_iter=22 qp_iter=22 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.068 ego_x=250.785 ego_y=-1.960
+[INFO] [1797510442.806328276] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=174 first=(245.543, -1.949, 0.000) v=0.250 sec=1797510442 nanosec=783408880
+[INFO] [1797510442.808753129] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.812, -1.960) sec=1797510442
+[INFO] [1797510442.809135731] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.834 sec=1797510442
+PLAA_TIMING result=skipped frame=142 wall_s=1797510442.832256 odom_s=1797510442.808411 odom_age_ms=23.8 prep_ms=0.0 route_ms=20.2 final_ms=2.5 conversion_ms=0.1 send_ms=0.0 total_ms=22.9 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=14 qp_iter=14 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.089 ego_x=250.812 ego_y=-1.960
+[INFO] [1797510442.833777459] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.840, -1.960) sec=1797510442
+[INFO] [1797510442.834178421] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.822 sec=1797510442
+[INFO] [1797510442.837798360] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510442.838361083] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510442.838691125] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510442.842752866] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510442.858874870] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.868, -1.960) sec=1797510442
+[INFO] [1797510442.859256072] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.810 sec=1797510442
+PLAA_TIMING result=skipped frame=143 wall_s=1797510442.860358 odom_s=1797510442.833434 odom_age_ms=26.9 prep_ms=0.0 route_ms=18.0 final_ms=2.5 conversion_ms=4.8 send_ms=0.0 total_ms=26.0 smoother_ms=1.5 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=13 qp_iter=13 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.110 ego_x=250.840 ego_y=-1.960
+[INFO] [1797510442.883744000] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.896, -1.960) sec=1797510442
+[INFO] [1797510442.884144402] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.801 sec=1797510442
+PLAA_TIMING result=skipped frame=144 wall_s=1797510442.886812 odom_s=1797510442.858448 odom_age_ms=28.4 prep_ms=0.0 route_ms=23.8 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=26.2 smoother_ms=1.3 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.131 ego_x=250.868 ego_y=-1.960
+PLAA_TIMING result=skipped frame=145 wall_s=1797510442.906671 odom_s=1797510442.883418 odom_age_ms=23.3 prep_ms=0.0 route_ms=17.4 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=19.8 smoother_ms=1.3 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.151 ego_x=250.896 ego_y=-1.960
+[INFO] [1797510442.908809891] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.925, -1.960) sec=1797510442
+[INFO] [1797510442.909165973] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.792 sec=1797510442
+PLAA_TIMING result=sent frame=146 wall_s=1797510442.932077 odom_s=1797510442.908420 odom_age_ms=23.7 prep_ms=0.0 route_ms=18.3 final_ms=3.1 conversion_ms=0.1 send_ms=1.1 total_ms=22.7 smoother_ms=2.0 qp_first_ms=1.6 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.171 ego_x=250.925 ego_y=-1.960
+[INFO] [1797510442.932445694] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=174 first=(245.543, -1.949, 0.000) v=0.250 sec=1797510442 nanosec=908420324
+[INFO] [1797510442.933670661] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.955, -1.960) sec=1797510442
+[INFO] [1797510442.934094903] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.798 sec=1797510442
+[INFO] [1797510442.936783917] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510442.937271719] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510442.937643481] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510442.942763788] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510442.958732871] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(250.985, -1.960) sec=1797510442
+[INFO] [1797510442.959114033] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.810 sec=1797510442
+PLAA_TIMING result=skipped frame=147 wall_s=1797510442.962781 odom_s=1797510442.933372 odom_age_ms=29.4 prep_ms=0.0 route_ms=25.7 final_ms=2.7 conversion_ms=0.1 send_ms=0.0 total_ms=28.6 smoother_ms=1.8 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.190 ego_x=250.955 ego_y=-1.960
+[INFO] [1797510442.983740602] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.015, -1.960) sec=1797510442
+[INFO] [1797510442.984094484] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.820 sec=1797510442
+PLAA_TIMING result=skipped frame=148 wall_s=1797510442.986799 odom_s=1797510442.958421 odom_age_ms=28.4 prep_ms=0.0 route_ms=17.6 final_ms=2.8 conversion_ms=3.0 send_ms=0.0 total_ms=23.9 smoother_ms=1.9 qp_first_ms=1.5 qp_retry_ms=0.0 qp_first_iter=22 qp_iter=22 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.211 ego_x=250.985 ego_y=-1.960
+[INFO] [1797510443.008885893] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.047, -1.960) sec=1797510443
+[INFO] [1797510443.009252895] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.828 sec=1797510443
+PLAA_TIMING result=skipped frame=149 wall_s=1797510443.016827 odom_s=1797510442.983392 odom_age_ms=33.4 prep_ms=0.0 route_ms=26.8 final_ms=2.9 conversion_ms=0.1 send_ms=0.0 total_ms=29.9 smoother_ms=2.0 qp_first_ms=1.6 qp_retry_ms=0.0 qp_first_iter=26 qp_iter=26 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.231 ego_x=251.015 ego_y=-1.960
+[INFO] [1797510443.033746423] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.078, -1.960) sec=1797510443
+[INFO] [1797510443.034110425] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.835 sec=1797510443
+PLAA_TIMING result=skipped frame=150 wall_s=1797510443.037421 odom_s=1797510443.008477 odom_age_ms=28.9 prep_ms=0.0 route_ms=17.5 final_ms=2.8 conversion_ms=0.1 send_ms=0.0 total_ms=20.5 smoother_ms=1.9 qp_first_ms=1.5 qp_retry_ms=0.0 qp_first_iter=23 qp_iter=23 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.252 ego_x=251.047 ego_y=-1.960
+[INFO] [1797510443.037829084] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510443.038283366] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510443.038639488] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510443.042935991] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510443.058872314] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.110, -1.959) sec=1797510443
+PLAA_TIMING result=sent frame=151 wall_s=1797510443.058902 odom_s=1797510443.033415 odom_age_ms=25.5 prep_ms=0.0 route_ms=17.5 final_ms=2.6 conversion_ms=0.1 send_ms=1.0 total_ms=21.4 smoother_ms=1.7 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.272 ego_x=251.078 ego_y=-1.960
+[INFO] [1797510443.059287756] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=170 first=(246.043, -1.949, 0.000) v=0.250 sec=1797510443 nanosec=33415317
+[INFO] [1797510443.059376396] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.840 sec=1797510443
+[INFO] [1797510443.083879924] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.143, -1.959) sec=1797510443
+PLAA_TIMING result=skipped frame=152 wall_s=1797510443.083952 odom_s=1797510443.058493 odom_age_ms=25.5 prep_ms=0.0 route_ms=18.3 final_ms=2.9 conversion_ms=2.7 send_ms=0.0 total_ms=24.6 smoother_ms=1.8 qp_first_ms=1.5 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.293 ego_x=251.110 ego_y=-1.959
+[INFO] [1797510443.084356407] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.844 sec=1797510443
+[INFO] [1797510443.108814134] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.176, -1.959) sec=1797510443
+[INFO] [1797510443.109171176] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.848 sec=1797510443
+PLAA_TIMING result=skipped frame=153 wall_s=1797510443.112044 odom_s=1797510443.083437 odom_age_ms=28.6 prep_ms=0.0 route_ms=24.4 final_ms=2.9 conversion_ms=0.1 send_ms=0.0 total_ms=27.5 smoother_ms=1.8 qp_first_ms=1.5 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.314 ego_x=251.143 ego_y=-1.959
+[INFO] [1797510443.112514474] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+PLAA_TIMING result=skipped frame=154 wall_s=1797510443.132504 odom_s=1797510443.108430 odom_age_ms=24.1 prep_ms=0.0 route_ms=17.6 final_ms=2.6 conversion_ms=0.1 send_ms=0.0 total_ms=20.4 smoother_ms=1.7 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.335 ego_x=251.176 ego_y=-1.959
+[INFO] [1797510443.133780545] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.210, -1.959) sec=1797510443
+[INFO] [1797510443.134145506] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.852 sec=1797510443
+[INFO] [1797510443.136819200] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510443.137250683] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510443.137612645] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510443.142762151] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=155 wall_s=1797510443.156328 odom_s=1797510443.133426 odom_age_ms=22.9 prep_ms=0.0 route_ms=19.1 final_ms=2.7 conversion_ms=0.1 send_ms=0.0 total_ms=22.0 smoother_ms=1.8 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.357 ego_x=251.210 ego_y=-1.959
+[INFO] [1797510443.158729395] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.244, -1.959) sec=1797510443
+[INFO] [1797510443.159140877] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.854 sec=1797510443
+PLAA_TIMING result=sent frame=156 wall_s=1797510443.183233 odom_s=1797510443.158418 odom_age_ms=24.8 prep_ms=0.0 route_ms=19.1 final_ms=3.6 conversion_ms=0.1 send_ms=1.1 total_ms=24.0 smoother_ms=2.3 qp_first_ms=1.7 qp_retry_ms=0.0 qp_first_iter=20 qp_iter=20 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.378 ego_x=251.244 ego_y=-1.959
+[INFO] [1797510443.183624885] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=170 first=(246.043, -1.949, 0.000) v=0.250 sec=1797510443 nanosec=158418178
+[INFO] [1797510443.184491289] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.278, -1.959) sec=1797510443
+[INFO] [1797510443.184582330] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.857 sec=1797510443
+[INFO] [1797510443.208848656] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.314, -1.959) sec=1797510443
+[INFO] [1797510443.209314979] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.856 sec=1797510443
+PLAA_TIMING result=skipped frame=157 wall_s=1797510443.213020 odom_s=1797510443.183442 odom_age_ms=29.6 prep_ms=0.0 route_ms=21.6 final_ms=3.1 conversion_ms=2.6 send_ms=0.0 total_ms=28.0 smoother_ms=2.0 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.399 ego_x=251.278 ego_y=-1.959
+[INFO] [1797510443.233907627] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.350, -1.959) sec=1797510443
+[INFO] [1797510443.234277709] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.857 sec=1797510443
+PLAA_TIMING result=skipped frame=158 wall_s=1797510443.237403 odom_s=1797510443.208452 odom_age_ms=29.0 prep_ms=0.0 route_ms=21.1 final_ms=3.0 conversion_ms=0.1 send_ms=0.0 total_ms=24.3 smoother_ms=1.9 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.421 ego_x=251.314 ego_y=-1.959
+[INFO] [1797510443.237745967] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510443.238208089] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510443.238631172] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510443.242814993] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510443.258900597] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.386, -1.959) sec=1797510443
+[INFO] [1797510443.259304079] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.857 sec=1797510443
+PLAA_TIMING result=skipped frame=159 wall_s=1797510443.260515 odom_s=1797510443.233489 odom_age_ms=27.0 prep_ms=0.0 route_ms=19.9 final_ms=3.0 conversion_ms=0.1 send_ms=0.0 total_ms=23.0 smoother_ms=1.9 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.442 ego_x=251.350 ego_y=-1.959
+PLAA_TIMING result=skipped frame=160 wall_s=1797510443.282472 odom_s=1797510443.258477 odom_age_ms=24.0 prep_ms=0.0 route_ms=19.2 final_ms=2.6 conversion_ms=0.1 send_ms=0.0 total_ms=21.9 smoother_ms=1.6 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.464 ego_x=251.386 ego_y=-1.959
+[INFO] [1797510443.283870688] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.423, -1.959) sec=1797510443
+[INFO] [1797510443.284287490] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.858 sec=1797510443
+[INFO] [1797510443.298066642] [servicecreator.ap]: [ROUTE] 경로 본문 수신: segments=3
+[INFO] [1797510443.308848018] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.460, -1.959) sec=1797510443
+[INFO] [1797510443.309238900] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.858 sec=1797510443
+PLAA_TIMING result=sent frame=161 wall_s=1797510443.311031 odom_s=1797510443.283478 odom_age_ms=27.6 prep_ms=0.0 route_ms=19.5 final_ms=2.7 conversion_ms=2.9 send_ms=1.0 total_ms=26.6 smoother_ms=1.7 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.485 ego_x=251.423 ego_y=-1.959
+[INFO] [1797510443.311325791] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=171 first=(246.043, -1.949, 0.000) v=0.250 sec=1797510443 nanosec=283477783
+PLAA_TIMING result=skipped frame=162 wall_s=1797510443.333461 odom_s=1797510443.308444 odom_age_ms=25.0 prep_ms=0.0 route_ms=19.3 final_ms=2.8 conversion_ms=0.1 send_ms=0.0 total_ms=22.3 smoother_ms=1.8 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.507 ego_x=251.460 ego_y=-1.959
+[INFO] [1797510443.333902349] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.498, -1.959) sec=1797510443
+[INFO] [1797510443.334239350] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.858 sec=1797510443
+[INFO] [1797510443.336743244] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510443.337185966] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510443.337507608] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510443.342786555] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=163 wall_s=1797510443.357115 odom_s=1797510443.333467 odom_age_ms=23.6 prep_ms=0.0 route_ms=19.3 final_ms=3.1 conversion_ms=0.1 send_ms=0.0 total_ms=22.6 smoother_ms=2.0 qp_first_ms=1.5 qp_retry_ms=0.0 qp_first_iter=20 qp_iter=20 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.528 ego_x=251.498 ego_y=-1.959
+[INFO] [1797510443.358817799] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.536, -1.959) sec=1797510443
+[INFO] [1797510443.359229361] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.858 sec=1797510443
+[INFO] [1797510443.383812329] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.575, -1.959) sec=1797510443
+PLAA_TIMING result=skipped frame=164 wall_s=1797510443.384039 odom_s=1797510443.358439 odom_age_ms=25.6 prep_ms=0.0 route_ms=21.8 final_ms=2.6 conversion_ms=0.1 send_ms=0.0 total_ms=24.6 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=11 qp_iter=11 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.549 ego_x=251.536 ego_y=-1.959
+[INFO] [1797510443.384251891] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.858 sec=1797510443
+PLAA_TIMING result=skipped frame=165 wall_s=1797510443.404516 odom_s=1797510443.383446 odom_age_ms=21.1 prep_ms=0.0 route_ms=17.7 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=20.0 smoother_ms=1.2 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.571 ego_x=251.575 ego_y=-1.959
+[INFO] [1797510443.408816900] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.615, -1.959) sec=1797510443
+[INFO] [1797510443.409249462] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.858 sec=1797510443
+[INFO] [1797510443.433859510] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.655, -1.959) sec=1797510443
+PLAA_TIMING result=sent frame=166 wall_s=1797510443.433919 odom_s=1797510443.408446 odom_age_ms=25.5 prep_ms=0.0 route_ms=18.1 final_ms=2.1 conversion_ms=2.8 send_ms=1.0 total_ms=24.5 smoother_ms=1.2 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.592 ego_x=251.615 ego_y=-1.959
+[INFO] [1797510443.434238992] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.858 sec=1797510443
+[INFO] [1797510443.434285912] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=167 first=(246.543, -1.949, 0.000) v=0.250 sec=1797510443 nanosec=408446073
+[INFO] [1797510443.437745610] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510443.438200733] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510443.438569255] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510443.442809317] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=167 wall_s=1797510443.457268 odom_s=1797510443.433466 odom_age_ms=23.8 prep_ms=0.0 route_ms=19.9 final_ms=2.7 conversion_ms=0.1 send_ms=0.0 total_ms=22.8 smoother_ms=1.4 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.614 ego_x=251.655 ego_y=-1.959
+[INFO] [1797510443.458827000] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.696, -1.959) sec=1797510443
+[INFO] [1797510443.459280043] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.857 sec=1797510443
+PLAA_TIMING result=skipped frame=168 wall_s=1797510443.481848 odom_s=1797510443.458425 odom_age_ms=23.4 prep_ms=0.0 route_ms=20.0 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=22.5 smoother_ms=1.2 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.635 ego_x=251.696 ego_y=-1.959
+[INFO] [1797510443.483791611] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.737, -1.959) sec=1797510443
+[INFO] [1797510443.484243653] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.857 sec=1797510443
+PLAA_TIMING result=skipped frame=169 wall_s=1797510443.505823 odom_s=1797510443.483425 odom_age_ms=22.4 prep_ms=0.0 route_ms=18.9 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=21.4 smoother_ms=1.2 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=43 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.657 ego_x=251.737 ego_y=-1.959
+[INFO] [1797510443.508779021] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.779, -1.959) sec=1797510443
+[INFO] [1797510443.509159183] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.856 sec=1797510443
+PLAA_TIMING result=skipped frame=170 wall_s=1797510443.530155 odom_s=1797510443.508420 odom_age_ms=21.7 prep_ms=0.0 route_ms=18.2 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=20.8 smoother_ms=1.3 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.678 ego_x=251.779 ego_y=-1.959
+[INFO] [1797510443.533933472] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.821, -1.959) sec=1797510443
+[INFO] [1797510443.534334274] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.855 sec=1797510443
+[INFO] [1797510443.536807047] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510443.537280370] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510443.537604691] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510443.542806279] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510443.558737522] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.863, -1.958) sec=1797510443
+[INFO] [1797510443.559272205] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.854 sec=1797510443
+PLAA_TIMING result=sent frame=171 wall_s=1797510443.561096 odom_s=1797510443.533524 odom_age_ms=27.6 prep_ms=0.0 route_ms=19.9 final_ms=2.3 conversion_ms=2.8 send_ms=0.8 total_ms=26.5 smoother_ms=1.2 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.700 ego_x=251.821 ego_y=-1.959
+[INFO] [1797510443.561423176] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=163 first=(247.043, -1.949, 0.000) v=0.250 sec=1797510443 nanosec=533523797
+PLAA_TIMING result=skipped frame=172 wall_s=1797510443.582265 odom_s=1797510443.558399 odom_age_ms=23.9 prep_ms=0.0 route_ms=18.5 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=21.1 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=11 qp_iter=11 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.721 ego_x=251.863 ego_y=-1.958
+[INFO] [1797510443.583788892] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.907, -1.958) sec=1797510443
+[INFO] [1797510443.584201535] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.853 sec=1797510443
+PLAA_TIMING result=skipped frame=173 wall_s=1797510443.605410 odom_s=1797510443.583427 odom_age_ms=22.0 prep_ms=0.0 route_ms=18.5 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=21.0 smoother_ms=1.4 qp_first_ms=1.0 qp_retry_ms=0.0 qp_first_iter=12 qp_iter=12 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.742 ego_x=251.907 ego_y=-1.958
+[INFO] [1797510443.608786343] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.951, -1.958) sec=1797510443
+[INFO] [1797510443.609103785] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797510443.609206785] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.851 sec=1797510443
+PLAA_TIMING result=skipped frame=174 wall_s=1797510443.633629 odom_s=1797510443.608420 odom_age_ms=25.2 prep_ms=0.0 route_ms=20.6 final_ms=3.5 conversion_ms=0.1 send_ms=0.0 total_ms=24.2 smoother_ms=2.2 qp_first_ms=1.8 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.763 ego_x=251.951 ego_y=-1.958
+[INFO] [1797510443.633929994] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(251.995, -1.958) sec=1797510443
+[INFO] [1797510443.634396876] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.850 sec=1797510443
+[INFO] [1797510443.637837294] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510443.638278737] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510443.638656179] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510443.642781280] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=175 wall_s=1797510443.656030 odom_s=1797510443.633513 odom_age_ms=22.5 prep_ms=0.0 route_ms=18.5 final_ms=2.8 conversion_ms=0.1 send_ms=0.0 total_ms=21.5 smoother_ms=1.9 qp_first_ms=1.5 qp_retry_ms=0.0 qp_first_iter=20 qp_iter=20 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.785 ego_x=251.995 ego_y=-1.958
+[INFO] [1797510443.658777524] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.040, -1.958) sec=1797510443
+[INFO] [1797510443.659256326] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.849 sec=1797510443
+[INFO] [1797510443.683802654] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.085, -1.958) sec=1797510443
+[INFO] [1797510443.684226376] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.847 sec=1797510443
+PLAA_TIMING result=sent frame=176 wall_s=1797510443.684278 odom_s=1797510443.658429 odom_age_ms=25.8 prep_ms=0.0 route_ms=17.9 final_ms=2.8 conversion_ms=2.7 send_ms=1.0 total_ms=24.9 smoother_ms=1.8 qp_first_ms=1.5 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.806 ego_x=252.040 ego_y=-1.958
+[INFO] [1797510443.684721019] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=168 first=(246.543, -1.949, 0.000) v=0.250 sec=1797510443 nanosec=658429384
+[INFO] [1797510443.708806105] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.131, -1.958) sec=1797510443
+[INFO] [1797510443.709187307] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.845 sec=1797510443
+PLAA_TIMING result=skipped frame=177 wall_s=1797510443.710382 odom_s=1797510443.683433 odom_age_ms=26.9 prep_ms=0.0 route_ms=22.9 final_ms=2.6 conversion_ms=0.1 send_ms=0.0 total_ms=25.7 smoother_ms=1.7 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=17 qp_iter=17 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.827 ego_x=252.085 ego_y=-1.958
+PLAA_TIMING result=skipped frame=178 wall_s=1797510443.731984 odom_s=1797510443.708432 odom_age_ms=23.6 prep_ms=0.0 route_ms=18.4 final_ms=3.0 conversion_ms=0.1 send_ms=0.0 total_ms=21.5 smoother_ms=1.9 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.848 ego_x=252.131 ego_y=-1.958
+[INFO] [1797510443.733798315] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.178, -1.958) sec=1797510443
+[INFO] [1797510443.734184157] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.843 sec=1797510443
+[INFO] [1797510443.736734730] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510443.737178253] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510443.737505494] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510443.742753322] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=179 wall_s=1797510443.757050 odom_s=1797510443.733433 odom_age_ms=23.6 prep_ms=0.0 route_ms=19.5 final_ms=3.1 conversion_ms=0.1 send_ms=0.0 total_ms=22.7 smoother_ms=2.0 qp_first_ms=1.6 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.869 ego_x=252.178 ego_y=-1.958
+[INFO] [1797510443.758758045] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.225, -1.958) sec=1797510443
+[INFO] [1797510443.759274208] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.841 sec=1797510443
+PLAA_TIMING result=skipped frame=180 wall_s=1797510443.778288 odom_s=1797510443.758428 odom_age_ms=19.9 prep_ms=0.0 route_ms=15.7 final_ms=3.0 conversion_ms=0.1 send_ms=0.0 total_ms=18.9 smoother_ms=1.9 qp_first_ms=1.5 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.890 ego_x=252.225 ego_y=-1.958
+[INFO] [1797510443.783818896] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.272, -1.958) sec=1797510443
+[INFO] [1797510443.784241458] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.839 sec=1797510443
+[INFO] [1797510443.808774506] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.320, -1.958) sec=1797510443
+[INFO] [1797510443.809247349] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.837 sec=1797510443
+PLAA_TIMING result=sent frame=181 wall_s=1797510443.809476 odom_s=1797510443.783437 odom_age_ms=26.0 prep_ms=0.0 route_ms=18.1 final_ms=2.6 conversion_ms=2.6 send_ms=1.1 total_ms=25.1 smoother_ms=1.7 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.911 ego_x=252.272 ego_y=-1.958
+[INFO] [1797510443.809821552] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=165 first=(247.043, -1.949, 0.000) v=0.250 sec=1797510443 nanosec=783437490
+PLAA_TIMING result=skipped frame=182 wall_s=1797510443.832027 odom_s=1797510443.808421 odom_age_ms=23.6 prep_ms=0.0 route_ms=19.4 final_ms=2.7 conversion_ms=0.1 send_ms=0.0 total_ms=22.2 smoother_ms=1.7 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.932 ego_x=252.320 ego_y=-1.958
+[INFO] [1797510443.833802957] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.369, -1.958) sec=1797510443
+[INFO] [1797510443.834131079] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.835 sec=1797510443
+[INFO] [1797510443.837853938] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510443.838325140] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510443.838709942] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510443.842749604] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510443.858884648] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.418, -1.957) sec=1797510443
+[INFO] [1797510443.859306490] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.832 sec=1797510443
+PLAA_TIMING result=skipped frame=183 wall_s=1797510443.864065 odom_s=1797510443.833424 odom_age_ms=30.6 prep_ms=0.0 route_ms=26.7 final_ms=2.8 conversion_ms=0.1 send_ms=0.0 total_ms=29.6 smoother_ms=1.8 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.953 ego_x=252.369 ego_y=-1.958
+PLAA_TIMING result=skipped frame=184 wall_s=1797510443.883852 odom_s=1797510443.858460 odom_age_ms=25.4 prep_ms=0.0 route_ms=16.9 final_ms=2.7 conversion_ms=0.1 send_ms=0.0 total_ms=19.7 smoother_ms=1.7 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.974 ego_x=252.418 ego_y=-1.957
+[INFO] [1797510443.883879738] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.468, -1.957) sec=1797510443
+[INFO] [1797510443.884215100] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.829 sec=1797510443
+PLAA_TIMING result=skipped frame=185 wall_s=1797510443.904978 odom_s=1797510443.883446 odom_age_ms=21.5 prep_ms=0.0 route_ms=14.6 final_ms=2.7 conversion_ms=2.6 send_ms=0.0 total_ms=20.5 smoother_ms=1.7 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=1.995 ego_x=252.468 ego_y=-1.957
+[INFO] [1797510443.908913189] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.518, -1.957) sec=1797510443
+[INFO] [1797510443.909325951] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.826 sec=1797510443
+PLAA_TIMING result=sent frame=186 wall_s=1797510443.932202 odom_s=1797510443.908442 odom_age_ms=23.8 prep_ms=0.0 route_ms=18.0 final_ms=3.5 conversion_ms=0.1 send_ms=1.1 total_ms=22.7 smoother_ms=2.3 qp_first_ms=1.8 qp_retry_ms=0.0 qp_first_iter=23 qp_iter=23 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.016 ego_x=252.518 ego_y=-1.957
+[INFO] [1797510443.932539512] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=161 first=(247.543, -1.949, 0.000) v=0.250 sec=1797510443 nanosec=908441543
+[INFO] [1797510443.933788718] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.568, -1.957) sec=1797510443
+[INFO] [1797510443.934146840] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.824 sec=1797510443
+[INFO] [1797510443.936725014] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510443.937179696] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510443.937527018] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510443.942876606] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=187 wall_s=1797510443.955981 odom_s=1797510443.933413 odom_age_ms=22.6 prep_ms=0.0 route_ms=18.6 final_ms=2.9 conversion_ms=0.1 send_ms=0.0 total_ms=21.6 smoother_ms=1.8 qp_first_ms=1.5 qp_retry_ms=0.0 qp_first_iter=17 qp_iter=17 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.036 ego_x=252.568 ego_y=-1.957
+[INFO] [1797510443.958912650] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.619, -1.957) sec=1797510443
+[INFO] [1797510443.959329772] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.822 sec=1797510443
+PLAA_TIMING result=skipped frame=188 wall_s=1797510443.983498 odom_s=1797510443.958431 odom_age_ms=25.1 prep_ms=0.0 route_ms=20.7 final_ms=3.0 conversion_ms=0.1 send_ms=0.0 total_ms=24.0 smoother_ms=1.9 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=17 qp_iter=17 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.057 ego_x=252.619 ego_y=-1.957
+[INFO] [1797510443.983810859] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.671, -1.957) sec=1797510443
+[INFO] [1797510443.984215102] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.819 sec=1797510443
+PLAA_TIMING result=skipped frame=189 wall_s=1797510444.007118 odom_s=1797510443.983418 odom_age_ms=23.7 prep_ms=0.0 route_ms=20.1 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=22.8 smoother_ms=1.3 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.077 ego_x=252.671 ego_y=-1.957
+[INFO] [1797510444.008770750] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.723, -1.957) sec=1797510444
+[INFO] [1797510444.009253472] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.815 sec=1797510444
+[INFO] [1797510444.033790800] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.776, -1.957) sec=1797510444
+[INFO] [1797510444.034115122] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.812 sec=1797510444
+PLAA_TIMING result=skipped frame=190 wall_s=1797510444.035767 odom_s=1797510444.008432 odom_age_ms=27.3 prep_ms=0.0 route_ms=20.5 final_ms=2.2 conversion_ms=2.9 send_ms=0.0 total_ms=26.3 smoother_ms=1.1 qp_first_ms=0.7 qp_retry_ms=0.0 qp_first_iter=8 qp_iter=8 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.098 ego_x=252.723 ego_y=-1.957
+[INFO] [1797510444.037679821] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510444.038147663] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510444.038446345] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510444.042744807] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510444.058935931] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.829, -1.957) sec=1797510444
+[INFO] [1797510444.059378254] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.809 sec=1797510444
+PLAA_TIMING result=sent frame=191 wall_s=1797510444.060515 odom_s=1797510444.033430 odom_age_ms=27.1 prep_ms=0.0 route_ms=20.8 final_ms=2.7 conversion_ms=0.1 send_ms=1.0 total_ms=24.7 smoother_ms=1.5 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=8 qp_iter=8 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.118 ego_x=252.776 ego_y=-1.957
+[INFO] [1797510444.060881062] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=163 first=(247.543, -1.949, 0.000) v=0.250 sec=1797510444 nanosec=33429861
+PLAA_TIMING result=skipped frame=192 wall_s=1797510444.083189 odom_s=1797510444.058456 odom_age_ms=24.7 prep_ms=0.0 route_ms=20.1 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=22.6 smoother_ms=1.3 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=8 qp_iter=8 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.138 ego_x=252.829 ego_y=-1.957
+[INFO] [1797510444.083729101] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.883, -1.957) sec=1797510444
+[INFO] [1797510444.084143383] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.806 sec=1797510444
+PLAA_TIMING result=skipped frame=193 wall_s=1797510444.106154 odom_s=1797510444.083412 odom_age_ms=22.7 prep_ms=0.0 route_ms=19.6 final_ms=2.0 conversion_ms=0.1 send_ms=0.0 total_ms=21.8 smoother_ms=1.1 qp_first_ms=0.7 qp_retry_ms=0.0 qp_first_iter=8 qp_iter=8 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.158 ego_x=252.883 ego_y=-1.957
+[INFO] [1797510444.108761551] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.937, -1.956) sec=1797510444
+[INFO] [1797510444.109230994] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.804 sec=1797510444
+[INFO] [1797510444.110428440] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797510444.128684135] [servicecreator.ap]: [VECTOR_MAP] 송신 값 bytes=202676 name=''
+PLAA_TIMING result=skipped frame=194 wall_s=1797510444.131372 odom_s=1797510444.108432 odom_age_ms=22.9 prep_ms=0.0 route_ms=19.8 final_ms=2.0 conversion_ms=0.1 send_ms=0.0 total_ms=21.9 smoother_ms=1.1 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=8 qp_iter=8 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.179 ego_x=252.937 ego_y=-1.956
+[INFO] [1797510444.133794362] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(252.992, -1.956) sec=1797510444
+[INFO] [1797510444.134148084] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.800 sec=1797510444
+[INFO] [1797510444.136806018] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510444.137224340] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510444.137606742] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+PLAA_MAP received bytes=202676 duplicate=1 static_duplicate=1
+[INFO] [1797510444.142749249] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510444.158829053] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.047, -1.956) sec=1797510444
+[INFO] [1797510444.159297095] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.796 sec=1797510444
+PLAA_TIMING result=skipped frame=195 wall_s=1797510444.173995 odom_s=1797510444.133433 odom_age_ms=40.6 prep_ms=0.0 route_ms=27.0 final_ms=2.1 conversion_ms=2.5 send_ms=0.0 total_ms=32.1 smoother_ms=1.1 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=8 qp_iter=8 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.199 ego_x=252.992 ego_y=-1.956
+[INFO] [1797510444.183764383] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.103, -1.956) sec=1797510444
+[INFO] [1797510444.184072504] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.793 sec=1797510444
+PLAA_TIMING result=sent frame=196 wall_s=1797510444.195551 odom_s=1797510444.158499 odom_age_ms=37.1 prep_ms=0.0 route_ms=18.3 final_ms=2.2 conversion_ms=0.1 send_ms=0.9 total_ms=21.5 smoother_ms=1.2 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.219 ego_x=253.047 ego_y=-1.956
+[INFO] [1797510444.195879766] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=165 first=(247.543, -1.949, 0.000) v=0.250 sec=1797510444 nanosec=158499479
+[INFO] [1797510444.208800873] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.159, -1.956) sec=1797510444
+[INFO] [1797510444.209166315] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.789 sec=1797510444
+PLAA_TIMING result=skipped frame=197 wall_s=1797510444.216028 odom_s=1797510444.183403 odom_age_ms=32.6 prep_ms=0.0 route_ms=18.2 final_ms=2.1 conversion_ms=0.1 send_ms=0.0 total_ms=20.4 smoother_ms=1.1 qp_first_ms=0.7 qp_retry_ms=0.0 qp_first_iter=8 qp_iter=8 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.238 ego_x=253.103 ego_y=-1.956
+[INFO] [1797510444.233755804] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.216, -1.956) sec=1797510444
+[INFO] [1797510444.234130525] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.786 sec=1797510444
+PLAA_TIMING result=skipped frame=198 wall_s=1797510444.236833 odom_s=1797510444.208405 odom_age_ms=28.4 prep_ms=0.0 route_ms=18.2 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=20.7 smoother_ms=1.2 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.258 ego_x=253.159 ego_y=-1.956
+[INFO] [1797510444.237768104] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510444.238227427] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510444.238565189] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510444.242738450] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510444.258802214] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.273, -1.956) sec=1797510444
+PLAA_TIMING result=skipped frame=199 wall_s=1797510444.258904 odom_s=1797510444.233424 odom_age_ms=25.5 prep_ms=0.0 route_ms=19.5 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=22.0 smoother_ms=1.2 qp_first_ms=0.7 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.278 ego_x=253.216 ego_y=-1.956
+[INFO] [1797510444.259300577] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.783 sec=1797510444
+[INFO] [1797510444.283806425] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.331, -1.956) sec=1797510444
+PLAA_TIMING result=skipped frame=200 wall_s=1797510444.284091 odom_s=1797510444.258427 odom_age_ms=25.7 prep_ms=0.0 route_ms=19.2 final_ms=2.1 conversion_ms=2.8 send_ms=0.0 total_ms=24.7 smoother_ms=1.1 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.298 ego_x=253.273 ego_y=-1.956
+[INFO] [1797510444.284265827] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.779 sec=1797510444
+[INFO] [1797510444.299243265] [servicecreator.ap]: [ROUTE] 경로 본문 수신: segments=3
+PLAA_TIMING result=sent frame=201 wall_s=1797510444.306699 odom_s=1797510444.283442 odom_age_ms=23.3 prep_ms=0.0 route_ms=18.9 final_ms=2.2 conversion_ms=0.1 send_ms=1.1 total_ms=22.3 smoother_ms=1.2 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.317 ego_x=253.331 ego_y=-1.956
+[INFO] [1797510444.307078546] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=161 first=(248.043, -1.949, 0.000) v=0.250 sec=1797510444 nanosec=283442020
+[INFO] [1797510444.308795395] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.389, -1.956) sec=1797510444
+[INFO] [1797510444.309182677] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.775 sec=1797510444
+[INFO] [1797510444.333837286] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.447, -1.956) sec=1797510444
+[INFO] [1797510444.334244808] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.771 sec=1797510444
+[INFO] [1797510444.336804701] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510444.337281624] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510444.337665346] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+PLAA_TIMING result=skipped frame=202 wall_s=1797510444.337853 odom_s=1797510444.308435 odom_age_ms=29.4 prep_ms=0.0 route_ms=26.0 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=28.5 smoother_ms=1.3 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.336 ego_x=253.389 ego_y=-1.956
+[INFO] [1797510444.342760292] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510444.358763896] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.507, -1.955) sec=1797510444
+[INFO] [1797510444.359176298] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.767 sec=1797510444
+PLAA_TIMING result=skipped frame=203 wall_s=1797510444.360006 odom_s=1797510444.333457 odom_age_ms=26.5 prep_ms=0.0 route_ms=19.4 final_ms=2.5 conversion_ms=0.1 send_ms=0.0 total_ms=22.1 smoother_ms=1.6 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=17 qp_iter=17 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.356 ego_x=253.447 ego_y=-1.956
+PLAA_TIMING result=skipped frame=204 wall_s=1797510444.383590 odom_s=1797510444.358435 odom_age_ms=25.2 prep_ms=0.0 route_ms=17.6 final_ms=2.6 conversion_ms=2.7 send_ms=0.0 total_ms=23.5 smoother_ms=1.6 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.375 ego_x=253.507 ego_y=-1.955
+[INFO] [1797510444.383850387] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.566, -1.955) sec=1797510444
+[INFO] [1797510444.384271149] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.764 sec=1797510444
+PLAA_TIMING result=skipped frame=205 wall_s=1797510444.407105 odom_s=1797510444.383443 odom_age_ms=23.7 prep_ms=0.0 route_ms=19.7 final_ms=2.8 conversion_ms=0.1 send_ms=0.0 total_ms=22.6 smoother_ms=1.8 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.394 ego_x=253.566 ego_y=-1.955
+[INFO] [1797510444.408801837] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.626, -1.955) sec=1797510444
+[INFO] [1797510444.409219279] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.760 sec=1797510444
+PLAA_TIMING result=sent frame=206 wall_s=1797510444.432030 odom_s=1797510444.408441 odom_age_ms=23.6 prep_ms=0.0 route_ms=18.9 final_ms=2.6 conversion_ms=0.1 send_ms=0.9 total_ms=22.6 smoother_ms=1.6 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.413 ego_x=253.626 ego_y=-1.955
+[INFO] [1797510444.432363840] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=158 first=(248.543, -1.949, 0.000) v=0.250 sec=1797510444 nanosec=408441066
+[INFO] [1797510444.433766167] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.687, -1.955) sec=1797510444
+[INFO] [1797510444.434244570] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.756 sec=1797510444
+[INFO] [1797510444.437736108] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510444.438253950] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510444.438542912] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510444.442756334] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510444.458764857] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.748, -1.955) sec=1797510444
+[INFO] [1797510444.459171940] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.752 sec=1797510444
+PLAA_TIMING result=skipped frame=207 wall_s=1797510444.460236 odom_s=1797510444.433424 odom_age_ms=26.8 prep_ms=0.0 route_ms=23.0 final_ms=2.6 conversion_ms=0.1 send_ms=0.0 total_ms=25.8 smoother_ms=1.7 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.432 ego_x=253.687 ego_y=-1.955
+PLAA_TIMING result=skipped frame=208 wall_s=1797510444.480309 odom_s=1797510444.458443 odom_age_ms=21.9 prep_ms=0.0 route_ms=14.2 final_ms=2.6 conversion_ms=2.6 send_ms=0.0 total_ms=20.0 smoother_ms=1.6 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.451 ego_x=253.748 ego_y=-1.955
+[INFO] [1797510444.483704988] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.809, -1.955) sec=1797510444
+[INFO] [1797510444.484058709] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.747 sec=1797510444
+PLAA_TIMING result=skipped frame=209 wall_s=1797510444.505784 odom_s=1797510444.483393 odom_age_ms=22.4 prep_ms=0.0 route_ms=18.8 final_ms=2.5 conversion_ms=0.1 send_ms=0.0 total_ms=21.5 smoother_ms=1.6 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.470 ego_x=253.809 ego_y=-1.955
+[INFO] [1797510444.508729158] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.871, -1.955) sec=1797510444
+[INFO] [1797510444.509144560] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.743 sec=1797510444
+PLAA_TIMING result=skipped frame=210 wall_s=1797510444.533337 odom_s=1797510444.508409 odom_age_ms=24.9 prep_ms=0.0 route_ms=20.6 final_ms=3.3 conversion_ms=0.1 send_ms=0.0 total_ms=24.0 smoother_ms=2.0 qp_first_ms=1.5 qp_retry_ms=0.0 qp_first_iter=17 qp_iter=17 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.488 ego_x=253.871 ego_y=-1.955
+[INFO] [1797510444.533873289] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.934, -1.955) sec=1797510444
+[INFO] [1797510444.534322852] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.739 sec=1797510444
+[INFO] [1797510444.536757064] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510444.537236427] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510444.537648349] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510444.542737696] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=sent frame=211 wall_s=1797510444.558563 odom_s=1797510444.533460 odom_age_ms=25.1 prep_ms=0.0 route_ms=20.2 final_ms=2.5 conversion_ms=0.1 send_ms=1.0 total_ms=23.9 smoother_ms=1.6 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=17 qp_iter=17 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.507 ego_x=253.934 ego_y=-1.955
+[INFO] [1797510444.558804419] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(253.997, -1.955) sec=1797510444
+[INFO] [1797510444.558938420] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=155 first=(249.043, -1.949, 0.000) v=0.250 sec=1797510444 nanosec=533459901
+[INFO] [1797510444.559569543] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.736 sec=1797510444
+PLAA_TIMING result=skipped frame=212 wall_s=1797510444.580242 odom_s=1797510444.558443 odom_age_ms=21.8 prep_ms=0.0 route_ms=17.9 final_ms=2.8 conversion_ms=0.1 send_ms=0.0 total_ms=20.9 smoother_ms=1.8 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=17 qp_iter=17 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.525 ego_x=253.997 ego_y=-1.955
+[INFO] [1797510444.583800030] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(254.060, -1.954) sec=1797510444
+[INFO] [1797510444.584283432] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.731 sec=1797510444
+[INFO] [1797510444.608812200] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(254.124, -1.954) sec=1797510444
+[INFO] [1797510444.609097562] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+[INFO] [1797510444.609150362] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.726 sec=1797510444
+PLAA_TIMING result=skipped frame=213 wall_s=1797510444.610666 odom_s=1797510444.583416 odom_age_ms=27.3 prep_ms=0.0 route_ms=19.9 final_ms=3.0 conversion_ms=2.7 send_ms=0.0 total_ms=26.2 smoother_ms=1.9 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=42 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.544 ego_x=254.060 ego_y=-1.954
+[INFO] [1797510444.633782451] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(254.188, -1.954) sec=1797510444
+[INFO] [1797510444.634120572] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.722 sec=1797510444
+PLAA_TIMING result=skipped frame=214 wall_s=1797510444.635081 odom_s=1797510444.608415 odom_age_ms=26.7 prep_ms=0.0 route_ms=21.3 final_ms=2.9 conversion_ms=0.1 send_ms=0.0 total_ms=24.4 smoother_ms=1.8 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.562 ego_x=254.124 ego_y=-1.954
+[INFO] [1797510444.637787831] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510444.638234034] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510444.638600436] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510444.642782218] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=215 wall_s=1797510444.657920 odom_s=1797510444.633432 odom_age_ms=24.5 prep_ms=0.0 route_ms=19.7 final_ms=2.9 conversion_ms=0.1 send_ms=0.0 total_ms=22.8 smoother_ms=1.8 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.580 ego_x=254.188 ego_y=-1.954
+[INFO] [1797510444.658791461] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(254.253, -1.954) sec=1797510444
+[INFO] [1797510444.659276064] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.717 sec=1797510444
+[INFO] [1797510444.683777991] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(254.318, -1.954) sec=1797510444
+[INFO] [1797510444.684182394] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.713 sec=1797510444
+PLAA_TIMING result=sent frame=216 wall_s=1797510444.689487 odom_s=1797510444.658416 odom_age_ms=31.1 prep_ms=0.0 route_ms=26.0 final_ms=2.4 conversion_ms=0.1 send_ms=1.5 total_ms=30.1 smoother_ms=1.4 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.598 ego_x=254.253 ego_y=-1.954
+[INFO] [1797510444.689825103] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=159 first=(249.043, -1.949, 0.000) v=0.250 sec=1797510444 nanosec=658416032
+[INFO] [1797510444.708860002] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(254.384, -1.954) sec=1797510444
+[INFO] [1797510444.709246124] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.709 sec=1797510444
+PLAA_TIMING result=skipped frame=217 wall_s=1797510444.714457 odom_s=1797510444.683439 odom_age_ms=31.0 prep_ms=0.0 route_ms=19.7 final_ms=2.0 conversion_ms=2.6 send_ms=0.0 total_ms=24.9 smoother_ms=1.1 qp_first_ms=0.7 qp_retry_ms=0.0 qp_first_iter=8 qp_iter=8 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.616 ego_x=254.318 ego_y=-1.954
+[INFO] [1797510444.733839293] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(254.450, -1.954) sec=1797510444
+[INFO] [1797510444.734297095] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.704 sec=1797510444
+PLAA_TIMING result=skipped frame=218 wall_s=1797510444.735555 odom_s=1797510444.708478 odom_age_ms=27.1 prep_ms=0.0 route_ms=18.7 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=21.0 smoother_ms=1.2 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.634 ego_x=254.384 ego_y=-1.954
+[INFO] [1797510444.736793068] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510444.737237670] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510444.737580272] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510444.742769179] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=219 wall_s=1797510444.756620 odom_s=1797510444.733456 odom_age_ms=23.2 prep_ms=0.0 route_ms=18.5 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=21.0 smoother_ms=1.2 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.651 ego_x=254.450 ego_y=-1.954
+[INFO] [1797510444.758820623] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(254.516, -1.954) sec=1797510444
+[INFO] [1797510444.759290665] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.699 sec=1797510444
+PLAA_TIMING result=skipped frame=220 wall_s=1797510444.782831 odom_s=1797510444.758451 odom_age_ms=24.4 prep_ms=0.0 route_ms=21.2 final_ms=2.0 conversion_ms=0.1 send_ms=0.0 total_ms=23.4 smoother_ms=1.1 qp_first_ms=0.7 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.669 ego_x=254.516 ego_y=-1.954
+[INFO] [1797510444.783740033] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(254.583, -1.954) sec=1797510444
+[INFO] [1797510444.784085275] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.694 sec=1797510444
+PLAA_TIMING result=sent frame=221 wall_s=1797510444.805765 odom_s=1797510444.783405 odom_age_ms=22.4 prep_ms=0.0 route_ms=18.1 final_ms=2.2 conversion_ms=0.1 send_ms=1.0 total_ms=21.5 smoother_ms=1.2 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.686 ego_x=254.583 ego_y=-1.954
+[INFO] [1797510444.806089710] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=156 first=(249.543, -1.949, 0.000) v=0.250 sec=1797510444 nanosec=783405303
+[INFO] [1797510444.808853764] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(254.651, -1.954) sec=1797510444
+[INFO] [1797510444.809254606] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.690 sec=1797510444
+[INFO] [1797510444.833844654] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(254.718, -1.953) sec=1797510444
+[INFO] [1797510444.834236616] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.686 sec=1797510444
+PLAA_TIMING result=skipped frame=222 wall_s=1797510444.834252 odom_s=1797510444.808442 odom_age_ms=25.8 prep_ms=0.0 route_ms=19.4 final_ms=2.0 conversion_ms=2.7 send_ms=0.0 total_ms=24.7 smoother_ms=1.1 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.704 ego_x=254.651 ego_y=-1.954
+[INFO] [1797510444.837779955] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510444.838173117] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510444.838470559] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510444.842802941] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=223 wall_s=1797510444.856485 odom_s=1797510444.833449 odom_age_ms=23.0 prep_ms=0.0 route_ms=19.2 final_ms=2.6 conversion_ms=0.1 send_ms=0.0 total_ms=21.9 smoother_ms=1.4 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.721 ego_x=254.718 ego_y=-1.953
+[INFO] [1797510444.858811345] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(254.787, -1.953) sec=1797510444
+[INFO] [1797510444.859284267] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.682 sec=1797510444
+PLAA_TIMING result=skipped frame=224 wall_s=1797510444.882739 odom_s=1797510444.858450 odom_age_ms=24.3 prep_ms=0.0 route_ms=21.2 final_ms=2.0 conversion_ms=0.1 send_ms=0.0 total_ms=23.3 smoother_ms=1.1 qp_first_ms=0.7 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.738 ego_x=254.787 ego_y=-1.953
+[INFO] [1797510444.883764115] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(254.855, -1.953) sec=1797510444
+[INFO] [1797510444.884169077] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.676 sec=1797510444
+PLAA_TIMING result=skipped frame=225 wall_s=1797510444.905318 odom_s=1797510444.883413 odom_age_ms=21.9 prep_ms=0.0 route_ms=18.8 final_ms=2.0 conversion_ms=0.1 send_ms=0.0 total_ms=21.0 smoother_ms=1.1 qp_first_ms=0.7 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.755 ego_x=254.855 ego_y=-1.953
+[INFO] [1797510444.908818046] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(254.924, -1.953) sec=1797510444
+[INFO] [1797510444.909216728] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.671 sec=1797510444
+PLAA_TIMING result=sent frame=226 wall_s=1797510444.932676 odom_s=1797510444.908434 odom_age_ms=24.2 prep_ms=0.0 route_ms=20.0 final_ms=2.1 conversion_ms=0.1 send_ms=1.0 total_ms=23.3 smoother_ms=1.2 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.772 ego_x=254.924 ego_y=-1.953
+[INFO] [1797510444.933046012] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=153 first=(250.043, -1.949, 0.000) v=0.287 sec=1797510444 nanosec=908433914
+[INFO] [1797510444.933793416] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(254.994, -1.953) sec=1797510444
+[INFO] [1797510444.934114538] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.666 sec=1797510444
+[INFO] [1797510444.936742311] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510444.937212194] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510444.937576956] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510444.942802903] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=227 wall_s=1797510444.958006 odom_s=1797510444.933446 odom_age_ms=24.6 prep_ms=0.0 route_ms=18.2 final_ms=2.2 conversion_ms=2.6 send_ms=0.0 total_ms=23.6 smoother_ms=1.3 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.788 ego_x=254.994 ego_y=-1.953
+[INFO] [1797510444.958778346] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(255.064, -1.953) sec=1797510444
+[INFO] [1797510444.959280829] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.661 sec=1797510444
+PLAA_TIMING result=skipped frame=228 wall_s=1797510444.982506 odom_s=1797510444.958434 odom_age_ms=24.1 prep_ms=0.0 route_ms=20.1 final_ms=2.8 conversion_ms=0.1 send_ms=0.0 total_ms=23.1 smoother_ms=1.7 qp_first_ms=1.2 qp_retry_ms=0.0 qp_first_iter=20 qp_iter=20 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.805 ego_x=255.064 ego_y=-1.953
+[INFO] [1797510444.983774757] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(255.134, -1.953) sec=1797510444
+[INFO] [1797510444.984232519] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.657 sec=1797510444
+PLAA_TIMING result=skipped frame=229 wall_s=1797510445.006996 odom_s=1797510444.983435 odom_age_ms=23.6 prep_ms=0.0 route_ms=19.7 final_ms=2.7 conversion_ms=0.1 send_ms=0.0 total_ms=22.6 smoother_ms=1.7 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=20 qp_iter=20 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.821 ego_x=255.134 ego_y=-1.953
+[INFO] [1797510445.008803487] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(255.205, -1.953) sec=1797510445
+[INFO] [1797510445.009199449] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.653 sec=1797510445
+[INFO] [1797510445.033871738] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(255.276, -1.953) sec=1797510445
+[INFO] [1797510445.034328220] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.647 sec=1797510445
+[INFO] [1797510445.039279806] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510445.039303486] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+[INFO] [1797510445.039356807] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+PLAA_TIMING result=skipped frame=230 wall_s=1797510445.041331 odom_s=1797510445.008431 odom_age_ms=32.9 prep_ms=0.0 route_ms=28.9 final_ms=2.8 conversion_ms=0.1 send_ms=0.0 total_ms=31.9 smoother_ms=1.7 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.838 ego_x=255.205 ego_y=-1.953
+[INFO] [1797510445.042784224] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510445.059273351] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(255.348, -1.953) sec=1797510445
+[INFO] [1797510445.059345711] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.642 sec=1797510445
+PLAA_TIMING result=sent frame=231 wall_s=1797510445.067051 odom_s=1797510445.033488 odom_age_ms=33.6 prep_ms=0.0 route_ms=18.7 final_ms=2.7 conversion_ms=2.7 send_ms=1.0 total_ms=25.7 smoother_ms=1.7 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.854 ego_x=255.276 ego_y=-1.953
+[INFO] [1797510445.067373033] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=156 first=(250.043, -1.949, 0.000) v=0.287 sec=1797510445 nanosec=33488035
+[INFO] [1797510445.083807359] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(255.419, -1.952) sec=1797510445
+[INFO] [1797510445.084118840] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.637 sec=1797510445
+PLAA_TIMING result=skipped frame=232 wall_s=1797510445.096164 odom_s=1797510445.058479 odom_age_ms=37.7 prep_ms=0.0 route_ms=26.3 final_ms=2.5 conversion_ms=0.1 send_ms=0.0 total_ms=29.0 smoother_ms=1.6 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.870 ego_x=255.348 ego_y=-1.953
+[INFO] [1797510445.108862689] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(255.492, -1.952) sec=1797510445
+[INFO] [1797510445.109297451] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.632 sec=1797510445
+[INFO] [1797510445.110567538] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+PLAA_TIMING result=skipped frame=233 wall_s=1797510445.116589 odom_s=1797510445.083411 odom_age_ms=33.2 prep_ms=0.0 route_ms=17.8 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=20.4 smoother_ms=1.5 qp_first_ms=1.2 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.886 ego_x=255.419 ego_y=-1.952
+[INFO] [1797510445.133853300] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(255.565, -1.952) sec=1797510445
+[INFO] [1797510445.134210261] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.628 sec=1797510445
+[INFO] [1797510445.136789075] [servicecreator.ap]: [TRAFFIC_SIGNALS] 송신 값 groups=1 first_id=29952
+PLAA_TIMING result=skipped frame=234 wall_s=1797510445.136992 odom_s=1797510445.108452 odom_age_ms=28.5 prep_ms=0.0 route_ms=17.7 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=20.3 smoother_ms=1.5 qp_first_ms=1.2 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.902 ego_x=255.492 ego_y=-1.952
+[INFO] [1797510445.137319678] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510445.137642079] [servicecreator.ap]: [OBJECTS] 송신 값 objects=0 cls0=0 first.x=0.000
+[INFO] [1797510445.142749186] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=235 wall_s=1797510445.157286 odom_s=1797510445.133444 odom_age_ms=23.8 prep_ms=0.0 route_ms=17.6 final_ms=2.5 conversion_ms=0.1 send_ms=0.0 total_ms=20.2 smoother_ms=1.5 qp_first_ms=1.2 qp_retry_ms=0.0 qp_first_iter=18 qp_iter=18 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.918 ego_x=255.565 ego_y=-1.952
+[INFO] [1797510445.158982951] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(255.638, -1.952) sec=1797510445
+[INFO] [1797510445.159424313] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.624 sec=1797510445
+[INFO] [1797510445.183894801] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(255.711, -1.952) sec=1797510445
+[INFO] [1797510445.184283883] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.618 sec=1797510445
+PLAA_TIMING result=sent frame=236 wall_s=1797510445.184632 odom_s=1797510445.158562 odom_age_ms=26.1 prep_ms=0.0 route_ms=19.2 final_ms=1.8 conversion_ms=2.5 send_ms=0.8 total_ms=25.0 smoother_ms=0.9 qp_first_ms=0.6 qp_retry_ms=0.0 qp_first_iter=6 qp_iter=6 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.933 ego_x=255.638 ego_y=-1.952
+[INFO] [1797510445.184941326] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=153 first=(250.543, -1.949, 0.000) v=0.872 sec=1797510445 nanosec=158561706
+PLAA_TIMING result=skipped frame=237 wall_s=1797510445.205945 odom_s=1797510445.183470 odom_age_ms=22.5 prep_ms=0.0 route_ms=18.8 final_ms=2.0 conversion_ms=0.1 send_ms=0.0 total_ms=20.9 smoother_ms=1.0 qp_first_ms=0.7 qp_retry_ms=0.0 qp_first_iter=7 qp_iter=7 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.949 ego_x=255.711 ego_y=-1.952
+[INFO] [1797510445.208846051] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(255.785, -1.952) sec=1797510445
+[INFO] [1797510445.209198893] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.613 sec=1797510445
+[INFO] [1797510445.233867381] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(255.859, -1.952) sec=1797510445
+[INFO] [1797510445.234253663] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.608 sec=1797510445
+PLAA_TIMING result=skipped frame=238 wall_s=1797510445.237000 odom_s=1797510445.208471 odom_age_ms=28.5 prep_ms=0.0 route_ms=25.3 final_ms=2.0 conversion_ms=0.1 send_ms=0.0 total_ms=27.5 smoother_ms=1.1 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=7 qp_iter=7 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.964 ego_x=255.785 ego_y=-1.952
+[INFO] [1797510445.242776668] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510445.258889712] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(255.934, -1.952) sec=1797510445
+PLAA_TIMING result=skipped frame=239 wall_s=1797510445.259285 odom_s=1797510445.233472 odom_age_ms=25.8 prep_ms=0.0 route_ms=19.1 final_ms=2.9 conversion_ms=0.1 send_ms=0.0 total_ms=22.2 smoother_ms=1.9 qp_first_ms=1.2 qp_retry_ms=0.0 qp_first_iter=17 qp_iter=17 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.980 ego_x=255.859 ego_y=-1.952
+[INFO] [1797510445.259290554] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.603 sec=1797510445
+PLAA_TIMING result=skipped frame=240 wall_s=1797510445.282153 odom_s=1797510445.258425 odom_age_ms=23.7 prep_ms=0.0 route_ms=20.0 final_ms=2.3 conversion_ms=0.1 send_ms=0.0 total_ms=22.5 smoother_ms=1.4 qp_first_ms=1.1 qp_retry_ms=0.0 qp_first_iter=15 qp_iter=15 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=2.995 ego_x=255.934 ego_y=-1.952
+[INFO] [1797510445.283854722] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(256.009, -1.952) sec=1797510445
+[INFO] [1797510445.284217564] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.599 sec=1797510445
+[INFO] [1797510445.300367328] [servicecreator.ap]: [ROUTE] 경로 본문 수신: segments=3
+[INFO] [1797510445.308846933] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(256.085, -1.952) sec=1797510445
+[INFO] [1797510445.309322895] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.595 sec=1797510445
+PLAA_TIMING result=sent frame=241 wall_s=1797510445.310350 odom_s=1797510445.283442 odom_age_ms=26.9 prep_ms=0.0 route_ms=19.0 final_ms=2.7 conversion_ms=2.7 send_ms=1.0 total_ms=25.9 smoother_ms=1.7 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=16 qp_iter=16 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.010 ego_x=256.009 ego_y=-1.952
+[INFO] [1797510445.310668422] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=156 first=(250.543, -1.949, 0.000) v=1.227 sec=1797510445 nanosec=283442497
+[INFO] [1797510445.333853263] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(256.160, -1.952) sec=1797510445
+[INFO] [1797510445.334240305] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.590 sec=1797510445
+PLAA_TIMING result=skipped frame=242 wall_s=1797510445.337524 odom_s=1797510445.308432 odom_age_ms=29.1 prep_ms=0.0 route_ms=24.5 final_ms=2.4 conversion_ms=0.1 send_ms=0.0 total_ms=27.1 smoother_ms=1.5 qp_first_ms=1.2 qp_retry_ms=0.0 qp_first_iter=17 qp_iter=17 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.025 ego_x=256.085 ego_y=-1.952
+[INFO] [1797510445.342765870] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=243 wall_s=1797510445.358766 odom_s=1797510445.333447 odom_age_ms=25.3 prep_ms=0.0 route_ms=18.3 final_ms=2.7 conversion_ms=0.1 send_ms=0.0 total_ms=21.2 smoother_ms=1.7 qp_first_ms=1.2 qp_retry_ms=0.0 qp_first_iter=17 qp_iter=17 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.039 ego_x=256.160 ego_y=-1.952
+[INFO] [1797510445.358759433] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(256.236, -1.952) sec=1797510445
+[INFO] [1797510445.359151115] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.585 sec=1797510445
+PLAA_TIMING result=skipped frame=244 wall_s=1797510445.383373 odom_s=1797510445.358428 odom_age_ms=24.9 prep_ms=0.0 route_ms=19.6 final_ms=2.8 conversion_ms=0.1 send_ms=0.0 total_ms=22.6 smoother_ms=1.8 qp_first_ms=1.5 qp_retry_ms=0.0 qp_first_iter=20 qp_iter=20 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.054 ego_x=256.236 ego_y=-1.952
+[INFO] [1797510445.383845404] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(256.313, -1.952) sec=1797510445
+[INFO] [1797510445.384109085] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.579 sec=1797510445
+PLAA_TIMING result=skipped frame=245 wall_s=1797510445.406181 odom_s=1797510445.383433 odom_age_ms=22.7 prep_ms=0.0 route_ms=18.8 final_ms=2.7 conversion_ms=0.1 send_ms=0.0 total_ms=21.7 smoother_ms=1.7 qp_first_ms=1.4 qp_retry_ms=0.0 qp_first_iter=20 qp_iter=20 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.069 ego_x=256.313 ego_y=-1.952
+[INFO] [1797510445.408900055] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(256.390, -1.951) sec=1797510445
+[INFO] [1797510445.409320897] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.574 sec=1797510445
+[INFO] [1797510445.433834625] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(256.467, -1.951) sec=1797510445
+[INFO] [1797510445.434177986] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.570 sec=1797510445
+PLAA_TIMING result=sent frame=246 wall_s=1797510445.435375 odom_s=1797510445.408456 odom_age_ms=26.9 prep_ms=0.0 route_ms=19.1 final_ms=2.5 conversion_ms=2.7 send_ms=0.9 total_ms=25.9 smoother_ms=1.6 qp_first_ms=1.3 qp_retry_ms=0.0 qp_first_iter=19 qp_iter=19 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.083 ego_x=256.390 ego_y=-1.951
+[INFO] [1797510445.435738155] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=150 first=(251.543, -1.949, 0.000) v=1.508 sec=1797510445 nanosec=408455610
+[INFO] [1797510445.442790991] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+PLAA_TIMING result=skipped frame=247 wall_s=1797510445.457811 odom_s=1797510445.433445 odom_age_ms=24.4 prep_ms=0.0 route_ms=20.2 final_ms=2.0 conversion_ms=0.1 send_ms=0.0 total_ms=22.4 smoother_ms=1.1 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.097 ego_x=256.467 ego_y=-1.951
+[INFO] [1797510445.458756995] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(256.545, -1.951) sec=1797510445
+[INFO] [1797510445.459229837] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.567 sec=1797510445
+PLAA_TIMING result=skipped frame=248 wall_s=1797510445.480796 odom_s=1797510445.458398 odom_age_ms=22.4 prep_ms=0.0 route_ms=18.9 final_ms=2.1 conversion_ms=0.1 send_ms=0.0 total_ms=21.2 smoother_ms=1.1 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=11 qp_iter=11 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.112 ego_x=256.545 ego_y=-1.951
+[INFO] [1797510445.483850326] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(256.623, -1.951) sec=1797510445
+[INFO] [1797510445.484248088] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.561 sec=1797510445
+PLAA_TIMING result=skipped frame=249 wall_s=1797510445.506767 odom_s=1797510445.483464 odom_age_ms=23.3 prep_ms=0.0 route_ms=20.1 final_ms=2.1 conversion_ms=0.1 send_ms=0.0 total_ms=22.3 smoother_ms=1.2 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=13 qp_iter=13 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.126 ego_x=256.623 ego_y=-1.951
+[INFO] [1797510445.508813456] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(256.701, -1.951) sec=1797510445
+[INFO] [1797510445.509235738] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.556 sec=1797510445
+PLAA_TIMING result=skipped frame=250 wall_s=1797510445.530252 odom_s=1797510445.508449 odom_age_ms=21.8 prep_ms=0.0 route_ms=18.5 final_ms=2.1 conversion_ms=0.1 send_ms=0.0 total_ms=20.8 smoother_ms=1.2 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=13 qp_iter=13 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.140 ego_x=256.701 ego_y=-1.951
+[INFO] [1797510445.533848227] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(256.780, -1.951) sec=1797510445
+[INFO] [1797510445.534304989] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.552 sec=1797510445
+[INFO] [1797510445.542820233] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510445.558806717] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(256.859, -1.951) sec=1797510445
+[INFO] [1797510445.559246799] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.547 sec=1797510445
+PLAA_TIMING result=sent frame=251 wall_s=1797510445.560979 odom_s=1797510445.533462 odom_age_ms=27.5 prep_ms=0.0 route_ms=20.3 final_ms=2.1 conversion_ms=2.6 send_ms=0.9 total_ms=26.5 smoother_ms=1.2 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=13 qp_iter=13 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.153 ego_x=256.780 ego_y=-1.951
+[INFO] [1797510445.561311250] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=154 first=(251.543, -1.949, 0.000) v=1.508 sec=1797510445 nanosec=533461809
+PLAA_TIMING result=skipped frame=252 wall_s=1797510445.582755 odom_s=1797510445.558426 odom_age_ms=24.3 prep_ms=0.0 route_ms=19.3 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=21.7 smoother_ms=1.3 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=11 qp_iter=11 qp_points=41 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.167 ego_x=256.859 ego_y=-1.951
+[INFO] [1797510445.583807887] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(256.938, -1.951) sec=1797510445
+[INFO] [1797510445.584166729] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.543 sec=1797510445
+PLAA_TIMING result=skipped frame=253 wall_s=1797510445.605733 odom_s=1797510445.583423 odom_age_ms=22.3 prep_ms=0.0 route_ms=19.0 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=21.3 smoother_ms=1.2 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=11 qp_iter=11 qp_points=40 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.181 ego_x=256.938 ego_y=-1.951
+[INFO] [1797510445.608801778] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(257.018, -1.951) sec=1797510445
+[INFO] [1797510445.609199980] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.540 sec=1797510445
+[INFO] [1797510445.610288225] [servicecreator.ap]: [OCCUPANCY_GRID] 송신 값 300x300 res=0.500
+PLAA_TIMING result=skipped frame=254 wall_s=1797510445.631402 odom_s=1797510445.608443 odom_age_ms=23.0 prep_ms=0.0 route_ms=19.8 final_ms=2.0 conversion_ms=0.1 send_ms=0.0 total_ms=22.0 smoother_ms=1.1 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=40 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.194 ego_x=257.018 ego_y=-1.951
+[INFO] [1797510445.633859028] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(257.098, -1.951) sec=1797510445
+[INFO] [1797510445.634191550] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.535 sec=1797510445
+[INFO] [1797510445.642808675] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0
+[INFO] [1797510445.658880399] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(257.178, -1.951) sec=1797510445
+[INFO] [1797510445.659301881] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.530 sec=1797510445
+PLAA_TIMING result=skipped frame=255 wall_s=1797510445.665967 odom_s=1797510445.633471 odom_age_ms=32.5 prep_ms=0.0 route_ms=26.3 final_ms=2.1 conversion_ms=2.5 send_ms=0.0 total_ms=31.5 smoother_ms=1.2 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=11 qp_iter=11 qp_points=40 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.208 ego_x=257.098 ego_y=-1.951
+[INFO] [1797510445.683855089] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(257.259, -1.951) sec=1797510445
+[INFO] [1797510445.684268811] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.525 sec=1797510445
+PLAA_TIMING result=sent frame=256 wall_s=1797510445.684730 odom_s=1797510445.658443 odom_age_ms=26.3 prep_ms=0.0 route_ms=15.1 final_ms=2.2 conversion_ms=0.1 send_ms=1.0 total_ms=18.7 smoother_ms=1.3 qp_first_ms=0.9 qp_retry_ms=0.0 qp_first_iter=11 qp_iter=11 qp_points=40 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.221 ego_x=257.178 ego_y=-1.951
+[INFO] [1797510445.684984855] [servicecreator.ap]: [TRAJECTORY] 수신 값 points=153 first=(252.043, -1.949, 0.000) v=1.746 sec=1797510445 nanosec=658442974
+PLAA_TIMING result=skipped frame=257 wall_s=1797510445.703917 odom_s=1797510445.683458 odom_age_ms=20.5 prep_ms=0.0 route_ms=16.5 final_ms=2.2 conversion_ms=0.1 send_ms=0.0 total_ms=18.9 smoother_ms=1.2 qp_first_ms=0.8 qp_retry_ms=0.0 qp_first_iter=10 qp_iter=10 qp_points=40 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.234 ego_x=257.259 ego_y=-1.951
+[INFO] [1797510445.708875620] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(257.340, -1.951) sec=1797510445
+[INFO] [1797510445.709280662] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.520 sec=1797510445
+PLAA_TIMING result=skipped frame=258 wall_s=1797510445.732946 odom_s=1797510445.708455 odom_age_ms=24.5 prep_ms=0.0 route_ms=21.3 final_ms=1.9 conversion_ms=0.1 send_ms=0.0 total_ms=23.5 smoother_ms=1.1 qp_first_ms=0.7 qp_retry_ms=0.0 qp_first_iter=9 qp_iter=9 qp_points=40 qp_backend=proxqp qp_retried=0 qp_solved=1 ego_speed_mps=3.247 ego_x=257.340 ego_y=-1.951
+[INFO] [1797510445.733903750] [servicecreator.ap]: [KINEMATIC_STATE] 송신 값 pos=(257.421, -1.951) sec=1797510445
+[INFO] [1797510445.734254312] [servicecreator.ap]: [ACCEL] 송신 값 linear.x=0.517 sec=1797510445
+[INFO] [1797510445.743037478] [servicecreator.ap]: [POINTCLOUD] 송신 값 0x1 bytes=0

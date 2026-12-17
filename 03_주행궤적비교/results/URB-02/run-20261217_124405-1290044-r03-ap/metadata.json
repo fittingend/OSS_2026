@@ -1,0 +1,10 @@
+{
+  "scenario": "URB-02",
+  "target": "ap",
+  "family": "urban",
+  "image": "decision-ap-integrated:local-aarch64",
+  "duration_s": 70,
+  "drive_start_mono_ns": 21468949458457,
+  "setup_exit_code": 0,
+  "trajectory_topic": "/planning/scenario_planning/trajectory"
+}

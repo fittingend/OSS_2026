@@ -1,0 +1,1 @@
+{"scenario":"HWY-03","target":"ap","native_module":"obstacle_cruise_planner","image":"decision-ap-integrated:local-aarch64","rate_hz":10,"trigger_x":230,"active_s":20,"clear_s":5,"batch_id":"20261217_112454-1047353","trial":3,"trajectory_output_topic":"/planning/scenario_planning/trajectory"}

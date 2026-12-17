@@ -1,0 +1,41 @@
+2026-12-17T09:38:10.508577220Z Starting with user: junohb >> UID 1000, GID: 1000
+2026-12-17T09:38:12.136469863Z [INFO] [launch]: All log files can be found below /home/junohb/.ros/log/2026-12-17-09-38-12-134802-f0fbfc3f8f4d-50748
+2026-12-17T09:38:12.136508863Z [INFO] [launch]: Default logging verbosity is set to INFO
+2026-12-17T09:38:17.393278351Z [INFO] [component_container_mt-1]: process started with pid [50965]
+2026-12-17T09:38:17.393508032Z [INFO] [component_container_mt-2]: process started with pid [50967]
+2026-12-17T09:38:17.393608593Z [INFO] [map_hash_generator-3]: process started with pid [50969]
+2026-12-17T09:38:17.393721993Z [INFO] [autoware_map_projection_loader_node-4]: process started with pid [50971]
+2026-12-17T09:38:17.393844234Z [INFO] [autoware_dummy_perception_publisher_node-5]: process started with pid [50973]
+2026-12-17T09:38:17.393954395Z [INFO] [shape_estimation_node-6]: process started with pid [50975]
+2026-12-17T09:38:17.394051435Z [INFO] [detected_object_feature_remover_node-7]: process started with pid [50977]
+2026-12-17T09:38:17.394147996Z [INFO] [planning_sim_empty_occupancy_grid.py-8]: process started with pid [50979]
+2026-12-17T09:38:17.394243756Z [INFO] [planning_sim_localization_state.py-9]: process started with pid [50981]
+2026-12-17T09:38:17.431434344Z [shape_estimation_node-6] [INFO] [1797500297.430748260] [simulation.shape_estimation]: using boost shape estimation : 0
+2026-12-17T09:38:17.438275138Z [autoware_map_projection_loader_node-4] Load /autoware_map/map_projector_info.yaml
+2026-12-17T09:38:17.438967501Z [autoware_map_projection_loader_node-4] [WARN] [1797500297.438286858] [MapProjectionLoader]: Load /autoware_map/map_projector_info.yaml
+2026-12-17T09:38:17.439116342Z [autoware_map_projection_loader_node-4] DEPRECATED WARNING: projector type "local" is deprecated.Please use "Local" instead. For more info, visit https://github.com/autowarefoundation/autoware.universe/blob/main/map/map_projection_loader README.md
+2026-12-17T09:38:17.549614699Z [component_container_mt-1] [INFO] [1797500297.548821295] [pointcloud_container_perception]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+2026-12-17T09:38:17.552109352Z [component_container_mt-1] [INFO] [1797500297.551585509] [pointcloud_container_perception]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+2026-12-17T09:38:17.552629954Z [component_container_mt-1] [INFO] [1797500297.551655909] [pointcloud_container_perception]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+2026-12-17T09:38:17.558665505Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/pointcloud_container/glog_component_perception' in container '/pointcloud_container_perception'
+2026-12-17T09:38:17.646567268Z [component_container_mt-2] [INFO] [1797500297.645765984] [map.map_container]: Load Library: /opt/autoware/lib/libpointcloud_map_loader_node.so
+2026-12-17T09:38:17.771941299Z [component_container_mt-2] [INFO] [1797500297.771288216] [map.map_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::map_loader::PointCloudMapLoaderNode>
+2026-12-17T09:38:17.772127460Z [component_container_mt-2] [INFO] [1797500297.771350136] [map.map_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::map_loader::PointCloudMapLoaderNode>
+2026-12-17T09:38:18.085348159Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map/pointcloud_map_loader' in container '/map/map_container'
+2026-12-17T09:38:18.088434014Z [component_container_mt-2] [INFO] [1797500298.087650850] [map.map_container]: Load Library: /opt/autoware/lib/liblanelet2_map_loader_node.so
+2026-12-17T09:38:18.107718191Z [component_container_mt-2] [INFO] [1797500298.107200069] [map.map_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::map_loader::Lanelet2MapLoaderNode>
+2026-12-17T09:38:18.107876312Z [component_container_mt-2] [INFO] [1797500298.107257629] [map.map_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::map_loader::Lanelet2MapLoaderNode>
+2026-12-17T09:38:18.113948343Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map/lanelet2_map_loader' in container '/map/map_container'
+2026-12-17T09:38:18.116534596Z [component_container_mt-2] [INFO] [1797500298.116022593] [map.map_container]: Load Library: /opt/autoware/lib/liblanelet2_map_visualization_node.so
+2026-12-17T09:38:18.125239400Z [component_container_mt-2] [INFO] [1797500298.124804877] [map.map_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::lanelet2_map_visualizer::Lanelet2MapVisualizationNode>
+2026-12-17T09:38:18.125798722Z [component_container_mt-2] [INFO] [1797500298.124884878] [map.map_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::lanelet2_map_visualizer::Lanelet2MapVisualizationNode>
+2026-12-17T09:38:18.133990564Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map/lanelet2_map_visualization' in container '/map/map_container'
+2026-12-17T09:38:18.136402496Z [component_container_mt-2] [INFO] [1797500298.135942653] [map.map_container]: Load Library: /opt/autoware/lib/libvector_map_tf_generator_node.so
+2026-12-17T09:38:18.138009744Z [component_container_mt-2] [INFO] [1797500298.137638862] [map.lanelet2_map_loader]: Loaded map format_version: 1
+2026-12-17T09:38:18.143708173Z [component_container_mt-2] [INFO] [1797500298.143301851] [map.map_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::map_tf_generator::VectorMapTFGeneratorNode>
+2026-12-17T09:38:18.144135415Z [component_container_mt-2] [INFO] [1797500298.143372091] [map.map_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::map_tf_generator::VectorMapTFGeneratorNode>
+2026-12-17T09:38:18.144604977Z [component_container_mt-2] [INFO] [1797500298.143664212] [map.lanelet2_map_loader]: Succeeded to load lanelet2_map. Map is published.
+2026-12-17T09:38:18.151011089Z [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map/vector_map_tf_generator' in container '/map/map_container'
+2026-12-17T09:38:18.153776783Z [component_container_mt-2] [INFO] [1797500298.153265701] [map.lanelet2_map_visualization]: Map is loaded
+2026-12-17T09:38:18.153900864Z [component_container_mt-2] 
+2026-12-17T09:38:18.160868219Z [component_container_mt-2] [INFO] [1797500298.160458377] [map.vector_map_tf_generator]: broadcast static tf. map_frame:map, viewer_frame:viewer, x:297.388, y:-3.90705, z:0.0230362

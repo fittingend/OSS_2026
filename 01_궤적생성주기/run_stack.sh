@@ -3,6 +3,7 @@ set -euo pipefail
 
 project_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 code_dir="${project_dir}/../코드"
+source "${project_dir}/arm64_env.sh"
 group="${1:?usage: run_stack.sh URB|HWY}"
 case "${group}" in
   URB)

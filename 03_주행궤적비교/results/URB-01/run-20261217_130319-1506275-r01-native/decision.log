@@ -1,0 +1,8 @@
+[component_container_mt-9] [ERROR] [1797512601.484785248] [planning.scenario_planning.parking.costmap_generator]: Could not find a connection between 'map' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+[component_container_mt-7] [INFO] [1797512602.305782845] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner]: waiting for scenario_topic
+[autoware_scenario_selector_node-4] [INFO] [1797512602.909913934] [planning.scenario_planning.scenario_selector]: Waiting for route.
+[component_container_mt-2] [INFO] [1797512603.843201426] [route_handler]: getMainLanelets: lanelet_sequence = [ids: 17026 26622 16384 ]
+[component_container_mt-2] [INFO] [1797512603.848278412] [planning.mission_planning.mission_planner]: initial pose - x: 250.000000, y: -1.960000, z: 0.000000
+[component_container_mt-2] [INFO] [1797512603.848361772] [planning.mission_planning.mission_planner]: initial orientation - qx: 0.000000, qy: 0.000000, qz: 0.000000, qw: 1.000000
+[component_container_mt-2] [INFO] [1797512603.848395092] [planning.mission_planning.mission_planner]: goal pose - x: 375.000000, y: -1.980000, z: 0.000000
+[component_container_mt-2] [INFO] [1797512603.848421733] [planning.mission_planning.mission_planner]: goal orientation - qx: 0.000000, qy: 0.000000, qz: 0.000000, qw: 1.000000

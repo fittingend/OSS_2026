@@ -1,0 +1,35 @@
+{
+  "scenario": "URB-01",
+  "goal_error_m": 0.042,
+  "intermediate_stops": [
+    {
+      "x": 316.343,
+      "y": -1.967,
+      "time_s": 30.625,
+      "duration_s": 3.3,
+      "resumed": true
+    }
+  ],
+  "stopped_then_restarted": true,
+  "input_events": [
+    {
+      "event": "inputs_started",
+      "scenario": "URB-01",
+      "mono_ns": 10451709384021,
+      "signal_group_id": 29952
+    },
+    {
+      "event": "ego_stopped_for_red",
+      "scenario": "URB-01",
+      "mono_ns": 10485010873303,
+      "x": 316.35237149152664,
+      "y": -1.9673787154343867,
+      "speed_mps": 0.17632843397716538
+    },
+    {
+      "event": "signal_green",
+      "scenario": "URB-01",
+      "mono_ns": 10487109711039
+    }
+  ]
+}

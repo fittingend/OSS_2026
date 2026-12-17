@@ -1,0 +1,988 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-17-13-02-56-978048-ava-1505029
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/glog_control_container_component' in container '/control/control_container'
+[INFO] [component_container_mt-1]: process started with pid [1505345]
+[INFO] [robot_state_publisher-2]: process started with pid [1505347]
+[INFO] [autoware_duplicated_node_checker_node-3]: process started with pid [1505349]
+[INFO] [processing_time_checker_node-4]: process started with pid [1505351]
+[INFO] [service_log_checker_node-5]: process started with pid [1505353]
+[INFO] [component_container-6]: process started with pid [1505355]
+[INFO] [autoware_topic_state_monitor_node-7]: process started with pid [1505357]
+[INFO] [autoware_topic_state_monitor_node-8]: process started with pid [1505359]
+[INFO] [autoware_topic_state_monitor_node-9]: process started with pid [1505361]
+[INFO] [autoware_topic_state_monitor_node-10]: process started with pid [1505363]
+[INFO] [autoware_topic_state_monitor_node-11]: process started with pid [1505365]
+[INFO] [autoware_topic_state_monitor_node-12]: process started with pid [1505367]
+[INFO] [autoware_topic_state_monitor_node-13]: process started with pid [1505369]
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/pointcloud_container/glog_component_control' in container '/pointcloud_container_control'
+[INFO] [autoware_topic_state_monitor_node-14]: process started with pid [1505371]
+[INFO] [autoware_topic_state_monitor_node-15]: process started with pid [1505373]
+[INFO] [autoware_topic_state_monitor_node-16]: process started with pid [1505375]
+[INFO] [autoware_topic_state_monitor_node-17]: process started with pid [1505377]
+[INFO] [component_container-18]: process started with pid [1505379]
+[INFO] [component_container-19]: process started with pid [1505381]
+[INFO] [autoware_diagnostic_graph_aggregator_node-20]: process started with pid [1505389]
+[INFO] [component_state_diagnostics-21]: process started with pid [1505393]
+[INFO] [autoware_hazard_status_converter_node-22]: process started with pid [1505408]
+[INFO] [autoware_mrm_handler_node-23]: process started with pid [1505419]
+[INFO] [autoware_dummy_diag_publisher_node-24]: process started with pid [1505477]
+[INFO] [component_container_mt-25]: process started with pid [1505569]
+[INFO] [component_container_mt-26]: process started with pid [1505600]
+[INFO] [control_evaluator-27]: process started with pid [1505668]
+[INFO] [component_container_mt-28]: process started with pid [1505774]
+[INFO] [web_server.py-29]: process started with pid [1505776]
+[INFO] [initial_pose_adaptor_node-30]: process started with pid [1505778]
+[INFO] [routing_adaptor_node-31]: process started with pid [1505804]
+[INFO] [component_container_mt-32]: process started with pid [1505821]
+[INFO] [autoware_vehicle_door_simulator_node-33]: process started with pid [1505860]
+[INFO] [autoware_simple_planning_simulator_node-34]: process started with pid [1505862]
+[component_container_mt-1] [INFO] [1797512580.947464403] [pointcloud_container_control]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+[component_container_mt-1] [INFO] [1797512580.948282247] [pointcloud_container_control]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[component_container_mt-1] [INFO] [1797512580.948323447] [pointcloud_container_control]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[robot_state_publisher-2] [INFO] [1797512580.809804419] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1797512580.810007100] [robot_state_publisher]: got segment camera0/camera_link
+[robot_state_publisher-2] [INFO] [1797512580.810027500] [robot_state_publisher]: got segment camera0/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797512580.810039980] [robot_state_publisher]: got segment camera1/camera_link
+[robot_state_publisher-2] [INFO] [1797512580.810051420] [robot_state_publisher]: got segment camera1/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797512580.810061180] [robot_state_publisher]: got segment camera2/camera_link
+[robot_state_publisher-2] [INFO] [1797512580.810071740] [robot_state_publisher]: got segment camera2/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797512580.810081620] [robot_state_publisher]: got segment camera3/camera_link
+[robot_state_publisher-2] [INFO] [1797512580.810091060] [robot_state_publisher]: got segment camera3/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797512580.810100940] [robot_state_publisher]: got segment camera4/camera_link
+[robot_state_publisher-2] [INFO] [1797512580.810111260] [robot_state_publisher]: got segment camera4/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797512580.810121100] [robot_state_publisher]: got segment camera5/camera_link
+[robot_state_publisher-2] [INFO] [1797512580.810130580] [robot_state_publisher]: got segment camera5/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797512580.810140060] [robot_state_publisher]: got segment gnss_link
+[robot_state_publisher-2] [INFO] [1797512580.810149980] [robot_state_publisher]: got segment sensor_kit_base_link
+[robot_state_publisher-2] [INFO] [1797512580.810161300] [robot_state_publisher]: got segment tamagawa/imu_link
+[robot_state_publisher-2] [INFO] [1797512580.810171301] [robot_state_publisher]: got segment traffic_light_left_camera/camera_link
+[robot_state_publisher-2] [INFO] [1797512580.810181781] [robot_state_publisher]: got segment traffic_light_left_camera/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797512580.810192821] [robot_state_publisher]: got segment traffic_light_right_camera/camera_link
+[robot_state_publisher-2] [INFO] [1797512580.810202781] [robot_state_publisher]: got segment traffic_light_right_camera/camera_optical_link
+[robot_state_publisher-2] [INFO] [1797512580.810212541] [robot_state_publisher]: got segment velodyne_left
+[robot_state_publisher-2] [INFO] [1797512580.810222061] [robot_state_publisher]: got segment velodyne_left_base_link
+[robot_state_publisher-2] [INFO] [1797512580.810232181] [robot_state_publisher]: got segment velodyne_rear
+[robot_state_publisher-2] [INFO] [1797512580.810241541] [robot_state_publisher]: got segment velodyne_rear_base_link
+[robot_state_publisher-2] [INFO] [1797512580.810251341] [robot_state_publisher]: got segment velodyne_right
+[robot_state_publisher-2] [INFO] [1797512580.810261341] [robot_state_publisher]: got segment velodyne_right_base_link
+[robot_state_publisher-2] [INFO] [1797512580.810270741] [robot_state_publisher]: got segment velodyne_top
+[robot_state_publisher-2] [INFO] [1797512580.810280701] [robot_state_publisher]: got segment velodyne_top_base_link
+[component_container-6] [INFO] [1797512580.956784290] [system.component_state_monitor.container]: Load Library: /opt/autoware/lib/libautoware_component_state_monitor.so
+[component_container-6] [INFO] [1797512580.959277623] [system.component_state_monitor.container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::component_state_monitor::StateMonitor>
+[component_container-6] [INFO] [1797512580.959344023] [system.component_state_monitor.container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::component_state_monitor::StateMonitor>
+[autoware_topic_state_monitor_node-8] [INFO] [1797512580.875447234] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797512580.877557085] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-10] [INFO] [1797512580.877696926] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-11] [INFO] [1797512580.875378594] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797512580.919325539] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-13] [INFO] [1797512580.872751901] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-14] [INFO] [1797512580.886430450] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-15] [INFO] [1797512580.872571460] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-16] [INFO] [1797512580.873057302] [system.topic_state_monitor_system_emergency_control_cmd]: /system/emergency/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-17] [INFO] [1797512580.879068053] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+[autoware_mrm_handler_node-23] [INFO] [1797512580.918392614] [system.mrm_handler]: waiting for operation_mode_availability msg...
+[component_container_mt-25] [INFO] [1797512580.841537941] [control.control_container]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+[component_container_mt-25] [INFO] [1797512580.842458786] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[component_container_mt-25] [INFO] [1797512580.842508906] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[component_container_mt-25] [INFO] [1797512580.937269630] [control.control_container]: Load Library: /opt/autoware/lib/libcontroller_node.so
+[component_container_mt-25] [INFO] [1797512580.955878726] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::motion::control::trajectory_follower_node::Controller>
+[component_container_mt-25] [INFO] [1797512580.955942206] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::motion::control::trajectory_follower_node::Controller>
+[component_container-18] [INFO] [1797512580.998747105] [system.mrm_comfortable_stop_operator.mrm_comfortable_stop_operator_container]: Load Library: /opt/autoware/lib/libautoware_mrm_comfortable_stop_operator_component.so
+[component_container-18] [INFO] [1797512581.000105832] [system.mrm_comfortable_stop_operator.mrm_comfortable_stop_operator_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::mrm_comfortable_stop_operator::MrmComfortableStopOperator>
+[component_container-18] [INFO] [1797512581.000159912] [system.mrm_comfortable_stop_operator.mrm_comfortable_stop_operator_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::mrm_comfortable_stop_operator::MrmComfortableStopOperator>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/system/component_state_monitor/component' in container '/system/component_state_monitor/container'
+[autoware_mrm_handler_node-23] [INFO] [1797512581.018447845] [system.mrm_handler]: waiting for mrm comfortable stop to become available...
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/system/mrm_comfortable_stop_operator' in container '/system/mrm_comfortable_stop_operator/mrm_comfortable_stop_operator_container'
+[web_server.py-29]  * Running on http://localhost:8888/ (Press CTRL+C to quit)
+[autoware_mrm_handler_node-23] [INFO] [1797512581.218453908] [system.mrm_handler]: waiting for mrm emergency stop to become available...
+[autoware_simple_planning_simulator_node-34] [INFO] [1797512581.779293896] [simulation.simple_planning_simulator]: waiting initialization...
+[component_container_mt-26] [INFO] [1797512581.855223644] [control.control_check_container]: Load Library: /opt/autoware/lib/libautoware_glog_component.so
+[component_container_mt-26] [INFO] [1797512581.856100928] [control.control_check_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[component_container_mt-26] [INFO] [1797512581.856146328] [control.control_check_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::glog_component::GlogComponent>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/glog_control_check_container_component' in container '/control/control_check_container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/autoware_state' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/diagnostics' in container '/adapi/container'
+[component_container-19] [INFO] [1797512581.952268380] [system.mrm_emergency_stop_operator.mrm_emergency_stop_operator_container]: Load Library: /opt/autoware/lib/libautoware_mrm_emergency_stop_operator_component.so
+[component_container_mt-26] [INFO] [1797512581.952726182] [control.control_check_container]: Load Library: /opt/autoware/lib/libautoware_lane_departure_checker.so
+[component_container-19] [INFO] [1797512581.954610592] [system.mrm_emergency_stop_operator.mrm_emergency_stop_operator_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::mrm_emergency_stop_operator::MrmEmergencyStopOperator>
+[component_container-19] [INFO] [1797512581.954669192] [system.mrm_emergency_stop_operator.mrm_emergency_stop_operator_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::mrm_emergency_stop_operator::MrmEmergencyStopOperator>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/system/mrm_emergency_stop_operator' in container '/system/mrm_emergency_stop_operator/mrm_emergency_stop_operator_container'
+[component_container_mt-26] [INFO] [1797512581.973879570] [control.control_check_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::lane_departure_checker::LaneDepartureCheckerNode>
+[component_container_mt-26] [INFO] [1797512581.973964131] [control.control_check_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::lane_departure_checker::LaneDepartureCheckerNode>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/trajectory_follower/lane_departure_checker_node' in container '/control/control_check_container'
+[component_container_mt-26] [INFO] [1797512582.004990530] [control.control_check_container]: Load Library: /opt/autoware/lib/libautoware_control_validator_component.so
+[component_container_mt-26] [INFO] [1797512582.008530308] [control.control_check_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::control_validator::ControlValidator>
+[component_container_mt-26] [INFO] [1797512582.008588348] [control.control_check_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::control_validator::ControlValidator>
+[component_container_mt-26] [INFO] [1797512582.119411275] [control.trajectory_follower.lane_departure_checker_node]: waiting for current_twist msg...
+[web_server.py-29] [INFO] [1797512582.226457102] [adapi.web_server]: service not available, waiting again... (/api/interface/version
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/trajectory_follower/controller_node_exe' in container '/control/control_container'
+[component_container_mt-25] [INFO] [1797512582.387794607] [control.control_container]: Load Library: /opt/autoware/lib/libautoware_external_cmd_selector_node.so
+[component_container_mt-25] [INFO] [1797512582.391767067] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::external_cmd_selector::ExternalCmdSelector>
+[component_container_mt-25] [INFO] [1797512582.391826987] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::external_cmd_selector::ExternalCmdSelector>
+[component_container_mt-25] [INFO] [1797512582.416354673] [control.trajectory_follower.controller_node_exe]: Waiting for acceleration data
+[component_container_mt-25] [INFO] [1797512582.416463073] [control.trajectory_follower.controller_node_exe]: Control is skipped since input data is not ready.
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/fail_safe' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/control_validator' in container '/control/control_check_container'
+[component_container_mt-26] [INFO] [1797512582.565941718] [control.control_check_container]: Load Library: /opt/autoware/lib/libautoware_autonomous_emergency_braking_node.so
+[component_container_mt-26] [INFO] [1797512582.692240403] [control.control_check_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::motion::control::autonomous_emergency_braking::AEB>
+[component_container_mt-26] [INFO] [1797512582.692307844] [control.control_check_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::motion::control::autonomous_emergency_braking::AEB>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/heartbeat' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/interface' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/external_cmd_selector' in container '/control/control_container'
+[component_container_mt-25] [INFO] [1797512582.947812190] [control.control_container]: Load Library: /opt/autoware/lib/libautoware_external_cmd_converter.so
+[component_container_mt-25] [INFO] [1797512582.955162548] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::external_cmd_converter::ExternalCmdConverterNode>
+[component_container_mt-25] [INFO] [1797512582.955238388] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::external_cmd_converter::ExternalCmdConverterNode>
+[component_container_mt-25] [INFO] [1797512583.156980620] [control.control_container]: Load Library: /opt/autoware/lib/libautoware_shift_decider_node.so
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/external_cmd_converter' in container '/control/control_container'
+[component_container_mt-25] [INFO] [1797512583.161432122] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::shift_decider::ShiftDecider>
+[component_container_mt-25] [INFO] [1797512583.161512843] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::shift_decider::ShiftDecider>
+[component_container_mt-26] [INFO] [1797512583.165621704] [control.control_check_container]: Load Library: /opt/autoware/lib/libautoware_collision_detector.so
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/autonomous_emergency_braking' in container '/control/control_check_container'
+[component_container_mt-26] [INFO] [1797512583.170204327] [control.control_check_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::collision_detector::CollisionDetectorNode>
+[component_container_mt-26] [INFO] [1797512583.170270687] [control.control_check_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::collision_detector::CollisionDetectorNode>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/autoware_shift_decider' in container '/control/control_container'
+[component_container_mt-25] [INFO] [1797512583.185886647] [control.control_container]: Load Library: /opt/autoware/lib/libvehicle_cmd_gate_node.so
+[component_container_mt-25] [INFO] [1797512583.197974949] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::vehicle_cmd_gate::VehicleCmdGate>
+[component_container_mt-25] [INFO] [1797512583.198046509] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::vehicle_cmd_gate::VehicleCmdGate>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/autoware_api/external/rtc_controller/node' in container '/autoware_api/external/rtc_controller/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/localization' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/collision_detector' in container '/control/control_check_container'
+[component_container_mt-26] [INFO] [1797512583.435411083] [control.collision_detector]: waiting for current odometry...
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/motion' in container '/adapi/container'
+[autoware_topic_state_monitor_node-13] [INFO] [1797512583.872753239] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/operation_mode' in container '/adapi/container'
+[autoware_topic_state_monitor_node-15] [INFO] [1797512583.972522309] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-14] [INFO] [1797512583.973941357] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-11] [INFO] [1797512583.975204443] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797512583.975401324] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797512583.977455735] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-10] [INFO] [1797512583.977661896] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-17] [INFO] [1797512583.979018543] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797512584.019246668] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/perception' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/vehicle_cmd_gate' in container '/control/control_container'
+[component_container_mt-25] [INFO] [1797512584.207174469] [control.control_container]: Load Library: /opt/autoware/lib/libautoware_operation_mode_transition_manager_node.so
+[component_container_mt-25] [INFO] [1797512584.215936834] [control.control_container]: Found class: rclcpp_components::NodeFactoryTemplate<autoware::operation_mode_transition_manager::OperationModeTransitionManager>
+[component_container_mt-25] [INFO] [1797512584.216004274] [control.control_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<autoware::operation_mode_transition_manager::OperationModeTransitionManager>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/control/autoware_operation_mode_transition_manager' in container '/control/control_container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/planning' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/routing' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/vehicle' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/vehicle_info' in container '/adapi/container'
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/adapi/node/vehicle_door' in container '/adapi/container'
+[autoware_simple_planning_simulator_node-34] [INFO] [1797512586.799278202] [simulation.simple_planning_simulator]: waiting initialization...
+[autoware_topic_state_monitor_node-13] [INFO] [1797512586.872762978] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-15] [INFO] [1797512586.972535808] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-11] [INFO] [1797512586.975207702] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797512586.975407823] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797512586.977458353] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-17] [INFO] [1797512586.979020521] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797512587.019272567] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-14] [INFO] [1797512587.073938766] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-10] [INFO] [1797512587.077644025] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+[component_container_mt-26] [INFO] [1797512587.204796796] [control.trajectory_follower.lane_departure_checker_node]: waiting for current_twist msg...
+[component_container_mt-25] [INFO] [1797512587.426392169] [control.trajectory_follower.controller_node_exe]: Waiting for acceleration data
+[component_container_mt-25] [INFO] [1797512587.426513769] [control.trajectory_follower.controller_node_exe]: Control is skipped since input data is not ready.
+[component_container_mt-26] [INFO] [1797512588.364165323] [control.autonomous_emergency_braking]: [AEB] waiting for ego velocity
+[component_container_mt-26] [INFO] [1797512588.435413088] [control.collision_detector]: waiting for current odometry...
+[autoware_topic_state_monitor_node-13] [INFO] [1797512589.972767108] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-15] [INFO] [1797512590.072535538] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-14] [INFO] [1797512590.073943865] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-11] [INFO] [1797512590.075196512] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797512590.075398713] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797512590.077457963] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-10] [INFO] [1797512590.077653404] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-17] [INFO] [1797512590.079012851] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797512590.119274017] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_simple_planning_simulator_node-34] [INFO] [1797512591.799314687] [simulation.simple_planning_simulator]: waiting initialization...
+[component_container_mt-26] [INFO] [1797512592.304784271] [control.trajectory_follower.lane_departure_checker_node]: waiting for current_twist msg...
+[component_container_mt-25] [INFO] [1797512592.436346784] [control.trajectory_follower.controller_node_exe]: Waiting for acceleration data
+[component_container_mt-25] [INFO] [1797512592.436454704] [control.trajectory_follower.controller_node_exe]: Control is skipped since input data is not ready.
+[autoware_topic_state_monitor_node-13] [INFO] [1797512593.072752678] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-14] [INFO] [1797512593.073954364] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-11] [INFO] [1797512593.075208770] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797512593.075399371] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797512593.077469342] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-10] [INFO] [1797512593.077666383] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797512593.119279236] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-15] [INFO] [1797512593.172523308] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-17] [INFO] [1797512593.179009421] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+[component_container_mt-26] [INFO] [1797512593.364182288] [control.autonomous_emergency_braking]: [AEB] waiting for ego velocity
+[component_container_mt-26] [INFO] [1797512593.535400843] [control.collision_detector]: waiting for current odometry...
+[autoware_topic_state_monitor_node-13] [INFO] [1797512596.172746128] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-14] [INFO] [1797512596.173938134] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-11] [INFO] [1797512596.175201780] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797512596.175395461] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797512596.177463192] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-10] [INFO] [1797512596.177646193] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-17] [INFO] [1797512596.179014600] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797512596.219279166] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-15] [INFO] [1797512596.272517558] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+[autoware_simple_planning_simulator_node-34] [INFO] [1797512596.824313939] [simulation.simple_planning_simulator]: waiting initialization...
+[component_container_mt-26] [INFO] [1797512597.404861627] [control.trajectory_follower.lane_departure_checker_node]: waiting for current_twist msg...
+[component_container_mt-25] [INFO] [1797512597.446343159] [control.trajectory_follower.controller_node_exe]: Waiting for acceleration data
+[component_container_mt-25] [INFO] [1797512597.446450600] [control.trajectory_follower.controller_node_exe]: Control is skipped since input data is not ready.
+[component_container_mt-26] [INFO] [1797512598.464129043] [control.autonomous_emergency_braking]: [AEB] waiting for ego velocity
+[component_container_mt-26] [INFO] [1797512598.635353079] [control.collision_detector]: waiting for current odometry...
+[autoware_topic_state_monitor_node-13] [INFO] [1797512599.172761986] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-11] [INFO] [1797512599.175211879] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797512599.175407640] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797512599.177464610] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-15] [INFO] [1797512599.272524697] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-14] [INFO] [1797512599.273942504] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-10] [INFO] [1797512599.277642243] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-17] [INFO] [1797512599.279012730] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797512599.319296216] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_simple_planning_simulator_node-34] [INFO] [1797512601.824333024] [simulation.simple_planning_simulator]: waiting initialization...
+[autoware_topic_state_monitor_node-13] [INFO] [1797512602.172762925] [system.topic_state_monitor_control_command_control_cmd]: /control/command/control_cmd has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-11] [INFO] [1797512602.275188569] [system.topic_state_monitor_scenario_planning_trajectory]: /planning/scenario_planning/trajectory has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-8] [INFO] [1797512602.275397850] [system.topic_state_monitor_initialpose3d]: /initialpose3d has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [INFO] [1797512602.277468780] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-10] [INFO] [1797512602.277645181] [system.topic_state_monitor_mission_planning_route]: /planning/mission_planning/route has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-17] [INFO] [1797512602.279017348] [system.topic_state_monitor_transform_map_to_base_link]: /tf has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-15] [INFO] [1797512602.372509386] [system.topic_state_monitor_vehicle_status_steering_status]: /vehicle/status/steering_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-14] [INFO] [1797512602.373930514] [system.topic_state_monitor_vehicle_status_velocity_status]: /vehicle/status/velocity_status has not received. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-12] [INFO] [1797512602.419270625] [system.topic_state_monitor_trajectory_follower_control_cmd]: /control/trajectory_follower/control_cmd has not received. Set ERROR in diagnostics.
+[component_container_mt-25] [INFO] [1797512602.456615936] [control.trajectory_follower.controller_node_exe]: Waiting for acceleration data
+[component_container_mt-25] [INFO] [1797512602.456731417] [control.trajectory_follower.controller_node_exe]: Control is skipped since input data is not ready.
+[component_container_mt-26] [INFO] [1797512602.504787623] [control.trajectory_follower.lane_departure_checker_node]: waiting for current_twist msg...
+[service_log_checker_node-5] [ERROR] [1797512602.828498558] [system.service_log_checker]: /api/routing/set_route_points: status code 1 'The route is already set.' (/adapi/node/routing)
+[component_container_mt-26] [INFO] [1797512602.904752348] [control.trajectory_follower.lane_departure_checker_node]: waiting for route msg...
+[component_container_mt-26] [ERROR] [1797512603.340994098] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [INFO] [1797512603.904803181] [control.trajectory_follower.lane_departure_checker_node]: waiting for reference_trajectory msg...
+[autoware_topic_state_monitor_node-9] [WARN] [1797512676.077471638] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797512679.177462999] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic rate has dropped to the warning level. Set WARN in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797512751.477461785] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797512754.577453506] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic rate has dropped to the warning level. Set WARN in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797512826.877479332] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797512829.977466373] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic rate has dropped to the warning level. Set WARN in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797512902.077465453] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797512905.177460053] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic rate has dropped to the warning level. Set WARN in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797512977.277461213] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797512980.377458054] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797512983.377471362] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic rate has dropped to the warning level. Set WARN in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513055.477470402] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513058.577462323] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic rate has dropped to the warning level. Set WARN in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513130.677466283] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513133.773136102] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic rate has dropped to the warning level. Set WARN in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513205.877462924] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513208.977461365] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic rate has dropped to the warning level. Set WARN in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513281.077463685] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513284.177470965] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic rate has dropped to the warning level. Set WARN in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513356.477462591] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513359.577466672] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513434.477462594] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513437.577461035] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic rate has dropped to the warning level. Set WARN in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513509.677450195] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513512.677478863] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic rate has dropped to the warning level. Set WARN in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513584.877455316] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513587.877465544] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic rate has dropped to the warning level. Set WARN in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513660.077465102] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513663.077471069] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic rate has dropped to the warning level. Set WARN in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513735.177465150] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513738.277491104] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513741.377473976] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[autoware_topic_state_monitor_node-9] [WARN] [1797513744.477464289] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513744.740839621] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513745.247195141] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513745.753641541] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513746.260085102] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513746.766740263] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513747.273163944] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513747.477468297] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513747.779709785] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513748.286127265] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513748.792596066] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513749.299270227] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513749.807246115] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513750.313715116] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513750.477473944] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513750.820083356] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513751.327865443] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513751.834438084] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513752.340915365] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513752.847220325] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513753.353708205] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513753.477474391] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513753.860094366] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513754.366258245] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513754.872478124] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513755.379265766] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513755.885637526] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513756.391818285] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513756.577474544] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513756.898217126] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513757.404384765] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513757.910726325] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513758.417177485] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513758.923254884] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513759.429729564] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513759.677461697] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513759.936278525] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513760.442624805] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513760.948923765] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513761.455506766] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513761.961899527] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513762.468469688] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513762.773148188] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513762.975164249] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513763.481611250] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513763.987987930] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513764.495486136] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513765.003657985] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513765.510059985] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513765.777423017] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513766.016274425] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513766.522724825] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513767.028985105] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513767.535471145] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513768.041961386] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513768.548494667] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513768.777460225] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513769.055116508] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513769.561576429] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513770.067934709] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513770.574203508] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513771.080419188] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513771.586343826] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513771.777464232] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513772.092677946] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513772.599168626] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513773.105772427] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513773.612004507] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513774.118578268] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513774.625314070] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513774.877457185] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513775.131645830] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513775.638052630] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513776.145900478] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513776.653266163] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513777.159778884] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513777.666168084] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513777.877465672] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513778.172438283] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513778.678630763] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513779.185075163] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513779.691249922] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513780.197542082] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513780.703876762] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513780.977517385] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513781.210397563] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513781.716712082] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513782.223110763] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513782.729387242] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513783.235771402] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513783.743155048] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513784.077466058] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513784.249535248] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513784.756077409] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513785.262565650] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513785.770297776] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513786.276664337] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513786.782981376] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513787.177482851] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513787.289569778] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513787.796085898] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513788.302518659] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513788.808973099] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513789.315176059] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513789.821489258] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513790.277459364] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513790.328123500] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513790.834649701] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513791.341076061] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513791.847608942] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513792.353892982] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513792.860237782] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513793.366718542] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513793.377455077] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513793.873163223] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513794.379407382] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513794.885813182] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513795.391905541] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513795.898264341] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513796.377480044] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513796.404259619] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513796.910769660] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513797.417514982] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513797.923855782] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513798.430281983] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513798.936742423] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513799.442995143] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513799.477462757] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513799.949272142] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513800.455798343] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513800.963803511] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513801.470165551] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513801.976577272] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513802.482801231] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513802.577449470] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513802.991160321] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513803.497260760] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513804.003609960] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513804.510074721] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513805.016430681] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513805.522511839] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513805.577467317] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513806.029056720] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513806.534965918] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513807.041283638] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513807.547624198] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513808.053758357] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513808.560064756] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513808.677458670] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513809.066414156] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513809.572534395] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513810.079174237] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513810.585302676] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513811.091687436] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513811.598151196] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513811.773146681] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513812.104354676] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513812.610541755] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513813.117129236] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513813.623439236] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513814.129933356] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513814.636327157] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513814.777439150] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513815.142878078] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513815.649274318] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513816.155657718] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513816.664314570] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513817.170785610] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513817.677103810] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513817.877461783] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513818.183447370] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513818.689681850] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513819.195989169] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513819.702409010] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513820.208703849] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513820.715027569] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513820.877469710] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513821.222526255] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513821.729075216] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513822.235487576] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513822.741740176] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513823.249531743] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513823.755822383] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513823.977464503] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513824.262215983] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513824.768829704] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513825.275050384] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513825.781867266] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513826.288404467] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513826.794632066] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513827.077476376] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513827.301204707] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513827.807311026] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513828.313667986] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513828.820060466] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513829.326626108] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513829.834281994] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513830.177459529] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513830.340769435] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513830.847075475] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513831.353548315] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513831.859619914] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513832.366088714] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513832.872345074] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513833.177460216] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513833.378656554] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513833.884930433] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513834.391340074] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513834.897694474] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513835.404127794] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513835.910586595] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513836.177461024] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513836.417025835] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513836.923474075] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513837.429759195] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513837.936041595] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513838.442517515] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513838.948664634] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513839.177474871] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513839.454913274] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513839.961123513] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513840.467503033] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513840.973776833] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513841.479939712] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513841.986429353] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513842.277462584] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513842.500896234] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513843.007496675] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513843.513954275] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513844.020356916] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513844.526826796] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513845.033227717] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513845.277462791] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513845.539316595] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513846.045468154] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513846.552202916] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513847.058449316] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513847.564992317] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513848.071299596] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513848.377454944] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513848.577652796] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513849.084047477] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513849.590378717] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513850.096895517] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513850.603409918] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513851.109772998] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513851.377458512] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513851.616220679] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513852.122757920] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513852.628978119] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513853.135466720] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513853.642987566] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513854.149179045] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513854.477457624] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513854.655521245] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513855.162187286] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513855.668695127] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513856.175094407] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513856.681511848] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513857.187901048] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513857.477463872] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513857.694107207] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513858.200294446] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513858.706782327] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513859.213154847] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513859.719630408] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513860.226114928] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513860.477487399] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513860.732598449] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513861.238897329] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513861.745109888] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513862.251585849] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513862.757905769] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513863.264445970] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513863.577471592] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513863.771098851] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513864.277548252] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513864.783691250] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513865.289964130] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513865.796387490] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513866.302646050] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513866.677462625] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513866.808960330] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513867.315186729] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513867.821601449] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513868.328110730] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513868.834389210] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513869.340738090] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513869.773149916] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513869.848534977] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513870.354962658] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513870.861296537] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513871.367536257] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513871.873672696] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513872.381976986] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513872.773153163] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513872.888296546] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513873.394560625] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513873.901061786] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513874.407678547] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513874.914108548] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513875.420528308] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513875.773154611] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513875.926920428] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513876.434706555] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513876.941096996] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513877.447577516] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513877.953823276] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513878.460400597] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513878.777436640] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513878.966881358] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513879.473068437] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513879.979419357] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513880.485707716] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513880.992079676] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513881.498152355] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513881.877462153] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513882.004512115] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513882.510655554] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513883.017077394] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513883.523321554] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513884.029655754] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513884.535751912] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513884.977455026] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513885.042090232] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513885.548488553] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513886.054942753] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513886.561146192] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513887.067824714] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513887.574132554] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513887.977465633] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513888.080525434] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513888.586935114] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513889.093243194] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513889.599383233] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513890.107186800] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513890.613587961] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513891.077457946] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513891.119947721] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513891.626448961] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513892.132681841] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513892.638808560] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513893.152049115] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513893.658090233] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513894.077461193] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513894.164490113] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513894.670800073] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513895.177000992] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513895.683292232] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513896.189732352] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513896.696113553] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513897.077466601] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513897.202488313] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513897.708683632] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513898.215069992] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513898.721205991] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513899.227691272] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513899.733994871] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513900.177468113] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513900.240256591] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513900.746553831] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513901.253282873] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513901.759546992] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513902.265875312] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513902.772440953] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513903.277466026] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513903.278866873] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513903.785268834] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513904.291559713] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513904.797944514] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513905.304335474] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513905.810863595] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513906.317280235] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513906.377470099] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513906.823687075] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513907.330242356] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513907.836643117] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513908.343096477] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513908.849593798] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513909.356070798] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513909.477462132] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513909.862533359] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513910.368803919] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513910.875143959] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513911.381350558] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513911.887552077] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513912.396179009] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513912.477467580] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513912.902539729] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513913.408901889] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513913.916548135] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513914.422966656] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513914.929244695] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513915.435638055] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513915.477467667] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513915.942102856] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513916.448510296] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513916.954993177] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513917.461403617] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513917.967607856] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513918.473906016] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513918.577475620] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513918.980057455] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513919.486234934] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513919.992614414] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513920.498938654] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513921.005472375] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513921.511806535] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513921.677469293] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513922.018320576] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513922.524702296] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513923.031031336] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513923.537107175] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513924.043513935] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513924.550029256] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513924.773128064] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513925.056592897] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513925.562825696] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513926.069283697] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513926.575585736] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513927.082066697] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513927.588269216] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513927.773144271] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513928.094379055] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513928.600687455] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513929.107286456] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513929.613608016] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513930.119917456] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513930.626188935] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513930.777438740] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513931.132615696] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513931.638864895] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513932.145223215] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513932.651537215] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513933.158202737] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513933.664708097] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513933.777451627] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513934.170798936] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513934.677180576] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513935.183437176] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513935.690012737] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513936.196389657] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513936.702885978] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513936.877486621] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513937.209525899] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513937.715816979] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513938.222212499] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513938.728427259] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513939.234812099] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513939.741175299] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513939.977463373] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513940.247433058] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513940.753893379] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513941.260554300] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513941.767014741] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513942.273187420] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513942.779521580] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513943.077455926] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513943.285924260] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513943.792394261] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513944.298818661] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513944.805340862] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513945.311446301] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513945.818014062] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513946.077531614] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513946.324434262] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513946.830888583] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513947.337114222] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513947.843598263] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513948.349965983] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513948.856342703] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513949.177476527] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513949.362739703] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513949.869255224] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513950.375715185] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513950.881959384] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513951.388176583] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513951.894460063] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513952.277459079] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513952.400913904] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513952.907032302] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513953.413196421] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513953.919829183] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513954.426311263] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513954.932597543] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513955.277460247] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513955.438804182] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513955.945144262] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513956.451295621] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513956.958157704] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513957.464448504] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513957.970800584] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513958.277469694] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513958.476924262] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513958.983379543] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513959.489771183] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513959.996019103] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513960.502359583] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513961.008704943] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513961.377460447] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513961.515021022] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513962.021437143] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513962.527913423] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513963.034403064] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513963.540583863] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513964.046746822] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513964.377470494] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513964.553065702] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513965.059826224] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513965.565959863] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513966.072250583] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513966.578646063] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513967.084995303] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513967.377471662] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513967.591398063] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513968.097764103] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513968.604018103] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513969.110362463] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513969.616596582] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513970.123189343] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513970.477462655] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513970.629513103] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513971.135720903] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513971.642122103] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513972.148911665] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513972.655317665] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513973.161534185] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513973.477462822] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513973.667931105] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513974.174148424] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513974.680540184] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513975.187114825] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513975.693297025] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513976.199746865] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513976.477466029] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513976.705786384] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513977.212183384] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513977.718471783] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513978.225203425] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513978.731562625] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513979.237863065] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513979.477468717] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513979.744407346] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513980.250583785] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513980.756962105] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513981.263376586] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513981.769883746] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513982.276324267] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513982.477472884] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513982.782954108] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513983.289516269] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513983.795930550] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513984.302405070] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513984.808804231] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513985.315266031] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513985.577463077] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513985.821567991] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513986.327806350] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513986.834197910] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513987.340687591] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513987.847235112] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513988.353575152] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513988.577469084] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513988.859903112] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513989.366161912] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513989.872179750] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513990.378543030] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513990.884921190] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513991.391412031] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513991.677477277] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513991.897835271] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513992.404205711] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513992.910410950] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513993.416625230] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513993.923078790] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513994.429740352] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513994.677505765] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513994.936015871] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513995.442616673] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513995.948927993] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513996.454966871] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513996.961326951] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513997.467686311] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797513997.773149215] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797513997.973997751] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513998.480330231] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513998.986334749] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513999.493103671] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797513999.999480351] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514000.505750351] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514000.777434444] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514001.012277552] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514001.518432551] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514002.024697510] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514002.531026510] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514003.037190509] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514003.543606710] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514003.777449452] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514004.050007790] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514004.556458830] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514005.062958671] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514005.569470392] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514006.075862472] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514006.582348513] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514006.877462765] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514007.089888519] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514007.596418840] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514008.102816520] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514008.609186800] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514009.115310319] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514009.621549758] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514009.877474052] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514010.127843038] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514010.634151318] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514011.140518118] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514011.646945878] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514012.153277678] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514012.659676038] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514012.977459525] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514013.166144719] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514013.672455919] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514014.178748278] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514014.685160199] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514015.191336478] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514015.697799158] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514016.077473838] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514016.204244799] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514016.710630279] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514017.217001399] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514017.723431640] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514018.229673799] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514018.735872118] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514019.177456751] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514019.242194958] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514019.748515918] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514020.254896558] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514020.761486439] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514021.268145321] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514021.774440121] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514022.177457358] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514022.280889881] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514022.787168521] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514023.293376200] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514023.799978241] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514024.306246081] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514024.812679681] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514025.177468765] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514025.319017761] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514025.825284401] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514026.331429160] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514026.840510893] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514027.346798853] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514027.853532575] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514028.277458798] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514028.359840175] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514028.866261935] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514029.372918457] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514029.879523338] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514030.385960658] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514030.892624700] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514031.377464951] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514031.398959580] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514031.905935463] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514032.412345583] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514032.918624383] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514033.424901823] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514033.931364343] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514034.377470839] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514034.437711423] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514034.944096223] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514035.450533864] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514035.956891264] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514036.463228664] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514036.969620264] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514037.377471566] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514037.476442666] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514037.983075188] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514038.489498188] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514038.995814908] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514039.502238548] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514040.008677749] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514040.477453479] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514040.514876988] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514041.021325628] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514041.527582668] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514042.034106589] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514042.540491709] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514043.047084950] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514043.477457006] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514043.553423030] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514044.059790030] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514044.566114030] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514045.072770912] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514045.578967511] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514046.085352471] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514046.477478334] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514046.591613351] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514047.097924550] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514047.604477471] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514048.110916872] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514048.617235392] [control.collision_detector]: Failed to get transform from object frame to base_link
+[component_container_mt-26] [ERROR] [1797514049.123620032] [control.collision_detector]: Failed to get transform from object frame to base_link
+[autoware_topic_state_monitor_node-9] [WARN] [1797514049.577464846] [system.topic_state_monitor_object_recognition_objects]: /perception/object_recognition/objects topic is timeout. Set ERROR in diagnostics.
+[component_container_mt-26] [ERROR] [1797514049.630028912] [control.collision_detector]: Failed to get transform from object frame to base_link

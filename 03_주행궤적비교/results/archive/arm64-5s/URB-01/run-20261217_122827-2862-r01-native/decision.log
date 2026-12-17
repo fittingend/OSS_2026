@@ -1,0 +1,7 @@
+[component_container_mt-7] [INFO] [1797510508.777842471] [planning.scenario_planning.lane_driving.behavior_planning.behavior_path_planner]: waiting for scenario_topic
+[autoware_scenario_selector_node-4] [INFO] [1797510510.063929421] [planning.scenario_planning.scenario_selector]: Waiting for route.
+[component_container_mt-2] [INFO] [1797510511.115458227] [route_handler]: getMainLanelets: lanelet_sequence = [ids: 17026 26622 16384 ]
+[component_container_mt-2] [INFO] [1797510511.120310012] [planning.mission_planning.mission_planner]: initial pose - x: 250.000000, y: -1.960000, z: 0.000000
+[component_container_mt-2] [INFO] [1797510511.120397372] [planning.mission_planning.mission_planner]: initial orientation - qx: 0.000000, qy: 0.000000, qz: 0.000000, qw: 1.000000
+[component_container_mt-2] [INFO] [1797510511.120433613] [planning.mission_planning.mission_planner]: goal pose - x: 375.000000, y: -1.980000, z: 0.000000
+[component_container_mt-2] [INFO] [1797510511.120463053] [planning.mission_planning.mission_planner]: goal orientation - qx: 0.000000, qy: 0.000000, qz: 0.000000, qw: 1.000000

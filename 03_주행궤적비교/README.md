@@ -1,55 +1,55 @@
-# 주행궤적적합성 시험
+# ARM64 주행 궤적 비교
 
-AP Decision과 native Decision에 같은 Town01/Town06 시나리오 입력을 **각각 별도로** 주입하고, 최종 ROS trajectory의 경로 형상을 비교한다. 대상은 `URB-01`, `URB-02`, `URB-03`, `HWY-01`, `HWY-02`, `HWY-03`이다. 시나리오별 시작 위치·경로·신호·객체 설정은 `SCENARIOS/town01-urban/scenarios.json`과 `SCENARIOS/town06-highway/scenarios.json`에 있다.
+Town01의 URB-01~03과 Town06의 HWY-01~03을 AP와 native에서 각각 실행한다. 같은 시나리오에서 두 Decision이 출력한 최종 ROS 궤적의 경로 형상을 비교한다. 지도와 실행 코드는 `../코드/`에서 공유한다. 시작 위치, 목적지, 신호, 객체 설정은 `../코드/SCENARIOS/town01-urban/scenarios.json`과 `../코드/SCENARIOS/town06-highway/scenarios.json`에 있다.
+
+## ARM64 준비
+
+Docker, Python 3, Matplotlib이 필요하다. `arm64_env.sh`에서 `ARCH=aarch64`와 Docker 플랫폼 `linux/arm64`를 지정한다.
+
+| 구성 | 기본 이미지 |
+|---|---|
+| Decision-AP | `decision-ap-integrated:local-aarch64` |
+| native Decision | `junohb/autoware-partition:sample-adsw-decision-arm64` |
+| Perception | `ghcr.io/oss-test-group/adsw-perception:latest` |
+| Control | `ghcr.io/oss-test-group/adsw-control:latest` |
+
+native에서는 Control이 시스템 진단 노드를 담당한다. Decision에서 중복 실행되지 않도록 `launch_system:=false`를 설정한다. native 이미지를 변경할 때는 두 터미널에서 같은 `NATIVE_DECISION_IMAGE`를 지정한다. Perception과 Control은 스택 시작 전에 `KATECH_PERCEPTION_IMAGE`와 `KATECH_CONTROL_IMAGE`로 지정할 수 있다.
 
 ## 실행
 
-Docker와 시험 이미지가 준비된 환경에서 첫 터미널에 스택을 실행한다. 같은 지도에 속한 시나리오는 열린 스택을 재사용할 수 있다. AP와 native는 각각 따로 실행한다.
+두 터미널에서 다음 폴더로 이동한다. 다른 시험에서 실행한 스택은 먼저 종료한다.
 
 ```bash
-cd /home/sujin/Documents/01_GIT/01_OSS/OSS_입회평가/03_주행궤적비교
-./SCENARIOS/run_stack.sh urb ap
+cd "$HOME/Desktop/OSS_입회시험_2026/03_주행궤적비교"
 ```
 
-둘째 터미널에서 시나리오 입력과 trajectory 로그를 수집한다. 두 번째 인수는 반복 횟수, 세 번째 인수는 회차별 주행 기록 시간(초)이다.
+화면 없이 실행하려면 첫 번째 터미널에서 `export KATECH_RVIZ=false`를 설정한다. 아래 표를 한 행씩 진행한다. 첫 번째 터미널에서 스택을 시작하고 지도가 준비되면 두 번째 터미널에서 시험을 실행한다. 시험이 끝나면 첫 번째 터미널에서 Ctrl-C로 종료하고 다음 행으로 넘어간다.
+
+| 지도와 대상 | 첫 번째 터미널 | 두 번째 터미널 |
+|---|---|---|
+| Town01 AP | `./run_stack.sh URB` | `./run_all.sh URB 5` |
+| Town01 native | `./run_stack.sh URB native` | `./run_all.sh URB 5` |
+| Town06 AP | `./run_stack.sh HWY` | `./run_all.sh HWY 5` |
+| Town06 native | `./run_stack.sh HWY native` | `./run_all.sh HWY 5` |
+
+`run_all.sh`는 해당 지도의 01~03을 순서대로 실행한다. 기본 반복 횟수는 시나리오당 5회다. 시나리오별로 AP와 native의 누적 회차 수가 같아지면 자동으로 비교 표와 그래프를 생성한다. 두 대상에서 같은 횟수와 기록 시간을 사용한다.
+
+개별 시험은 `./run_scenario.sh 시나리오 [반복횟수] [기록시간(초)]`로 실행한다. 기본 1회이며 URB 전체와 HWY-03은 70초, HWY-01과 HWY-02는 100초 동안 기록한다. 개별 실행은 수집만 수행한다.
 
 ```bash
-./SCENARIOS/run_scenario.sh URB-01
-./SCENARIOS/run_scenario.sh URB-02
-./SCENARIOS/run_scenario.sh URB-03
+./run_scenario.sh URB-01
+./run_scenario.sh HWY-03 5 70
 ```
-
-첫 터미널에서 `Ctrl-C`로 AP 스택을 종료한 뒤 native를 실행하고 위 세 시나리오를 다시 주입한다.
-
-```bash
-./SCENARIOS/run_stack.sh urb native
-./SCENARIOS/run_scenario.sh URB-01
-./SCENARIOS/run_scenario.sh URB-02
-./SCENARIOS/run_scenario.sh URB-03
-```
-
-고속도로도 같은 순서로 진행한다. 스택 명령은 `urb` 또는 `hwy`로 지도를 선택하며, 개별 시나리오 ID는 주입 명령에만 입력한다.
-
-```bash
-./SCENARIOS/run_stack.sh hwy ap
-./SCENARIOS/run_scenario.sh HWY-01
-./SCENARIOS/run_scenario.sh HWY-02
-./SCENARIOS/run_scenario.sh HWY-03
-```
-
-AP 스택을 종료하고 `./SCENARIOS/run_stack.sh hwy native`를 실행한 뒤 HWY-01~03을 다시 주입한다. 반복 시험은 예를 들어 `./SCENARIOS/run_scenario.sh HWY-03 5 70`으로 실행한다. URB 기본 기록 시간은 70초, HWY-01/02는 100초, HWY-03은 70초다.
-
-AP 기본 이미지는 URB에 `decision-ap-integrated:scenario-8hz`, HWY에 `decision-ap-integrated:map-retry-20261217`이며, native 기본 이미지는 `decision-latency:output-20261217`이다. 필요하면 스택 실행 전에 `INTEGRATED_IMAGE` 또는 `NATIVE_DECISION_IMAGE` 환경 변수로 바꾼다. 실제 이미지는 회차별 `metadata.json`에 기록된다.
 
 ## 수집 로그
 
-주입 스크립트는 **분석을 자동 실행하지 않는다**. 결과는 `SCENARIOS/results/<시나리오>/run-날짜-번호-r01-ap/` 또는 `...-native/`에 저장된다.
+스택 로그는 `logs/town01-map/stack-logs/` 또는 `logs/town06-map/stack-logs/` 아래 `ap/`, `native/`로 구분한다. 회차별 결과는 `results/<시나리오>/run-날짜-번호-r01-ap/` 또는 `...-native/`에 저장한다. 이전 이미지의 URB-01 기록은 `results/archive/`에, ARM64 실행 확인용 5초 기록과 그래프는 `results/archive/arm64-5s/`에 보존한다. 두 자료 모두 기본 집계에서 제외한다.
 
 | 파일 | 내용 |
 |---|---|
 | `metadata.json` | 시나리오, 대상, Decision 이미지, 기록 시간, 주행 시작 단조 시각, trajectory 토픽 |
 | `setup.log` | 초기 위치, 경로 설정, 자율주행 모드 전환 결과 |
-| `inputs.jsonl` | 신호·객체 주입기의 이벤트와 발행 시각; Town01은 신호 전환과 보행자 이벤트 포함 |
+| `inputs.jsonl` | 신호·객체 주입기의 이벤트와 발행 시각. Town01은 신호 전환과 보행자 이벤트 포함 |
 | `trajectory.jsonl` | `/planning/scenario_planning/trajectory`에서 수신한 **모든** 궤적의 ROS stamp, map 좌표계 점 `(x, y, 속도)`, 수신 단조 시각과 차량 odometry |
 | `decision.log` | 해당 회차의 Decision 컨테이너 로그 |
 
@@ -57,11 +57,11 @@ AP 기본 이미지는 URB에 `decision-ap-integrated:scenario-8hz`, HWY에 `dec
 
 ## 별도 분석
 
-AP와 native 로그를 모은 뒤 사용자가 다음 명령을 실행한다. 인수가 없으면 여섯 시나리오를 모두 분석한다. 분석 실행 시 각 비교 회차의 trajectory 그림도 `ANALYSIS/plots/<시나리오>/pair-번호.png`에 저장한다. 그림 생성에는 Python `matplotlib`가 필요하다.
+AP와 native 로그를 모은 뒤 사용자가 다음 명령을 실행한다. 인수가 없으면 여섯 시나리오를 모두 분석한다. 분석 실행 시 각 비교 회차의 trajectory 그림도 `plots/<시나리오>/pair-번호.png`에 저장한다. 그림 생성에는 Python `matplotlib`가 필요하다.
 
 ```bash
-./ANALYSIS/compare_trajectories.py
-./ANALYSIS/compare_trajectories.py URB-02
+./compare_trajectories.py
+./compare_trajectories.py URB-02
 ```
 
 분석기는 시나리오별 AP·native 실행 폴더를 시간순으로 짝짓는다. 각 실행에서 주행 시작 후 기록된 map 좌표계의 길이 10m 이상 궤적을 읽고, 시작점 간격 3m 이하이며 진행 방향 차이 45도 이하인 메시지를 순서대로 1:1 대응시킨다. 각 궤적의 점 간 거리를 누적해 **arc length**를 계산하고, 두 궤적의 공통 앞쪽 구간(최대 50m)을 1m 간격으로 보간·재샘플링한다. 공통 구간의 정규화 좌표는 `u = s / 공통 길이`이며, 실제 비교 샘플은 물리 거리 `s`를 기준으로 한다.

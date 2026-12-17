@@ -1,0 +1,5 @@
+/api/operation_mode/change_to_stop: 
+/api/routing/clear_route: 
+initial pose: x=380.0, y=2.0
+/api/routing/set_route_points: 
+/api/operation_mode/change_to_autonomous: 

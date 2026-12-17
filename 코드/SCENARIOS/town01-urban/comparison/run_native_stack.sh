@@ -37,7 +37,6 @@ cleanup() {
     fi
   done
 }
-trap cleanup EXIT
 
 for name in "${names[@]}"; do
   if docker container inspect "${name}" >/dev/null 2>&1; then
@@ -46,6 +45,7 @@ for name in "${names[@]}"; do
   fi
 done
 
+trap cleanup EXIT
 common=(--network "${NATIVE_NETWORK:-host}" --ipc host --pid host
   -e "ROS_DOMAIN_ID=${domain}" -e ROS_LOCALHOST_ONLY=0
   -e RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
@@ -78,15 +78,15 @@ if [[ -n "${NATIVE_COMMON_PARAM:-}" ]]; then
 fi
 
 docker run -d --name "${names[0]}" "${perception_args[@]}" \
-  ghcr.io/oss-test-group/adsw-perception:latest bash -lc \
+  "${KATECH_PERCEPTION_IMAGE:-ghcr.io/oss-test-group/adsw-perception:latest}" bash -lc \
   'ros2 launch obigo_launch sample_adsw_perception_run.launch.xml map_path:=/autoware_map vehicle_model:=sample_vehicle sensor_model:=sample_sensor_kit rviz:=false' >/dev/null
 sleep 10
 docker run -d --name "${names[1]}" "${common[@]}" \
-  "${decision_image}" bash -lc \
-  'ros2 launch obigo_launch sample_adsw_decision_run.launch.xml map_path:=/autoware_map vehicle_model:=sample_vehicle sensor_model:=sample_sensor_kit' >/dev/null
+  -e "NATIVE_DECISION_LAUNCH_SYSTEM=${NATIVE_DECISION_LAUNCH_SYSTEM:-true}" "${decision_image}" bash -lc \
+  'ros2 launch obigo_launch sample_adsw_decision_run.launch.xml launch_system:="${NATIVE_DECISION_LAUNCH_SYSTEM}" map_path:=/autoware_map vehicle_model:=sample_vehicle sensor_model:=sample_sensor_kit' >/dev/null
 sleep 10
 docker run -d --name "${names[2]}" "${control_args[@]}" \
-  ghcr.io/oss-test-group/adsw-control:latest bash -lc \
+  "${KATECH_CONTROL_IMAGE:-ghcr.io/oss-test-group/adsw-control:latest}" bash -lc \
   'ros2 launch obigo_launch sample_adsw_control_run.launch.xml map_path:=/autoware_map vehicle_model:=sample_vehicle sensor_model:=sample_sensor_kit' >/dev/null
 
 for name in "${names[@]}"; do

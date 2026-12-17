@@ -1,0 +1,21 @@
+Arc-length trajectory shape comparison (metres)
+Resample 1 m; lookahead <= 50 m; start gap <= 3 m
+Agreement = sampled points with aligned error <= 1 m / all compared points * 100
++----------+------+---------+-------------+---------+-----------+------------+-------+-------+-----------+-------+
+| Scenario | Pair | AP msgs | Native msgs | Matched | Agreement | Median RMS | P95   | Max   | Start gap | Arc m |
++----------+------+---------+-------------+---------+-----------+------------+-------+-------+-----------+-------+
+| URB-01   | 1    | 41      | 52          | 40      | 100.0%    | 0.000      | 0.000 | 0.000 | 0.857     | 34.3  |
+| URB-02   | 1    | 41      | 52          | 32      | 100.0%    | 0.000      | 0.002 | 0.022 | 0.000     | 34.8  |
+| URB-03   | 1    | 42      | 52          | 37      | 100.0%    | 0.000      | 0.000 | 0.000 | 0.000     | 35.0  |
+| HWY-01   | 1    | 42      | 53          | 42      | 100.0%    | 0.014      | 0.020 | 0.443 | 0.000     | 34.4  |
+| HWY-02   | 1    | 42      | 51          | 38      | 100.0%    | 0.000      | 0.000 | 0.000 | 0.785     | 34.3  |
+| HWY-03   | 1    | 42      | 52          | 40      | 100.0%    | 0.000      | 0.000 | 0.000 | 0.033     | 34.3  |
++----------+------+---------+-------------+---------+-----------+------------+-------+-------+-----------+-------+
+
+Trajectory plots:
+  results/archive/arm64-5s/plots/URB-01/pair-01.png
+  results/archive/arm64-5s/plots/URB-02/pair-01.png
+  results/archive/arm64-5s/plots/URB-03/pair-01.png
+  results/archive/arm64-5s/plots/HWY-01/pair-01.png
+  results/archive/arm64-5s/plots/HWY-02/pair-01.png
+  results/archive/arm64-5s/plots/HWY-03/pair-01.png

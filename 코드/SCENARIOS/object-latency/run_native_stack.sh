@@ -23,7 +23,7 @@ case "${scenario}" in
 esac
 
 export NATIVE_MAP_DIR="${base}/MAP/${map}"
-export NATIVE_LOG_DIR="${base}/logs/object-latency/${scenario}/native"
+export NATIVE_LOG_DIR="${NATIVE_LOG_DIR:-${base}/logs/object-latency/${scenario}/native}"
 export NATIVE_CONTAINER_PREFIX="${prefix}"
 export NATIVE_ROS_DOMAIN_ID="${domain}"
 export NATIVE_DECISION_IMAGE="${NATIVE_DECISION_IMAGE:-decision-latency:five-stage-20261217}"
