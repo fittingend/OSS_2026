@@ -187,7 +187,7 @@ def print_per_run_table() -> None:
     def row(fields: tuple[str, ...]) -> str:
         return " ".join(f"{value:>{width}}" for value, width in zip(fields, widths))
 
-    print("\\nTrajectory 생성주기 [Hz] - 회차별 평균")
+    print("\nTrajectory 생성주기 [Hz] - 회차별 평균")
     print(row(("구분", *order)))
     for run_no in range(1, 6):
         print(row((f"{run_no}차", *(f"{data[s][run_no]:.3f}" if run_no in data[s]
