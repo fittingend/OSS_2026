@@ -137,6 +137,74 @@ def table_row(values: tuple[str, ...]) -> str:
     return " ".join(cells)
 
 
+
+def per_run_means(scenario: str) -> dict[int, float]:
+    """Return each run number's mean trajectory output frequency in Hz.
+
+    Each run uses exactly the same valid-interval filtering as analyze().
+    Frequency is 1 / mean(interval), not the mean of instantaneous Hz values.
+    The most recently named batch is used if multiple complete batches exist.
+    """
+    batches: dict[Path, dict[int, float]] = {}
+    for run in run_folders(scenario):
+        try:
+            run_number = int(run.name.split("-", 1)[1])
+        except (IndexError, ValueError):
+            continue
+        if run_number not in range(1, 6):
+            continue
+        try:
+            stamps, _ = read_stamps(run)
+            if len(stamps) < 2:
+                continue
+            valid, _ = valid_intervals(run, scenario, stamps)
+        except (OSError, ValueError, KeyError, json.JSONDecodeError) as error:
+            print(f"warning: {run}: {error}", file=sys.stderr)
+            continue
+        if not valid:
+            continue
+        batches.setdefault(run.parent, {})[run_number] = (
+            1e9 / statistics.mean(interval for _, interval in valid))
+    if not batches:
+        return {}
+    # Prefer the latest batch with the most measured runs to avoid mixing batches.
+    complete_batches = [(batch, data) for batch, data in batches.items()
+                        if len(data) == 5]
+    if complete_batches:
+        return max(complete_batches, key=lambda item: item[0].name)[1]
+    batch, values = max(batches.items(), key=lambda item: (len(item[1]), item[0].name))
+    print(f"warning: {scenario}: using partial batch {batch.name} "
+          f"({len(values)}/5 measured runs)", file=sys.stderr)
+    return values
+
+
+def print_per_run_table() -> None:
+    """Print the five-run x six-scenario matrix for the evaluation report."""
+    order = ("HWY-01", "HWY-02", "HWY-03", "URB-01", "URB-02", "URB-03")
+    data = {scenario: per_run_means(scenario) for scenario in order}
+    widths = (12,) + (11,) * len(order)
+
+    def row(fields: tuple[str, ...]) -> str:
+        return " ".join(f"{value:>{width}}" for value, width in zip(fields, widths))
+
+    print("\\nTrajectory 생성주기 [Hz] - 회차별 평균")
+    print(row(("구분", *order)))
+    for run_no in range(1, 6):
+        print(row((f"{run_no}차", *(f"{data[s][run_no]:.3f}" if run_no in data[s]
+                                    else "-" for s in order))))
+    # These are statistics of the five *run averages*, not instantaneous Hz dispersion.
+    print(row(("표준편차(Hz)", *(f"{statistics.pstdev(list(data[s].values())):.3f}"
+                                  if len(data[s]) >= 2 else "-" for s in order))))
+    print(row(("평균(Hz)", *(f"{statistics.mean(list(data[s].values())):.3f}"
+                              if data[s] else "-" for s in order))))
+    available = [value for scenario in order for value in data[scenario].values()]
+    print(f"전체평균(Hz): {statistics.mean(available):.3f}" if available
+          else "전체평균(Hz): -")
+    print("회차별 평균은 유효 연속 메시지 간격의 평균을 Hz로 환산합니다.")
+    print("표준편차는 각 시나리오 회차별 평균 주파수들의 모집단 표준편차입니다.")
+    print("전체평균은 표에 표시된 모든 유효 회차별 평균의 산술평균입니다.")
+    print("기존 요약표의 표준편차(개별 메시지 주파수의 표준편차)와 정의가 다릅니다.")
+
 def main() -> int:
     if len(sys.argv) != 1:
         print("usage: python3 01_궤적생성주기/trajectory_period.py  # no arguments", file=sys.stderr)
@@ -175,6 +243,7 @@ def main() -> int:
         print("주기회차가 완료회차보다 적으면 해당 결과에 연속 궤적 타임스탬프가 없습니다.")
     if incomplete_total:
         print(f"drive.json과 타임스탬프 파일이 없는 미완료 run 폴더 {incomplete_total}개는 제외했습니다.")
+    print_per_run_table()
     return 0
 
 
